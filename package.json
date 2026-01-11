@@ -94,6 +94,7 @@
     "@types/react-window": "^1.8.8",
     "@types/redis": "^4.0.10",
     "@types/sharp": "^0.31.1",
+    "@vercel/analytics": "^1.6.1",
     "@vis.gl/react-google-maps": "^1.7.1",
     "archiver": "^7.0.1",
     "aws4fetch": "^1.0.20",
