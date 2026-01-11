@@ -4,6 +4,7 @@ import { queryClient } from "./lib/queryClient";
 import { QueryClientProvider } from "@tanstack/react-query";
 import { HelmetProvider, Helmet } from "react-helmet-async";
 import { GoogleOAuthProvider } from "@react-oauth/google";
+import { Analytics } from "@vercel/analytics/react";
 import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { ThemeProvider } from "@/contexts/ThemeContext";
@@ -2612,6 +2613,7 @@ function AppContent() {
   if (isFullScreenApp) {
     return (
       <>
+        <Analytics />
         <Suspense fallback={null}>
           <AdminBar />
         </Suspense>
@@ -2637,6 +2639,7 @@ function AppContent() {
   
   return (
     <>
+      <Analytics />
       <Suspense fallback={null}>
         <AdminBar />
       </Suspense>
