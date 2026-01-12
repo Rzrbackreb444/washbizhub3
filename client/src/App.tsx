@@ -19,6 +19,7 @@ import { LoadingFallback, FullPageLoadingFallback } from "@/components/LoadingFa
 import { RouteErrorBoundary } from "@/components/RouteErrorBoundary";
 import { ErrorBoundary } from "@/components/ErrorBoundary";
 import { PageTransition } from "@/components/PageTransition";
+import { VercelSpeedInsights } from "@/components/SpeedInsights";
 
 // Lazy load heavy shell components to reduce build memory
 const NavigationMenu = lazy(() => import("@/components/NavigationMenu").then(m => ({ default: m.NavigationMenu })));
@@ -2686,6 +2687,7 @@ function AppContent() {
 function App() {
   return (
     <ErrorBoundary variant="page" showError={process.env.NODE_ENV === "development"}>
+      <VercelSpeedInsights />
       <HelmetProvider>
         <QueryClientProvider client={queryClient}>
           {GOOGLE_CLIENT_ID ? (
