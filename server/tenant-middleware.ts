@@ -26,10 +26,26 @@ declare global {
  * - Preview: *.replit.app
  */
 function extractDomain(req: Request): string {
-  const host = req.headers.host || req.hostname;
-  
-  // Handle port numbers in development
-  const domain = host.split(':')[0];
+  const host = (req.headers.host || req.hostname || '').trim();
+
+  // Handle IPv6 bracketed hosts (e.g. [::1]:5000), IPv4/hostname host:port,
+  // and plain host values without accidentally truncating IPv6 addresses.
+  let domain = host;
+  if (host.startsWith('[')) {
+    const closingBracket = host.indexOf(']');
+    domain = closingBracket > 0 ? host.slice(1, closingBracket) : host;
+  } else {
+    const colonCount = (host.match(/:/g) || []).length;
+    if (colonCount === 1) {
+      domain = host.split(':')[0];
+    }
+  }
+
+  // Normalize common local IPv6 loopback addresses to localhost so
+  // development fallback behavior works consistently.
+  if (domain === '::1' || domain === '0:0:0:0:0:0:0:1') {
+    domain = 'localhost';
+  }
   
   // For Replit development/preview environments
   if (domain.includes('replit.dev') || domain.includes('replit.app') || domain === 'localhost') {
@@ -43,7 +59,7 @@ function extractDomain(req: Request): string {
     return 'washbizhub.com';
   }
   
-  return domain;
+  return domain.toLowerCase();
 }
 
 /**
