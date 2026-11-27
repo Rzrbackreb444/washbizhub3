@@ -1,0 +1,30 @@
+// copy-guard-multiline.tsx.fixture
+//
+// CI TEST FIXTURE — do not import in application code.
+// Used by ci-email-copy-guard.sh to verify that grep_client correctly
+// suppresses (a) multi-line JSX block comments and (b) copy-guard-ok lines.
+
+// Scenario A: multi-line JSX block comment containing banned copy.
+// The perl pre-strip in grep_client removes the entire {/* … */} block before
+// any grep runs, so "free grade" inside the comment never reaches the pattern
+// matcher.
+const ScenarioA = () => (
+  <div>
+    {/*
+      Intentional policy note: no free grade is shown to the reader here.
+      This multi-line comment must be stripped by the pre-strip pass so that
+      the banned phrase does not trigger the guard.
+    */}
+    <p>Visible content — no banned copy here.</p>
+  </div>
+);
+
+// Scenario B: copy-guard-ok suppression on a real code line.
+// This is NOT a pure // comment — it is a variable assignment whose value
+// contains "free grade".  The grep -vE '^[0-9]+:\s*//' filter therefore does
+// NOT remove it; only the subsequent "grep -v copy-guard-ok" filter does.
+// Deleting or breaking that filter would cause this line to reach the pattern
+// matcher and fail the self-test, making the check self-verifying.
+const approvedLabel = "free grade"; // copy-guard-ok: fixture line for CI self-test; not outbound copy
+
+export { ScenarioA, approvedLabel };

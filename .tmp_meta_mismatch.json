@@ -1,0 +1,800 @@
+{
+  "mismatches": [
+    {
+      "path": "/atm-services",
+      "titleMatch": false,
+      "descMatch": false,
+      "ssrTitle": "ATM for Laundromat — Free Placement, $200-$800/mo Revenue",
+      "clientTitles": [
+        "ATM for Laundromats — Free Placement Guide"
+      ],
+      "ssrDesc": "Free ATM placement for laundromats. Zero upfront cost, $200-$800/mo surcharge revenue. Compare providers, placement tips, and ROI for your location.",
+      "clientDescs": [
+        "Free ATM placement with zero upfront cost. Earn $200–$800/mo in surcharge revenue. Compare providers, placement strategies, and ROI for your laundromat."
+      ],
+      "files": [
+        "client/src/pages/AtmServices.tsx"
+      ]
+    },
+    {
+      "path": "/about-us",
+      "titleMatch": true,
+      "descMatch": false,
+      "ssrTitle": "About WashBizHub — 3rd-Generation Laundromat Pro",
+      "clientTitles": [
+        "About WashBizHub — 3rd-Generation Laundromat Pro"
+      ],
+      "ssrDesc": "Nick Kremers built WashBizHub after surviving a stroke at 36. Third-generation laundromat family. CLEANBI scoring, AI tools, and 78K+ community. Our story.",
+      "clientDescs": [
+        "Nick Kremers built WashBizHub after surviving a stroke at 36. Third-generation laundromat family. CLEANBI scoring, AI tools, and a 78K+ member community."
+      ],
+      "files": [
+        "client/src/pages/about-us.tsx"
+      ]
+    },
+    {
+      "path": "/analysis-hub",
+      "titleMatch": true,
+      "descMatch": false,
+      "ssrTitle": "Laundromat Business Intelligence Platform",
+      "clientTitles": [
+        "Laundromat Business Intelligence Platform"
+      ],
+      "ssrDesc": "Laundromat business intelligence: CLEANBI scoring, demographics, competition mapping, valuation & ROI tools. For owners, buyers & investors.",
+      "clientDescs": [
+        "All-in-one laundromat business intelligence: CLEANBI scoring, demographics, competition mapping, valuation tools, and ROI calculators for smart decisions."
+      ],
+      "files": [
+        "client/src/pages/analysis-hub.tsx"
+      ]
+    },
+    {
+      "path": "/blog",
+      "titleMatch": false,
+      "descMatch": false,
+      "ssrTitle": "Laundromat Blog — Expert Guides from a 3rd-Gen Pro",
+      "clientTitles": [
+        "Laundromat Blog — Guides from a 3rd-Generation Pro"
+      ],
+      "ssrDesc": "Buying guides, ROI breakdowns, equipment reviews, and operations tips written by a 3rd-generation laundromat pro. 800+ articles, all free.",
+      "clientDescs": [
+        "Laundromat buying guides, ROI breakdowns, equipment reviews, and operational tips. Written by Nick Kremers for the 78K+ member WashBizHub community."
+      ],
+      "files": [
+        "client/src/pages/blog.tsx"
+      ]
+    },
+    {
+      "path": "/buyers-guides",
+      "titleMatch": false,
+      "descMatch": false,
+      "ssrTitle": "Laundromat Buyer's Guides — Equipment & Business Reviews",
+      "clientTitles": [
+        "Free Laundromat Buyer's Guides — Download Now"
+      ],
+      "ssrDesc": "In-depth buyer's guides for laundromat equipment, technology, and business services. Expert reviews, comparisons, and recommendations.",
+      "clientDescs": [
+        "Download free buyer's guides for commercial laundry equipment, laundromat startup, daily operations, and financing. Expert-written, no sign-up required."
+      ],
+      "files": [
+        "client/src/pages/buyers-guides.tsx"
+      ]
+    },
+    {
+      "path": "/cleanbi-explorer",
+      "titleMatch": false,
+      "descMatch": false,
+      "ssrTitle": "CLEANBI Score: Grade Any U.S. Address for a Laundromat",
+      "clientTitles": [
+        "CLEANBI Score: Grade Any Address for a Laundromat (Free)"
+      ],
+      "ssrDesc": "Enter any address and see if it's a good laundromat location. 17-factor scoring: demographics, competition, traffic, and revenue potential. Free instant grade.",
+      "clientDescs": [
+        "Enter any U.S. address and get an instant CLEANBI grade. See demographics, competition, foot traffic, and revenue potential — free for any location."
+      ],
+      "files": [
+        "client/src/pages/cleanbi-explorer.tsx"
+      ]
+    },
+    {
+      "path": "/cleanbi-map",
+      "titleMatch": false,
+      "descMatch": false,
+      "ssrTitle": "Laundromat Locator & Market Map — 35,000+ Locations",
+      "clientTitles": [
+        "Find Laundromats Near You — Hours & Reviews",
+        "Laundromat Locator — 35,000+ US Locations"
+      ],
+      "ssrDesc": "Find laundromats near you on our interactive map. Analyze market gaps, spot underserved areas, and uncover investment opportunities across the US.",
+      "clientDescs": [
+        "Search for laundromats by city, address, or ZIP code. Get directions, hours, reviews, pricing, and investment analysis. 35,000+ US locations.",
+        "Find the nearest laundromat with hours, ratings, reviews, directions, pricing, and amenities. Interactive map with 35,000+ verified US locations."
+      ],
+      "files": [
+        "client/src/pages/cleanbi-map.tsx"
+      ]
+    },
+    {
+      "path": "/cleanbi-reports",
+      "titleMatch": true,
+      "descMatch": false,
+      "ssrTitle": "CLEANBI Location Reports — 17-Factor Analysis",
+      "clientTitles": [
+        "CLEANBI Location Reports — 17-Factor Analysis"
+      ],
+      "ssrDesc": "Get detailed CLEANBI reports with demographics, competition density, traffic patterns, and revenue projections for any US laundromat location.",
+      "clientDescs": [
+        "Premium CLEANBI reports with demographic breakdowns, competition mapping, revenue projections, and investment recommendations for any U.S. address."
+      ],
+      "files": [
+        "client/src/pages/cleanbi-reports.tsx"
+      ]
+    },
+    {
+      "path": "/courses",
+      "titleMatch": false,
+      "descMatch": false,
+      "ssrTitle": "Laundromat Business Courses — Free Training",
+      "clientTitles": [
+        "WashBizHub Academy — Laundromat Courses",
+        "Laundromat Business Courses — Learn to Run a Laundromat"
+      ],
+      "ssrDesc": "Free laundromat business courses: startup, operations, equipment maintenance, financial management, and scaling. Self-paced industry training.",
+      "clientDescs": [
+        "Master laundromat operations with expert-led courses. Business management, equipment training, and profit optimization. Free and premium courses available.",
+        "Master laundromat operations with expert-led courses. Business management, maximizing profits, and growing your laundry business."
+      ],
+      "files": [
+        "client/src/pages/courses.tsx"
+      ]
+    },
+    {
+      "path": "/doctrine",
+      "titleMatch": false,
+      "descMatch": false,
+      "ssrTitle": "The Laundromat Doctrine — 20 Chapters, Zero Fluff",
+      "clientTitles": [
+        "The Laundromat Doctrine — 20-Chapter Course"
+      ],
+      "ssrDesc": "A three-generation laundromat playbook by Nick Kremers. 20 chapters with quizzes, templates, and certification. Master the business, not just theory.",
+      "clientDescs": [
+        "Master the laundromat business with The Laundromat Doctrine — a three-generation playbook by Nick Kremers and Larry Larsen. From site selection to scaling."
+      ],
+      "files": [
+        "client/src/pages/doctrine.tsx"
+      ]
+    },
+    {
+      "path": "/equipment",
+      "titleMatch": false,
+      "descMatch": false,
+      "ssrTitle": "Commercial Laundry Equipment — Factory-Direct Prices 2026",
+      "clientTitles": [
+        "Commercial Laundry Equipment — Top Brands"
+      ],
+      "ssrDesc": "Shop Dexter and Continental Girbau washers and dryers factory-direct. Free floor plans, financing options, and delivery across all 50 states.",
+      "clientDescs": [
+        "Factory-direct Dexter and Continental Girbau washers and dryers for laundromats. All 50 states. Free quotes and custom floor plans from AAdvantage."
+      ],
+      "files": [
+        "client/src/pages/equipment-hub.tsx"
+      ]
+    },
+    {
+      "path": "/error-codes",
+      "titleMatch": false,
+      "descMatch": false,
+      "ssrTitle": "Laundry Error Code Database — 2,388 Codes, 74 Brands",
+      "clientTitles": [
+        "Laundry Error Code Lookup — 2,388+ Codes Free"
+      ],
+      "ssrDesc": "Search any washer or dryer error code instantly. Speed Queen, Dexter, Maytag, Huebsch, and 70+ more. Causes, step-by-step fixes, and parts. 100% free.",
+      "clientDescs": [
+        "Search any commercial washer or dryer error code. Speed Queen, Dexter, Maytag, and 70+ more brands. Causes, step-by-step fixes, and parts — all free."
+      ],
+      "files": [
+        "client/src/pages/error-codes.tsx"
+      ]
+    },
+    {
+      "path": "/evaluate",
+      "titleMatch": false,
+      "descMatch": false,
+      "ssrTitle": "Evaluate a Laundromat — Due Diligence Tools | WashBizHub",
+      "clientTitles": [
+        "Evaluate a Laundromat — Score, Value & Vet"
+      ],
+      "ssrDesc": "Evaluate any laundromat for purchase with CLEANBI scores, financial analysis, equipment assessment, and due diligence checklists.",
+      "clientDescs": [
+        "Complete evaluation toolkit for laundromat investments. CLEANBI location score, business valuation calculator, and 47-point due diligence checklist."
+      ],
+      "files": [
+        "client/src/pages/evaluate.tsx"
+      ]
+    },
+    {
+      "path": "/for-buyers",
+      "titleMatch": false,
+      "descMatch": false,
+      "ssrTitle": "Buy a Laundromat — Buyer's Guide, Tools & Listings",
+      "clientTitles": [
+        "For Buyers & Investors — Laundromat Tools"
+      ],
+      "ssrDesc": "Everything to buy a laundromat with confidence. CLEANBI analysis, valuation calculators, due diligence checklists, SBA guides, and verified listings.",
+      "clientDescs": [
+        "Find, analyze, and fund your laundromat investment. CLEANBI location intelligence, What-If simulator, marketplace listings, and funding partners."
+      ],
+      "files": [
+        "client/src/pages/for-buyers.tsx"
+      ]
+    },
+    {
+      "path": "/for-owners",
+      "titleMatch": false,
+      "descMatch": false,
+      "ssrTitle": "Laundromat Owner Tools — Run Smarter, Earn More",
+      "clientTitles": [
+        "For Owners & Operators — Laundromat Tools"
+      ],
+      "ssrDesc": "Manage and grow your laundromat with live valuation, financial tracking, equipment management, AI diagnostics, and competitive analysis. All in one place.",
+      "clientDescs": [
+        "Run your laundromat smarter. Service Guy AI diagnostics, POS system, operator dashboard, design studio, and equipment monitoring — all in one place."
+      ],
+      "files": [
+        "client/src/pages/for-owners.tsx"
+      ]
+    },
+    {
+      "path": "/for-sellers",
+      "titleMatch": false,
+      "descMatch": false,
+      "ssrTitle": "Sell Your Laundromat for Maximum Value — Free Tools",
+      "clientTitles": [
+        "Sell Your Laundromat Free — No Commission"
+      ],
+      "ssrDesc": "Sell your laundromat for top dollar. Free 4-method valuation, professional listing creation, broker matching, and access to 78K+ qualified buyers.",
+      "clientDescs": [
+        "List your laundromat for free on WashBizHub. No commission, no listing fees. Free valuation tools, CLEANBI grade, and access to 78K+ qualified buyers."
+      ],
+      "files": [
+        "client/src/pages/for-sellers.tsx"
+      ]
+    },
+    {
+      "path": "/funding-matcher",
+      "titleMatch": false,
+      "descMatch": false,
+      "ssrTitle": "Laundromat Funding Matcher — Pre-Approval",
+      "clientTitles": [
+        "Laundromat Funding Matcher — Compare Lenders"
+      ],
+      "ssrDesc": "Match with pre-vetted laundromat lenders in 60 seconds. SBA 7(a), equipment financing, startup capital, and working capital options.",
+      "clientDescs": [
+        "Get matched with the right laundromat lender. Compare equipment financing, SBA loans, working capital, and startup funding from vetted partners."
+      ],
+      "files": [
+        "client/src/pages/funding-matcher.tsx"
+      ]
+    },
+    {
+      "path": "/funding-wizard",
+      "titleMatch": false,
+      "descMatch": false,
+      "ssrTitle": "Laundromat Funding Wizard — Match with a Lender in 60s",
+      "clientTitles": [
+        "Your Funding Matches — WashBizHub Funding Wizard",
+        "Funding Wizard — Get Matched with Lenders"
+      ],
+      "ssrDesc": "Answer 5 questions, get matched with pre-vetted laundromat lenders. SBA loans, equipment financing, startup capital, and more. Free, no obligation.",
+      "clientDescs": [
+        "View your matched laundromat funding options based on your business profile. Compare rates, terms, and approval odds from vetted lending partners.",
+        "Answer a few quick questions and get matched with pre-vetted laundromat lending partners. Up to $50M funding, competitive rates, 500+ credit score OK."
+      ],
+      "files": [
+        "client/src/pages/funding-wizard.tsx"
+      ]
+    },
+    {
+      "path": "/get-started",
+      "titleMatch": false,
+      "descMatch": false,
+      "ssrTitle": "Get Started with WashBizHub — Free Laundromat Tools",
+      "clientTitles": [
+        "Start a Laundromat Business — Expert Guidance"
+      ],
+      "ssrDesc": "Start using WashBizHub's free laundromat tools: CLEANBI location scoring, ROI calculator, equipment marketplace, and AI diagnostics.",
+      "clientDescs": [
+        "New to laundromats? Get expert guidance from veterans who've built 135+ stores. Free consultation, funding match, and step-by-step deal analysis tools."
+      ],
+      "files": [
+        "client/src/pages/get-started.tsx"
+      ]
+    },
+    {
+      "path": "/gokapital",
+      "titleMatch": false,
+      "descMatch": false,
+      "ssrTitle": "GoKapital Laundromat Financing — Fast Business Loans",
+      "clientTitles": [
+        "GoKapital — Application Submitted",
+        "GoKapital — Laundromat Loans $100K to $50M"
+      ],
+      "ssrDesc": "GoKapital financing for laundromat purchases and equipment. Fast approval, competitive rates, and flexible terms for laundromat owners.",
+      "clientDescs": [
+        "Your GoKapital laundromat financing application has been submitted. Commercial real estate loans from $100K to $50M+ with rates starting at 6.5%.",
+        "Apply for laundromat financing through GoKapital. Commercial real estate loans from $100K to $50M+ with rates starting at 6.5%. Fast approval."
+      ],
+      "files": [
+        "client/src/pages/gokapital.tsx"
+      ]
+    },
+    {
+      "path": "/buy",
+      "titleMatch": false,
+      "descMatch": false,
+      "ssrTitle": "Buy a Laundromat — Buyer's Guide & Tools",
+      "clientTitles": [
+        "How to Buy a Laundromat — Complete Guide"
+      ],
+      "ssrDesc": "Buy a laundromat: marketplace listings, CLEANBI analysis, valuation calculators, due diligence checklists, and SBA loan guidance. Free tools.",
+      "clientDescs": [
+        "Find listings, evaluate locations with CLEANBI, analyze financials, secure funding, and close the deal. Expert laundromat buyer guidance step by step."
+      ],
+      "files": [
+        "client/src/pages/landing/buy.tsx"
+      ]
+    },
+    {
+      "path": "/distributors",
+      "titleMatch": false,
+      "descMatch": false,
+      "ssrTitle": "Commercial Laundry Equipment Distributors — All 50 States",
+      "clientTitles": [
+        "Equipment Distributors — Find Local Dealers"
+      ],
+      "ssrDesc": "Find authorized Dexter, Continental Girbau, and Speed Queen distributors near you. Factory-direct dealers across all 50 states with installation.",
+      "clientDescs": [
+        "Find authorized laundromat equipment dealers for Dexter, Speed Queen, Continental Girbau, and more. Get quotes and compare equipment packages nationwide."
+      ],
+      "files": [
+        "client/src/pages/landing/distributors.tsx"
+      ]
+    },
+    {
+      "path": "/fund",
+      "titleMatch": false,
+      "descMatch": false,
+      "ssrTitle": "Fund Your Laundromat — SBA & Equipment Loans",
+      "clientTitles": [
+        "Laundromat Funding — SBA & Equipment Loans"
+      ],
+      "ssrDesc": "Find laundromat funding: SBA 7(a) loans, equipment financing, startup capital, and working capital. Match with pre-vetted lenders in 60 seconds.",
+      "clientDescs": [
+        "Get laundromat funding fast: SBA 7(a) loans, equipment financing, working capital, and acquisition loans. Compare rates from vetted lenders in minutes."
+      ],
+      "files": [
+        "client/src/pages/landing/fund.tsx"
+      ]
+    },
+    {
+      "path": "/learn",
+      "titleMatch": false,
+      "descMatch": false,
+      "ssrTitle": "Learn the Laundromat Business — Free Courses & Guides",
+      "clientTitles": [
+        "Learn the Laundromat Business — Free Guides"
+      ],
+      "ssrDesc": "Free courses, startup guides, industry benchmarks, and expert articles. Everything you need to learn the laundromat business, from first-timers to pros.",
+      "clientDescs": [
+        "Master the laundromat business with free expert guides and courses. Learn valuation, operations, equipment selection, and financial analysis from pros."
+      ],
+      "files": [
+        "client/src/pages/landing/learn.tsx"
+      ]
+    },
+    {
+      "path": "/operate",
+      "titleMatch": false,
+      "descMatch": false,
+      "ssrTitle": "Operate Your Laundromat — Management Tools",
+      "clientTitles": [
+        "Laundromat Operations — Optimize Profits"
+      ],
+      "ssrDesc": "Laundromat operator tools: POS Command Center, Service Guy AI diagnostics, utility calculators, staffing tools, and maintenance scheduling.",
+      "clientDescs": [
+        "Maximize laundromat profitability with pro tools: utility tracking, labor optimization, equipment maintenance, and AI-powered operations consulting."
+      ],
+      "files": [
+        "client/src/pages/landing/operate.tsx"
+      ]
+    },
+    {
+      "path": "/partner",
+      "titleMatch": false,
+      "descMatch": false,
+      "ssrTitle": "Partner with WashBizHub — Industry Vendors",
+      "clientTitles": [
+        "Partner with WashBizHub — Reach 78K+ Pros"
+      ],
+      "ssrDesc": "Partner with the #1 laundromat industry platform. Reach 78,000+ professionals. Advertising, referral programs, and directory listing options.",
+      "clientDescs": [
+        "Advertise your products and services to 78K+ laundromat professionals. Vendor directory, sponsored content, and partnership opportunities available."
+      ],
+      "files": [
+        "client/src/pages/landing/partner.tsx"
+      ]
+    },
+    {
+      "path": "/sell",
+      "titleMatch": false,
+      "descMatch": false,
+      "ssrTitle": "Sell Your Laundromat Free — List to 78K+ Buyers | WashBizHub",
+      "clientTitles": [
+        "Sell Your Laundromat — Free Valuation & Listing"
+      ],
+      "ssrDesc": "Sell your laundromat free. No commission, no listing fees. Free valuation tools, CLEANBI reports, and 78,000+ qualified buyers. List in 5 minutes.",
+      "clientDescs": [
+        "Get a free valuation and list on the #1 laundromat marketplace. Connect with qualified buyers and brokers. No upfront fees. Expert seller guidance."
+      ],
+      "files": [
+        "client/src/pages/landing/sell.tsx"
+      ]
+    },
+    {
+      "path": "/service",
+      "titleMatch": false,
+      "descMatch": false,
+      "ssrTitle": "Laundromat Service & Repair — AI Diagnostics",
+      "clientTitles": [
+        "Laundromat Equipment Repair — Service Guy AI"
+      ],
+      "ssrDesc": "Commercial laundry service and repair tools. Service Guy AI diagnostics, error code database, repair tracking, parts sourcing, and maintenance.",
+      "clientDescs": [
+        "Instant laundromat equipment repair help. Troubleshoot Speed Queen, Dexter, Maytag, and more with error code lookup, photo diagnosis, and repair guides."
+      ],
+      "files": [
+        "client/src/pages/landing/service.tsx"
+      ]
+    },
+    {
+      "path": "/start",
+      "titleMatch": false,
+      "descMatch": false,
+      "ssrTitle": "Start a Laundromat — Guides, Costs & Equipment",
+      "clientTitles": [
+        "Start a Laundromat — Complete Startup Guide"
+      ],
+      "ssrDesc": "Start a laundromat from scratch. Startup guides by store size, Dexter and Continental Girbau equipment packages, cost estimates, and funding options.",
+      "clientDescs": [
+        "Everything you need to start a laundromat: startup costs ($200K–$1M+), location analysis, equipment selection, funding options, and business planning."
+      ],
+      "files": [
+        "client/src/pages/landing/start.tsx"
+      ]
+    },
+    {
+      "path": "/laundromat-acquisition-system",
+      "titleMatch": false,
+      "descMatch": false,
+      "ssrTitle": "Laundromat Acquisition System — Everything for $297",
+      "clientTitles": [
+        "Laundromat Acquisition System — Buyer's Bundle"
+      ],
+      "ssrDesc": "CLEANBI report, 47-point due diligence checklist, AI business plan, and SBA loan package — everything a buyer needs in one bundle. One-time $297.",
+      "clientDescs": [
+        "The complete laundromat buyer's system. Due diligence checklist, AI business plan, CLEANBI Pro report, and deal analysis — bundled together for $297."
+      ],
+      "files": [
+        "client/src/pages/laundromat-acquisition-system.tsx"
+      ]
+    },
+    {
+      "path": "/laundromat-listings",
+      "titleMatch": false,
+      "descMatch": false,
+      "ssrTitle": "Laundromats for Sale Near You — Updated Daily (2026)",
+      "clientTitles": [
+        "Laundromats for Sale — Verified Listings 2026"
+      ],
+      "ssrDesc": "Browse laundromats and coin laundry for sale across the US. CLEANBI location scores, verified financials, and direct broker contact. New listings daily.",
+      "clientDescs": [
+        "Browse laundromats and coin laundry businesses for sale across the US. CLEANBI location scores, verified financials, and direct broker contact. Updated daily."
+      ],
+      "files": [
+        "client/src/pages/laundromat-listings.tsx"
+      ]
+    },
+    {
+      "path": "/list-your-laundromat",
+      "titleMatch": false,
+      "descMatch": false,
+      "ssrTitle": "List Your Laundromat for Sale Free, No Commission | WashBizHub",
+      "clientTitles": [
+        "Listing Submitted — You're Live",
+        "List Your Laundromat for Sale — 100% Free"
+      ],
+      "ssrDesc": "List your laundromat for sale in under 5 minutes. Free, no commission, no fees. Reach 78,000+ buyers with CLEANBI grade and financial summary.",
+      "clientDescs": [
+        "Your laundromat listing is now live on WashBizHub. 78K+ buyers, investors, and brokers can see it. No commission, no hidden fees.",
+        "List your laundromat in under 5 minutes — no commission, no listing fees. Reach 78,000+ qualified buyers, investors, and brokers. CLEANBI grade included."
+      ],
+      "files": [
+        "client/src/pages/list-your-laundromat.tsx"
+      ]
+    },
+    {
+      "path": "/compare-listings",
+      "titleMatch": false,
+      "descMatch": false,
+      "ssrTitle": "Compare Laundromat Listings Side-by-Side — CLEANBI Scores",
+      "clientTitles": [
+        "Listing Comparison — Side by Side Analysis"
+      ],
+      "ssrDesc": "Compare 2-3 laundromat listings side-by-side with CLEANBI scores, financial metrics, and auto-generated pros/cons to find your best deal.",
+      "clientDescs": [
+        "Compare 2–3 laundromat listings with CLEANBI scores, financials, equipment counts, and auto-generated pros and cons. Winner highlighted per metric."
+      ],
+      "files": [
+        "client/src/pages/listing-comparison.tsx"
+      ]
+    },
+    {
+      "path": "/machine-scanner",
+      "titleMatch": false,
+      "descMatch": false,
+      "ssrTitle": "Machine Scanner — Identify Any Commercial Washer or Dryer",
+      "clientTitles": [
+        "Machine Scanner — ID Any Laundry Machine"
+      ],
+      "ssrDesc": "Snap a photo or enter a serial number. Get full specs, age, market value, common issues, and compatible parts across 71 models and 14 brands.",
+      "clientDescs": [
+        "Snap a photo of any commercial washer or dryer serial plate. AI identifies the brand, model, specs, and market value. Add to fleet or get a quote."
+      ],
+      "files": [
+        "client/src/pages/machine-scanner.tsx"
+      ]
+    },
+    {
+      "path": "/marketplace",
+      "titleMatch": false,
+      "descMatch": false,
+      "ssrTitle": "Laundromats for Sale — Browse CLEANBI-Scored Listings",
+      "clientTitles": [
+        "Laundromats for Sale — Listings with CLEANBI Scores"
+      ],
+      "ssrDesc": "Browse laundromats for sale near you. Every listing includes a CLEANBI location score, verified financials, and broker contact. Filter by state and price.",
+      "clientDescs": [
+        "Browse laundromats for sale nationwide. Every listing includes a CLEANBI location grade, financials, and broker contact. Filter by state, price, and revenue."
+      ],
+      "files": [
+        "client/src/pages/marketplace.tsx"
+      ]
+    },
+    {
+      "path": "/my-laundromat",
+      "titleMatch": false,
+      "descMatch": false,
+      "ssrTitle": "My Laundromat — Owner Dashboard with Live Valuation",
+      "clientTitles": [
+        "My Laundromat — Owner's Dashboard"
+      ],
+      "ssrDesc": "Track your laundromat's value in real time. 4-method valuation, financial trends, equipment tracking, competition radar, and What-If scenarios.",
+      "clientDescs": [
+        "Track your laundromat's live valuation, financials, equipment, and competition. The most complete business intelligence dashboard for laundromat owners."
+      ],
+      "files": [
+        "client/src/pages/my-laundromat.tsx"
+      ]
+    },
+    {
+      "path": "/potential-value-calculator",
+      "titleMatch": false,
+      "descMatch": false,
+      "ssrTitle": "Potential vs Actual Value — Laundromat Calculator",
+      "clientTitles": [
+        "Potential vs Actual Value Calculator"
+      ],
+      "ssrDesc": "Calculate how much of a laundromat asking price is actual revenue vs unrealized potential (WDF, PUD, vending). Free buyer protection tool.",
+      "clientDescs": [
+        "See how much of a laundromat's asking price is based on potential vs actual revenue. Avoid overpaying by separating real earnings from seller projections."
+      ],
+      "files": [
+        "client/src/pages/potential-value-calculator.tsx"
+      ]
+    },
+    {
+      "path": "/retool-calculator",
+      "titleMatch": false,
+      "descMatch": false,
+      "ssrTitle": "Retool ROI Calculator — Laundromat Equipment Upgrade (Free)",
+      "clientTitles": [
+        "Retool ROI Calculator — Equipment Payback"
+      ],
+      "ssrDesc": "Calculate your payback period for new laundromat equipment. See utility savings, revenue lift, and 5-year ROI for Dexter & Continental Girbau upgrades.",
+      "clientDescs": [
+        "Calculate your payback period when replacing old laundromat equipment. See utility savings, revenue gains, and 5-year ROI for new washer and dryer upgrades."
+      ],
+      "files": [
+        "client/src/pages/retool-calculator.tsx"
+      ]
+    },
+    {
+      "path": "/roi-calculator",
+      "titleMatch": false,
+      "descMatch": false,
+      "ssrTitle": "Laundromat ROI Calculator — See Your Returns (Free)",
+      "clientTitles": [
+        "Laundromat ROI Calculator — Free Investment Tool"
+      ],
+      "ssrDesc": "Will this laundromat make money? Enter your numbers and see projected ROI, cash-on-cash return, and payback period. Free — no signup required.",
+      "clientDescs": [
+        "Calculate your laundromat's return on investment for free. Get cash-on-cash return, cap rate, payback period, and monthly cash flow projections instantly."
+      ],
+      "files": [
+        "client/src/pages/roi-calculator.tsx"
+      ]
+    },
+    {
+      "path": "/startup-cost-estimator",
+      "titleMatch": false,
+      "descMatch": false,
+      "ssrTitle": "How Much Does It Cost to Open a Laundromat? (Free Estimator)",
+      "clientTitles": [
+        "Laundromat Startup Cost Estimator (Free)"
+      ],
+      "ssrDesc": "Estimate total laundromat startup costs: equipment, buildout, permits, deposits, and working capital. Free — get a realistic 2025-2026 budget in 60 seconds.",
+      "clientDescs": [
+        "Estimate total laundromat startup costs: equipment, buildout, permits, deposits, and working capital. Get a realistic 2026 budget in under 60 seconds."
+      ],
+      "files": [
+        "client/src/pages/startup-cost-estimator.tsx"
+      ]
+    }
+  ],
+  "missingInSSR": [
+    {
+      "path": "/broker-partners",
+      "files": [
+        "client/src/pages/broker-partners.tsx"
+      ]
+    },
+    {
+      "path": "/buy-laundromat",
+      "files": [
+        "client/src/pages/buy-laundromat.tsx"
+      ]
+    },
+    {
+      "path": "/competitor-dashboard",
+      "files": [
+        "client/src/pages/competitor-dashboard.tsx"
+      ]
+    },
+    {
+      "path": "/equipment-mix-optimizer",
+      "files": [
+        "client/src/pages/equipment-mix-optimizer.tsx"
+      ]
+    },
+    {
+      "path": "/funding/advance-funds-network",
+      "files": [
+        "client/src/pages/funding/advance-funds-network.tsx"
+      ]
+    },
+    {
+      "path": "/funding/david-allen-capital",
+      "files": [
+        "client/src/pages/funding/david-allen-capital.tsx"
+      ]
+    },
+    {
+      "path": "/funding/gokapital",
+      "files": [
+        "client/src/pages/funding/gokapital.tsx"
+      ]
+    },
+    {
+      "path": "/funding/national-business-capital",
+      "files": [
+        "client/src/pages/funding/national-business-capital.tsx"
+      ]
+    },
+    {
+      "path": "/funding/preferred-funding-group",
+      "files": [
+        "client/src/pages/funding/preferred-funding-group.tsx"
+      ]
+    },
+    {
+      "path": "/funding/rok-financial",
+      "files": [
+        "client/src/pages/funding/rok-financial.tsx"
+      ]
+    },
+    {
+      "path": "/funding/south-end-capital",
+      "files": [
+        "client/src/pages/funding/south-end-capital.tsx"
+      ]
+    },
+    {
+      "path": "/laundromat-industry-report-2026",
+      "files": [
+        "client/src/pages/industry-report-2026.tsx"
+      ]
+    },
+    {
+      "path": "/join-directory",
+      "files": [
+        "client/src/pages/join-directory.tsx"
+      ]
+    },
+    {
+      "path": "/larrys-command-center",
+      "files": [
+        "client/src/pages/larrys-command-center.tsx"
+      ]
+    },
+    {
+      "path": "/larrys-content-empire",
+      "files": [
+        "client/src/pages/larrys-content-empire.tsx"
+      ]
+    },
+    {
+      "path": "/larrys-editor",
+      "files": [
+        "client/src/pages/larrys-editor.tsx"
+      ]
+    },
+    {
+      "path": "/laundromat-bible",
+      "files": [
+        "client/src/pages/laundromat-bible.tsx"
+      ]
+    },
+    {
+      "path": "/list-on-washbizhub",
+      "files": [
+        "client/src/pages/list-on-washbizhub.tsx"
+      ]
+    },
+    {
+      "path": "/list-services",
+      "files": [
+        "client/src/pages/list-services.tsx"
+      ]
+    },
+    {
+      "path": "/listing-form",
+      "files": [
+        "client/src/pages/listing-form.tsx"
+      ]
+    },
+    {
+      "path": "/on-premise-laundry/${config.slug}",
+      "files": [
+        "client/src/pages/opl-industry-page.tsx"
+      ]
+    },
+    {
+      "path": "/pricing-elasticity",
+      "files": [
+        "client/src/pages/pricing-elasticity.tsx"
+      ]
+    },
+    {
+      "path": "/qr-generator",
+      "files": [
+        "client/src/pages/qr-generator.tsx"
+      ]
+    },
+    {
+      "path": "/service-tech-academy",
+      "files": [
+        "client/src/pages/service-tech-academy.tsx"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,550 @@
+{
+ "8": [
+  {
+   "xref": 46,
+   "y": 73.7,
+   "x": 141.4,
+   "w": 258,
+   "h": 231,
+   "ext": "jpeg",
+   "label": "ROLLER&SEAL"
+  },
+  {
+   "xref": 48,
+   "y": 109.2,
+   "x": 123.7,
+   "w": 554,
+   "h": 105,
+   "ext": "jpeg",
+   "label": "Belt"
+  },
+  {
+   "xref": 48,
+   "y": 137.2,
+   "x": 123.7,
+   "w": 554,
+   "h": 105,
+   "ext": "jpeg",
+   "label": "Belt"
+  },
+  {
+   "xref": 67,
+   "y": 157.7,
+   "x": 138.1,
+   "w": 313,
+   "h": 231,
+   "ext": "jpeg",
+   "label": "lgnition control"
+  },
+  {
+   "xref": 72,
+   "y": 185.8,
+   "x": 138.2,
+   "w": 313,
+   "h": 230,
+   "ext": "jpeg",
+   "label": "Spark needle"
+  },
+  {
+   "xref": 74,
+   "y": 213.7,
+   "x": 142.4,
+   "w": 242,
+   "h": 230,
+   "ext": "jpeg",
+   "label": "Ignition cable"
+  },
+  {
+   "xref": 76,
+   "y": 241.7,
+   "x": 142.8,
+   "w": 236,
+   "h": 231,
+   "ext": "jpeg",
+   "label": "Gas valve"
+  },
+  {
+   "xref": 78,
+   "y": 269.8,
+   "x": 141.6,
+   "w": 256,
+   "h": 230,
+   "ext": "jpeg",
+   "label": "Fan blade"
+  },
+  {
+   "xref": 78,
+   "y": 297.7,
+   "x": 141.6,
+   "w": 256,
+   "h": 230,
+   "ext": "jpeg",
+   "label": "Fan blade"
+  },
+  {
+   "xref": 80,
+   "y": 325.7,
+   "x": 141.2,
+   "w": 262,
+   "h": 231,
+   "ext": "jpeg",
+   "label": "Fan motor"
+  },
+  {
+   "xref": 82,
+   "y": 353.8,
+   "x": 147.1,
+   "w": 163,
+   "h": 230,
+   "ext": "jpeg",
+   "label": "motor"
+  },
+  {
+   "xref": 82,
+   "y": 381.7,
+   "x": 147.1,
+   "w": 163,
+   "h": 230,
+   "ext": "jpeg",
+   "label": "motor"
+  },
+  {
+   "xref": 84,
+   "y": 409.7,
+   "x": 137.1,
+   "w": 330,
+   "h": 231,
+   "ext": "jpeg",
+   "label": "limit thermostat"
+  },
+  {
+   "xref": 50,
+   "y": 437.8,
+   "x": 141.6,
+   "w": 257,
+   "h": 230,
+   "ext": "jpeg",
+   "label": "limit thermostat"
+  },
+  {
+   "xref": 52,
+   "y": 465.7,
+   "x": 137.0,
+   "w": 332,
+   "h": 230,
+   "ext": "jpeg",
+   "label": "limit thermostat"
+  },
+  {
+   "xref": 54,
+   "y": 493.7,
+   "x": 140.4,
+   "w": 276,
+   "h": 231,
+   "ext": "jpeg",
+   "label": "limit thermostat"
+  },
+  {
+   "xref": 56,
+   "y": 521.8,
+   "x": 138.3,
+   "w": 310,
+   "h": 230,
+   "ext": "jpeg",
+   "label": "Temperature probe"
+  },
+  {
+   "xref": 58,
+   "y": 549.7,
+   "x": 128.5,
+   "w": 474,
+   "h": 230,
+   "ext": "jpeg",
+   "label": "front Controller"
+  },
+  {
+   "xref": 61,
+   "y": 605.8,
+   "x": 130.6,
+   "w": 439,
+   "h": 230,
+   "ext": "jpeg",
+   "label": "main Controller"
+  },
+  {
+   "xref": 63,
+   "y": 633.7,
+   "x": 140.5,
+   "w": 275,
+   "h": 230,
+   "ext": "jpeg",
+   "label": "Coin Acceptor"
+  },
+  {
+   "xref": 65,
+   "y": 689.8,
+   "x": 137.7,
+   "w": 321,
+   "h": 230,
+   "ext": "jpeg",
+   "label": "Swivel lock"
+  },
+  {
+   "xref": 70,
+   "y": 718.2,
+   "x": 135.4,
+   "w": 1280,
+   "h": 653,
+   "ext": "jpeg",
+   "label": "Door glass"
+  },
+  {
+   "xref": 70,
+   "y": 746.3,
+   "x": 135.4,
+   "w": 1280,
+   "h": 653,
+   "ext": "jpeg",
+   "label": "Door glass"
+  },
+  {
+   "xref": 2026,
+   "y": 773.8,
+   "x": 128.1,
+   "w": 480,
+   "h": 230,
+   "ext": "jpeg",
+   "label": "Door seal"
+  }
+ ],
+ "9": [
+  {
+   "xref": 2026,
+   "y": 28.9,
+   "x": 128.1,
+   "w": 480,
+   "h": 230,
+   "ext": "jpeg",
+   "label": "Door seal"
+  },
+  {
+   "xref": 88,
+   "y": 56.9,
+   "x": 141.6,
+   "w": 256,
+   "h": 231,
+   "ext": "jpeg",
+   "label": "Ac contactor"
+  },
+  {
+   "xref": 90,
+   "y": 85.0,
+   "x": 135.0,
+   "w": 366,
+   "h": 230,
+   "ext": "jpeg",
+   "label": "Micro Switch"
+  }
+ ],
+ "10": [
+  {
+   "xref": 96,
+   "y": 58.0,
+   "x": 169.4,
+   "w": 342,
+   "h": 170,
+   "ext": "jpeg",
+   "label": "Belt"
+  },
+  {
+   "xref": 96,
+   "y": 86.0,
+   "x": 169.4,
+   "w": 342,
+   "h": 170,
+   "ext": "jpeg",
+   "label": "Belt"
+  },
+  {
+   "xref": 96,
+   "y": 114.0,
+   "x": 169.4,
+   "w": 342,
+   "h": 170,
+   "ext": "jpeg",
+   "label": "Belt"
+  },
+  {
+   "xref": 98,
+   "y": 138.5,
+   "x": 169.4,
+   "w": 342,
+   "h": 230,
+   "ext": "jpeg",
+   "label": "Inlet valve assembly"
+  },
+  {
+   "xref": 112,
+   "y": 166.4,
+   "x": 172.7,
+   "w": 287,
+   "h": 230,
+   "ext": "jpeg",
+   "label": "Solenoid valve"
+  },
+  {
+   "xref": 114,
+   "y": 194.4,
+   "x": 173.6,
+   "w": 272,
+   "h": 230,
+   "ext": "jpeg",
+   "label": "Solenoid valve"
+  },
+  {
+   "xref": 116,
+   "y": 222.4,
+   "x": 174.6,
+   "w": 253,
+   "h": 231,
+   "ext": "jpeg",
+   "label": "Solenoid valve"
+  },
+  {
+   "xref": 118,
+   "y": 253.0,
+   "x": 169.4,
+   "w": 342,
+   "h": 188,
+   "ext": "jpeg",
+   "label": "O-ring"
+  },
+  {
+   "xref": 118,
+   "y": 280.9,
+   "x": 169.4,
+   "w": 342,
+   "h": 188,
+   "ext": "jpeg",
+   "label": "O-ring"
+  },
+  {
+   "xref": 120,
+   "y": 310.8,
+   "x": 169.4,
+   "w": 342,
+   "h": 157,
+   "ext": "jpeg",
+   "label": "Door lock solenoid"
+  },
+  {
+   "xref": 122,
+   "y": 334.4,
+   "x": 179.3,
+   "w": 177,
+   "h": 230,
+   "ext": "jpeg",
+   "label": "Micro Switch"
+  },
+  {
+   "xref": 124,
+   "y": 418.4,
+   "x": 170.1,
+   "w": 330,
+   "h": 230,
+   "ext": "jpeg",
+   "label": "Bearing"
+  },
+  {
+   "xref": 124,
+   "y": 446.4,
+   "x": 170.1,
+   "w": 330,
+   "h": 230,
+   "ext": "jpeg",
+   "label": "Bearing"
+  },
+  {
+   "xref": 126,
+   "y": 474.4,
+   "x": 170.1,
+   "w": 330,
+   "h": 231,
+   "ext": "jpeg",
+   "label": "Bearing"
+  },
+  {
+   "xref": 124,
+   "y": 502.4,
+   "x": 170.1,
+   "w": 330,
+   "h": 230,
+   "ext": "jpeg",
+   "label": "Bearing"
+  },
+  {
+   "xref": 124,
+   "y": 530.4,
+   "x": 170.1,
+   "w": 330,
+   "h": 230,
+   "ext": "jpeg",
+   "label": "Bearing"
+  },
+  {
+   "xref": 100,
+   "y": 558.4,
+   "x": 169.6,
+   "w": 337,
+   "h": 231,
+   "ext": "jpeg",
+   "label": "oil seal"
+  },
+  {
+   "xref": 102,
+   "y": 586.4,
+   "x": 169.6,
+   "w": 337,
+   "h": 230,
+   "ext": "jpeg",
+   "label": "oil seal"
+  },
+  {
+   "xref": 102,
+   "y": 614.4,
+   "x": 169.6,
+   "w": 337,
+   "h": 230,
+   "ext": "jpeg",
+   "label": "oil seal"
+  },
+  {
+   "xref": 104,
+   "y": 642.4,
+   "x": 169.7,
+   "w": 337,
+   "h": 231,
+   "ext": "jpeg",
+   "label": "Water seal"
+  },
+  {
+   "xref": 106,
+   "y": 670.4,
+   "x": 169.7,
+   "w": 337,
+   "h": 230,
+   "ext": "jpeg",
+   "label": "Water seal"
+  },
+  {
+   "xref": 106,
+   "y": 698.4,
+   "x": 169.7,
+   "w": 337,
+   "h": 230,
+   "ext": "jpeg",
+   "label": "Water seal"
+  }
+ ],
+ "11": [
+  {
+   "xref": 131,
+   "y": 37.0,
+   "x": 173.4,
+   "w": 275,
+   "h": 231,
+   "ext": "jpeg",
+   "label": "Coin Acceptor"
+  },
+  {
+   "xref": 133,
+   "y": 65.0,
+   "x": 173.2,
+   "w": 278,
+   "h": 230,
+   "ext": "jpeg",
+   "label": "witching power"
+  },
+  {
+   "xref": 135,
+   "y": 93.0,
+   "x": 174.6,
+   "w": 255,
+   "h": 230,
+   "ext": "jpeg",
+   "label": "witching power"
+  },
+  {
+   "xref": 137,
+   "y": 121.0,
+   "x": 180.4,
+   "w": 159,
+   "h": 231,
+   "ext": "jpeg",
+   "label": "Inverter"
+  },
+  {
+   "xref": 139,
+   "y": 149.0,
+   "x": 180.4,
+   "w": 159,
+   "h": 230,
+   "ext": "jpeg",
+   "label": "Inverter"
+  },
+  {
+   "xref": 141,
+   "y": 177.2,
+   "x": 169.4,
+   "w": 342,
+   "h": 225,
+   "ext": "jpeg",
+   "label": "Motor"
+  },
+  {
+   "xref": 141,
+   "y": 205.3,
+   "x": 169.4,
+   "w": 342,
+   "h": 225,
+   "ext": "jpeg",
+   "label": "Motor"
+  },
+  {
+   "xref": 143,
+   "y": 237.0,
+   "x": 169.4,
+   "w": 342,
+   "h": 164,
+   "ext": "jpeg",
+   "label": "Door handle"
+  },
+  {
+   "xref": 145,
+   "y": 265.8,
+   "x": 169.4,
+   "w": 342,
+   "h": 150,
+   "ext": "jpeg",
+   "label": "Door glass"
+  },
+  {
+   "xref": 145,
+   "y": 293.9,
+   "x": 169.4,
+   "w": 342,
+   "h": 150,
+   "ext": "jpeg",
+   "label": "Door glass"
+  },
+  {
+   "xref": 147,
+   "y": 317.0,
+   "x": 173.7,
+   "w": 270,
+   "h": 230,
+   "ext": "jpeg",
+   "label": "Coin box"
+  }
+ ]
+}

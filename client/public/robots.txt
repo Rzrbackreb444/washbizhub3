@@ -1,0 +1,175 @@
+# WashBizHub - #1 Laundromat Resource & Education Hub
+# https://washbizhub.com
+# Total indexed content: 807+ blog posts, 120+ calculators & tools, 2000+ error codes
+
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /_next/
+Disallow: /private/
+Disallow: /auth/callback
+Disallow: /dashboard
+Disallow: /settings
+Disallow: /messages
+Disallow: /my-dashboard
+Disallow: /my-library
+Disallow: /my-business
+Disallow: /notifications
+Disallow: /billing
+Disallow: /onboarding
+Disallow: /broker-dashboard
+Disallow: /vendor-dashboard
+Disallow: /seller-dashboard
+Disallow: /affiliate-dashboard
+Disallow: /publishing-dashboard
+Disallow: /profile
+Disallow: /account
+Crawl-delay: 1
+
+# ============================================================================
+# SITEMAPS
+# ============================================================================
+Sitemap: https://washbizhub.com/sitemap_index.xml
+Sitemap: https://washbizhub.com/sitemap.xml
+Sitemap: https://washbizhub.com/sitemap-blogs.xml
+Sitemap: https://washbizhub.com/sitemap-listings.xml
+Sitemap: https://washbizhub.com/sitemap-error-codes.xml
+Sitemap: https://washbizhub.com/sitemap-resources.xml
+Sitemap: https://washbizhub.com/sitemap-courses.xml
+Sitemap: https://washbizhub.com/sitemap-forum.xml
+Sitemap: https://washbizhub.com/sitemap-vendors.xml
+
+# ============================================================================
+# SEARCH ENGINE SPECIFIC RULES
+# ============================================================================
+User-agent: Googlebot
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /private/
+Disallow: /auth/callback
+Disallow: /dashboard
+Disallow: /settings
+Disallow: /messages
+Crawl-delay: 0
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /private/
+
+User-agent: Slurp
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+
+User-agent: DuckDuckBot
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+
+User-agent: Yandex
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
+
+User-agent: LinkedInBot
+Allow: /
+
+# ============================================================================
+# AI CRAWLERS - AEO OPTIMIZATION (Answer Engine Optimization)
+# Allow AI systems to index content for AI-generated answers
+# ============================================================================
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+
+User-agent: anthropic-ai
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+
+User-agent: Claude-Web
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+
+User-agent: Cohere-ai
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+
+User-agent: YouBot
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+
+User-agent: CCBot
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+
+User-agent: meta-externalagent
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+
+User-agent: Meta-ExternalFetcher
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+
+# ============================================================================
+# RATE LIMIT AGGRESSIVE BOTS
+# ============================================================================
+User-agent: AhrefsBot
+Crawl-delay: 10
+Disallow: /api/
+Disallow: /admin/
+
+User-agent: SemrushBot
+Crawl-delay: 10
+Disallow: /api/
+Disallow: /admin/
+
+User-agent: MJ12bot
+Crawl-delay: 10
+Disallow: /api/
+Disallow: /admin/
+
+User-agent: DotBot
+Crawl-delay: 10
+Disallow: /api/
+Disallow: /admin/

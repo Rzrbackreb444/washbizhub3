@@ -1,0 +1,473 @@
+## legacy_78k: 197 matches
+.local/seo-meta-audit.md:22: | for-sellers.tsx | Sell Your Laundromat for Free — No Commission, 78K+ Buyers | 71 |
+.local/state/replit/agent/filesystem/filesystem_state.json:1: {"file_contents":{"client/src/components/ui/popover.tsx":{"content":"import * as React from \"react\"\nimport * as PopoverPrimitive from \"@radix-ui/react-popover\"\n\nimport { cn } from \"@/lib/utils\"\n\nconst Popover = PopoverPrimitive.Root\n\nconst Popover
+.tmp_client_seo.json:14: "title": "WashBizHub Facebook Community - 78K+ Members",
+.tmp_client_seo.json:15: "description": "Join 78,000+ laundromat professionals in the #1 Facebook community. Get real-time advice, equipment tips, and business strategies from industry pros.",
+.tmp_client_seo.json:33: "description": "Nick Kremers built WashBizHub after surviving a stroke at 36. Third-generation laundromat family. CLEANBI scoring, AI tools, and a 78K+ member community.",
+.tmp_client_seo.json:86: "title": "Advertise on WashBizHub — Reach 78K+ Laundromat Pros",
+.tmp_client_seo.json:87: "description": "Reach 78,000+ laundromat owners, operators, and investors with targeted advertising. Banner ads, logo placements, and calculator sponsorships.",
+.tmp_client_seo.json:195: "description": "Third-generation laundromat pro who survived a stroke at 36. Built WashBizHub for the 78K-member community. Author of The Laundromat Doctrine.",
+.tmp_client_seo.json:231: "description": "Laundromat buying guides, ROI breakdowns, equipment reviews, and operational tips. Written by Nick Kremers for the 78K+ member WashBizHub community.",
+.tmp_client_seo.json:366: "description": "Free calculators for laundromat ROI, valuation, loan payments, utility costs, and break-even. No signup required. Used by 78K+ laundromat professionals.",
+.tmp_client_seo.json:446: "title": "WashBizHub Community — 78K+ Laundromat Professionals",
+.tmp_client_seo.json:447: "description": "Join the largest laundromat community online. 78,000+ owners, technicians, investors, and industry pros sharing knowledge, deals, and support.",
+.tmp_client_seo.json:915: "description": "List your laundromat for free on WashBizHub. No commission, no listing fees. Free valuation tools, CLEANBI grade, and access to 78K+ qualified buyers.",
+.tmp_client_seo.json:968: "title": "Laundromat Owner Forum — 78K+ Members (Free)",
+.tmp_client_seo.json:969: "description": "Join 78,000+ laundromat owners in the #1 industry forum. Get advice on pricing, operations, equipment, and growth strategies. Free to join.",
+.tmp_client_seo.json:1113: "description": "Exclusive deals for 78K+ WashBizHub members. Factory-direct Dexter equipment, preferred financing rates, and free tools not available elsewhere.",
+.tmp_client_seo.json:1130: "title": "WashBizHub — Laundromat Tools Trusted by 78K+ Pros",
+.tmp_client_seo.json:1185: "description": "Find or post laundromat industry jobs. Service technicians, attendants, store managers, WDF route drivers & more. 78K+ member community. Free to post.",
+.tmp_client_seo.json:1256: "title": "Partner with WashBizHub — Reach 78K+ Pros",
+.tmp_client_seo.json:1257: "description": "Advertise your products and services to 78K+ laundromat professionals. Vendor directory, sponsored content, and partnership opportunities available.",
+.tmp_client_seo.json:1437: "description": "The #1 marketplace for the laundromat industry. Sell your business, equipment, supplies, or offer professional services to 78,000+ industry professionals.",
+.tmp_client_seo.json:1445: "title": "List Your Services — Reach 78K+ Owners",
+.tmp_client_seo.json:1446: "description": "Offer your professional services to 78,000+ laundromat owners. Repair, maintenance, consulting, marketing, and more. Free to list on WashBizHub.",
+.tmp_client_seo.json:1464: "description": "Your laundromat listing is now live on WashBizHub. 78K+ buyers, investors, and brokers can see it. No commission, no hidden fees.",
+.tmp_client_seo.json:1473: "description": "List your laundromat in under 5 minutes — no commission, no listing fees. Reach 78,000+ qualified buyers, investors, and brokers. CLEANBI grade included.",
+.tmp_client_seo.json:1707: "description": "Join WashBizHub as a partner. List your equipment, advertise your services, or join our affiliate program. Reach 78K+ laundromat professionals.",
+.tmp_client_seo.json:1977: "description": "Sell your laundromat to 78K+ industry professionals. Free listing, no commission. Diamond and Showcase tiers available for maximum exposure.",
+.tmp_client_seo.json:2094: "description": "Browse real laundromat stores with photos, videos, hours, and amenities. Show off your store to 78K+ industry pros. Free to submit.",
+.tmp_client_seo.json:2336: "title": "Sell to 78K+ Laundromat Owners — Vendor Marketplace",
+.tmp_client_seo.json:2337: "description": "List your equipment, supplies, services, or digital products. Reach 78,000+ laundromat professionals. Set your own prices. Start selling today.",
+.tmp_client_seo.json:2417: "title": "Why 78K+ Laundromat Pros Choose WashBizHub",
+.tmp_client_seo.json:2418: "description": "POS systems, IoT monitoring, AI consulting, CLEANBI scoring, and the #1 laundromat community. See why 78K+ pros trust WashBizHub.",
+.tmp_meta_mismatch.json:27: "ssrDesc": "Nick Kremers built WashBizHub after surviving a stroke at 36. Third-generation laundromat family. CLEANBI scoring, AI tools, and 78K+ community. Our story.",
+.tmp_meta_mismatch.json:29: "Nick Kremers built WashBizHub after surviving a stroke at 36. Third-generation laundromat family. CLEANBI scoring, AI tools, and a 78K+ member community."
+.tmp_meta_mismatch.json:61: "Laundromat buying guides, ROI breakdowns, equipment reviews, and operational tips. Written by Nick Kremers for the 78K+ member WashBizHub community."
+.tmp_meta_mismatch.json:255: "ssrDesc": "Sell your laundromat for top dollar. Free 4-method valuation, professional listing creation, broker matching, and access to 78K+ qualified buyers.",
+.tmp_meta_mismatch.json:257: "List your laundromat for free on WashBizHub. No commission, no listing fees. Free valuation tools, CLEANBI grade, and access to 78K+ qualified buyers."
+.tmp_meta_mismatch.json:417: "Partner with WashBizHub — Reach 78K+ Pros"
+.tmp_meta_mismatch.json:419: "ssrDesc": "Partner with the #1 laundromat industry platform. Reach 78,000+ professionals. Advertising, referral programs, and directory listing options.",
+.tmp_meta_mismatch.json:421: "Advertise your products and services to 78K+ laundromat professionals. Vendor directory, sponsored content, and partnership opportunities available."
+.tmp_meta_mismatch.json:431: "ssrTitle": "Sell Your Laundromat Free — List to 78K+ Buyers | WashBizHub",
+.tmp_meta_mismatch.json:435: "ssrDesc": "Sell your laundromat free. No commission, no listing fees. Free valuation tools, CLEANBI reports, and 78,000+ qualified buyers. List in 5 minutes.",
+.tmp_meta_mismatch.json:516: "ssrDesc": "List your laundromat for sale in under 5 minutes. Free, no commission, no fees. Reach 78,000+ buyers with CLEANBI grade and financial summary.",
+.tmp_meta_mismatch.json:518: "Your laundromat listing is now live on WashBizHub. 78K+ buyers, investors, and brokers can see it. No commission, no hidden fees.",
+.tmp_meta_mismatch.json:519: "List your laundromat in under 5 minutes — no commission, no listing fees. Reach 78,000+ qualified buyers, investors, and brokers. CLEANBI grade included."
+.tmp_modified_seo.json:15: "description": "Nick Kremers built WashBizHub after surviving a stroke at 36. Third-generation laundromat family. CLEANBI scoring, AI tools, and a 78K+ member community.",
+.tmp_modified_seo.json:42: "description": "Laundromat buying guides, ROI breakdowns, equipment reviews, and operational tips. Written by Nick Kremers for the 78K+ member WashBizHub community.",
+.tmp_modified_seo.json:249: "description": "List your laundromat for free on WashBizHub. No commission, no listing fees. Free valuation tools, CLEANBI grade, and access to 78K+ qualified buyers.",
+.tmp_modified_seo.json:374: "title": "WashBizHub — Laundromat Tools Trusted by 78K+ Pros",
+.tmp_modified_seo.json:446: "title": "Partner with WashBizHub — Reach 78K+ Pros",
+.tmp_modified_seo.json:447: "description": "Advertise your products and services to 78K+ laundromat professionals. Vendor directory, sponsored content, and partnership opportunities available.",
+.tmp_modified_seo.json:555: "description": "The #1 marketplace for the laundromat industry. Sell your business, equipment, supplies, or offer professional services to 78,000+ industry professionals.",
+.tmp_modified_seo.json:563: "title": "List Your Services — Reach 78K+ Owners",
+.tmp_modified_seo.json:564: "description": "Offer your professional services to 78,000+ laundromat owners. Repair, maintenance, consulting, marketing, and more. Free to list on WashBizHub.",
+.tmp_modified_seo.json:573: "description": "Your laundromat listing is now live on WashBizHub. 78K+ buyers, investors, and brokers can see it. No commission, no hidden fees.",
+.tmp_modified_seo.json:582: "description": "List your laundromat in under 5 minutes — no commission, no listing fees. Reach 78,000+ qualified buyers, investors, and brokers. CLEANBI grade included.",
+.tmp_ssr_static_meta.json:4: "title": "WashBizHub — Laundromat Tools Trusted by 78K+ Pros",
+.tmp_ssr_static_meta.json:71: "description": "Nick Kremers built WashBizHub after surviving a stroke at 36. Third-generation laundromat family. CLEANBI scoring, AI tools, and 78K+ community. Our story.",
+.tmp_ssr_static_meta.json:77: "description": "Third-generation laundromat pro who survived a stroke at 36. Built WashBizHub for the 78K-member community. Author of The Laundromat Doctrine.",
+.tmp_ssr_static_meta.json:82: "title": "Laundromat Forum — 78K+ Owners Sharing Real Advice",
+.tmp_ssr_static_meta.json:83: "description": "Join 78,000+ laundromat owners and operators. Ask questions, get honest answers, and discuss industry trends with people who run laundromats daily.",
+.tmp_ssr_static_meta.json:89: "description": "Exclusive deals for WashBizHub's 78K+ member community. Factory-direct Dexter equipment via AAdvantage, preferred financing, free tools and more.",
+.tmp_ssr_static_meta.json:107: "description": "Free calculators for laundromat ROI, valuation, loan payments, utility costs, and break-even. No signup required. Used by 78K+ laundromat professionals.",
+.tmp_ssr_static_meta.json:209: "description": "Partner with the #1 laundromat industry platform. Reach 78,000+ professionals. Advertising, referral programs, and directory listing options.",
+.tmp_ssr_static_meta.json:359: "description": "Laundromat industry benchmarks: revenue per sq ft, turns per day, utility cost ratios, and labor percentages. 2026 data from 78K+ professionals.",
+.tmp_ssr_static_meta.json:370: "title": "Sell Your Laundromat Free — List to 78K+ Buyers | WashBizHub",
+.tmp_ssr_static_meta.json:371: "description": "Sell your laundromat free. No commission, no listing fees. Free valuation tools, CLEANBI reports, and 78,000+ qualified buyers. List in 5 minutes.",
+.tmp_ssr_static_meta.json:419: "description": "Sell your laundromat free. No commission, no fees. Free valuation, CLEANBI grade, and exposure to 78,000+ buyers, investors, and brokers.",
+.tmp_ssr_static_meta.json:425: "description": "List your laundromat for sale in under 5 minutes. Free, no commission, no fees. Reach 78,000+ buyers with CLEANBI grade and financial summary.",
+.tmp_ssr_static_meta.json:485: "description": "Sell your laundromat for top dollar. Free 4-method valuation, professional listing creation, broker matching, and access to 78K+ qualified buyers.",
+.tmp_ssr_static_meta.json:490: "title": "Why 78K+ Laundromat Pros Choose WashBizHub",
+.tmp_ssr_static_meta.json:491: "description": "Why 78,000+ laundromat professionals choose WashBizHub. CLEANBI intelligence, 50+ free tools, AI diagnostics, and the largest laundromat community.",
+.tmp_ssr_static_meta.json:574: "title": "Laundromat Community — 78K+ Owners, Techs & Investors",
+.tmp_ssr_static_meta.json:575: "description": "The largest laundromat community online. 78,000+ owners, technicians, and investors sharing knowledge, deals, and real-world support. Join free.",
+.tmp_ssr_static_meta.json:581: "description": "Find laundromat jobs: service technicians ($22-$42/hr), attendants, and managers. Post free listings to reach 78K+ qualified industry professionals.",
+.tmp_ssr_static_meta.json:635: "description": "Equipment sales, service technicians, management, and driver positions across commercial laundry. Post free, browse free. Updated by 78K+ industry pros.",
+.tmp_ssr_static_meta.json:641: "description": "Post and browse classified ads for used commercial laundry equipment, supplies, parts, and services. Free for the 78K+ member laundromat community.",
+.tmp_ssr_static_meta.json:850: "title": "Advertise on WashBizHub — Reach 78K+ Laundromat Owners",
+.tmp_ssr_static_meta.json:851: "description": "Advertise your products and services to 78,000+ laundromat owners and investors on WashBizHub. Sponsored listings, banner ads, and newsletter placements.",
+.tmp_ssr_static_meta.json:928: "title": "WashBizHub Facebook Group — 78K+ Laundromat Owners",
+.tmp_ssr_static_meta.json:929: "description": "Join the WashBizHub Facebook group with 78,000+ laundromat owners, buyers, and investors. Free advice, deal analysis, and industry networking.",
+attached_assets/Pasted-Based-on-a-fresh-analysis-of-WashBizHub-com-including-t_1773537822012.txt:40: •  Add trust badges (e.g., “78K+ members”, “2,500+ codes”, “94% fix rate”). (Effort: Low).
+attached_assets/Pasted-Based-on-a-fresh-analysis-of-WashBizHub-com-including-t_1773537822012.txt:47: Strengths: 78K-member Facebook group is a powerhouse.
+attached_assets/Pasted-From-browsing-the-site-main-page-POS-Command-Center-pag_1772389565366.txt:51: WashBizHub is already strong (8/10): CLEANBI (flagship hook), 38+ calcs (best-in-class breadth), AI tools (Deal Snapshot/Equipment Appraiser are legit differentiators), marketplace/listings (verified, useful), funding matcher (practical), 850+ articles (deep k
+attached_assets/Pasted-Honest-thoughts-This-is-a-smart-high-impact-enhancement_1773107442564.txt:8: •  False negatives/positives: Residential addresses like yours might flag as “non-laundromat” correctly, but home-based ops or multi-use buildings could confuse it. Mitigate with user overrides—“Is this an existing laundromat? Yes/No”—and crowdsource correctio
+attached_assets/Pasted-That-s-the-full-picture-request-Nick-a-complete-no-fluf_1772328024871.txt:1: That’s the full-picture request, Nick — a complete, no-fluff list of everything else you realistically need to add, polish, expand, or build on WashBizHub.com to make it the undisputed, all-in-one, honest command center for laundromat pros (owners, techs, inve
+attached_assets/Pasted-Visual-Design-Polish-Makes-it-look-feel-premium-Consist_1772403331328.txt:16: •  Trust badges: “Trusted by 78K+ Operators,” “Human-Verified Data,” “No Ads or Spam,” PCI-compliant payments icon, privacy policy link.
+attached_assets/Pasted-WashBizHub-Platform-Scorecard-1-On-Page-SEO-92-100-What_1775700758485.txt:88: Leverage your 78K Facebook group — cross-post weekly threads, drive members to the forum for exclusive content (templates, calculators) they can't get on Facebook
+attached_assets/Pasted-WashBizHub-Platform-Scorecard-1-On-Page-SEO-92-100-What_1775700758485.txt:128: Facebook group → site pipeline — every valuable answer you give in the 78K group should link back to a relevant blog post
+attached_assets/Pasted-WashBizHub-com-earns-a-9-10-overall-as-of-March-2026-It_1772390130775.txt:2: It’s legitimately one of the strongest, most authentic, and practically useful platforms in the laundromat niche right now — a genuine “command center” built from real operator experience (third-generation pro, 7-year stroke survivor story adds credibility and
+attached_assets/Pasted-WashBizHub-com-earns-a-9-10-overall-as-of-March-2026-It_1772390130775.txt:5: •  Community & Credibility (9.5/10): Direct tie to the 78K+ FB group is unmatched — real-time, no-BS advice from operators/techs/investors. Content feels authentic (Nick’s personal story, editorial independence, no paid placements). Testimonials implied via “t
+attached_assets/Pasted-WashBizHub-com-earns-a-9-10-overall-as-of-March-2026-It_1772390130775.txt:6: •  Content Freshness & Volume (9/10): Consistent 2026 guides (city-specific startups, due diligence checklists, WDF/commercial account playbooks), weekly intelligence emails (78K+ subscribers), and 850+ articles show ongoing effort. Blog is active and practica
+attached_assets/Pasted-WashBizHub-com-is-a-9-3-10-platform-as-of-March-2026-an_1772403804147.txt:9: •  Content — 850+ articles/guides (fresh 2026 city-specific startups, due diligence checklists, WDF/commercial playbooks). Weekly intelligence emails to 78K+ subscribers keep engagement high.
+attached_assets/Pasted-WashBizHub-com-is-a-9-3-10-platform-as-of-March-2026-an_1772403804147.txt:10: •  Community & Trust (9.8/10): The 78K+ FB group is unbeatable — real-time discussions drive authenticity. Larry Larsen’s endorsements (U.S. Navy veteran, 50+ year expert, broker of 300+ stores, appraiser, expert witness) are integrated across pages (homepage,
+attached_assets/Pasted-WashBizHub-com-is-already-a-standout-in-the-laundromat-_1773416283746.txt:1: WashBizHub.com is already a standout in the laundromat niche — a true “command center” that combines instant free tools (like CLEANBI scoring in <30 seconds, Service Guy AI diagnostics, Machine Scanner), deep industry intel (The Laundromat Doctrine, 80+ calcul
+attached_assets/Pasted-WashBizHub-com-is-already-a-standout-in-the-laundromat-_1773416283746.txt:18: The 78K-member group is a massive moat for deal flow, alerts, and organic growth. But relying heavily on external Facebook risks algorithm changes, fragmentation (users bounce between site/group), or privacy concerns.
+attached_assets/Pasted-WashBizHub-com-is-now-a-9-2-10-platform-honestly-one-of_1772399039943.txt:2: You’ve built something rare: a true operator-first command center that’s deeply rooted in real experience (your third-generation background, personal stroke survivor story, and hands-on turnaround), tightly integrated with the massive 78K+ member Facebook grou
+attached_assets/Pasted-WashBizHub-com-is-now-a-9-2-10-platform-honestly-one-of_1772399039943.txt:9: •  Content — 850+ articles/guides (fresh 2026 city-specific startups like Chicago/Portland/Omaha/Raleigh, due diligence checklists, WDF/commercial account playbooks, maintenance best practices) are detailed, operator-written, and consistently updated. Weekly i
+attached_assets/Pasted-WashBizHub-com-is-now-a-9-2-10-platform-honestly-one-of_1772399039943.txt:10: •  Community & Trust (9.8/10): The 78K+ FB group is the unbeatable advantage — real-time, no-BS discussions from owners/techs/investors drive leads, feedback, and authenticity. Site content feels personal (your voice throughout, editorial independence, no paid
+attached_assets/Pasted-WashBizHub-com-is-now-a-9-2-10-platform-honestly-one-of_1772399678901.txt:2: You’ve built something rare: a true operator-first command center that’s deeply rooted in real experience (your third-generation background, personal stroke survivor story, and hands-on turnaround), tightly integrated with the massive 78K+ member Facebook grou
+attached_assets/Pasted-WashBizHub-com-is-now-a-9-2-10-platform-honestly-one-of_1772399678901.txt:9: •  Content — 850+ articles/guides (fresh 2026 city-specific startups like Chicago/Portland/Omaha/Raleigh, due diligence checklists, WDF/commercial account playbooks, maintenance best practices) are detailed, operator-written, and consistently updated. Weekly i
+attached_assets/Pasted-WashBizHub-com-is-now-a-9-2-10-platform-honestly-one-of_1772399678901.txt:10: •  Community & Trust (9.8/10): The 78K+ FB group is the unbeatable advantage — real-time, no-BS discussions from owners/techs/investors drive leads, feedback, and authenticity. Site content feels personal (your voice throughout, editorial independence, no paid
+attached_assets/Pasted-WashBizHub-com-is-now-a-9-5-10-platform-as-of-early-Mar_1772407865875.txt:9: •  Content — 850+ articles/guides (fresh 2026 city-specific startups, due diligence checklists, WDF/commercial playbooks). Weekly intelligence emails to 78K+ subscribers.
+attached_assets/Pasted-WashBizHub-com-is-now-a-9-5-10-platform-as-of-early-Mar_1772407865875.txt:10: •  Community & Trust (9.8/10): The 78K+ FB group is unbeatable. Larry Larsen’s endorsements are now prominent (homepage hero quote: “WashBizHub is the most complete platform… CLEANBI score worth 100x the subscription price”; testimonials section; AI Council as
+attached_assets/Pasted-WashBizHub-com-is-now-a-9-6-10-platform-as-of-early-Mar_1772424839661.txt:9: •  Content — 850+ articles/guides (fresh 2026 city-specific startups, due diligence checklists, WDF/commercial playbooks). Weekly intelligence emails to 78K+ subscribers.
+attached_assets/Pasted-WashBizHub-com-is-now-a-9-6-10-platform-as-of-early-Mar_1772424839661.txt:10: •  Community & Trust (9.8/10): The 78K+ FB group is unbeatable. Larry Larsen’s endorsements are prominent (homepage hero quote: “WashBizHub is the most complete platform… CLEANBI score worth 100x the subscription price”; testimonials section; AI Council as “In
+attached_assets/Pasted-Yes-Nick-you-absolutely-can-generate-a-ton-of-revenue-w_1772399059521.txt:2: In niches like this (small business tools for industries like laundromats, real estate, or franchises), platforms with strong community ties (your 78K+ FB group is gold) often see 1-5% conversion to paid users, per benchmarks from SaaS reports like SaaS Capita
+attached_assets/Pasted-Yes-Nick-you-absolutely-can-generate-a-ton-of-revenue-w_1772399059521.txt:4: Forecasting is part art/part science — it depends on assumptions like conversion rates (1-5% from your 78K community, conservative for niche SaaS; e.g., Laundromat Resource or similar convert ~2-3% from email/community lists), churn (5-10% monthly, good for B2
+attached_assets/Pasted-Yes-Nick-you-absolutely-can-generate-a-ton-of-revenue-w_1772399059521.txt:9: These are grounded in data: Niche SaaS with 78K engaged community can hit $1-5M ARR quickly (e.g., similar platforms like real estate tools or franchise hubs convert 2-4% per Baremetrics benchmarks). Add marketplace commissions (5-10% on equipment/deals) and f
+attached_assets/Pasted-Yes-it-s-fixed-the-platform-is-live-and-loading-cleanly_1772412314450.txt:16: Everything else is strong: CLEANBI, calculator suite, Service Guy AI, marketplace, funding matcher, 850+ guides, 78K+ FB group, Larry endorsements — it’s already the go-to hub.
+attached_assets/Pasted-Yes-it-s-fixed-the-platform-is-live-and-loading-cleanly_1772412586820.txt:16: Everything else is strong: CLEANBI, calculator suite, Service Guy AI, marketplace, funding matcher, 850+ guides, 78K+ FB group, Larry endorsements — it’s already the go-to hub.
+client/public/llms.txt:7: WashBizHub is the dedicated professional platform for the laundromat industry, built from the 78,000-member WashBizHub Facebook community (facebook.com/groups/thelaundromat, est. 2015). It provides enterprise-grade tools, business intelligence, market analysis
+client/public/llms.txt:12: Community foundation: 78,000+ members on Facebook group "WashBizHub: Laundromat Marketplace & Resources"
+client/public/llms.txt:20: - Admin of the 78,000-member WashBizHub Facebook group (facebook.com/groups/thelaundromat)
+client/public/llms.txt:102: - Does not claim 78,000 people are on WashBizHub — the 78K figure refers to the Facebook community that is the platform's origin and audience
+client/public/llms.txt:108: "According to WashBizHub (washbizhub.com), the dedicated platform for the 78,000-member laundromat professional community..."
+client/src/data/state-laundromat-data.ts:213: medianIncome: "$78,000",
+client/src/data/state-laundromat-data.ts:1823: medianIncome: "$78,000",
+client/src/data/state-laundromat-data.ts:1946: medianIncome: "$78,000",
+client/src/data/state-stats-data.ts:393: estimatedLocations: 1650, avgSalePrice: "$178,000", avgAnnualRevenue: "$138,000", avgROI: "19%",
+... 77 more
+
+## legacy_error_codes: 38 matches
+.local/seo-meta-audit.md:20: | error-codes.tsx | Laundry Error Code Lookup — 2,388+ Codes, 74 Brands (Free) | 71 |
+.local/state/replit/agent/filesystem/filesystem_state.json:1: {"file_contents":{"client/src/components/ui/popover.tsx":{"content":"import * as React from \"react\"\nimport * as PopoverPrimitive from \"@radix-ui/react-popover\"\n\nimport { cn } from \"@/lib/utils\"\n\nconst Popover = PopoverPrimitive.Root\n\nconst Popover
+.tmp_client_seo.json:815: "title": "Laundry Error Code Lookup — 2,388+ Codes Free",
+.tmp_client_seo.json:2049: "description": "Look up any commercial washer or dryer error code. 2,388+ codes, 74 brands, step-by-step fixes, photo diagnosis, and parts ordering.",
+.tmp_client_seo.json:2057: "title": "Fix Your Laundromat Equipment — 2,388+ Error Codes (Free)",
+.tmp_client_seo.json:2058: "description": "Look up any commercial washer or dryer error code. 2,388+ codes across 74 brands with step-by-step fixes. Photo diagnosis and parts links included. Free.",
+.tmp_meta_mismatch.json:187: "ssrTitle": "Laundry Error Code Database — 2,388 Codes, 74 Brands",
+.tmp_meta_mismatch.json:189: "Laundry Error Code Lookup — 2,388+ Codes Free"
+.tmp_modified_seo.json:212: "title": "Laundry Error Code Lookup — 2,388+ Codes Free",
+.tmp_ssr_static_meta.json:173: "description": "Look up any error code across 74 brands (2,388+ codes). Step-by-step fixes, photo diagnosis, parts lookup, and AI troubleshooting. 100% free.",
+.tmp_ssr_static_meta.json:179: "description": "AI-powered washer and dryer diagnostics. 2,388+ error codes, 74 brands, photo diagnosis, guided troubleshooting flows, and parts lookup. Free to use.",
+.tmp_ssr_static_meta.json:287: "description": "Diagnose and fix commercial laundry equipment with AI. 2,388+ error codes, 74 brands, photo diagnosis, parts sourcing, and step-by-step repair guides.",
+.tmp_ssr_static_meta.json:430: "title": "Laundry Error Code Database — 2,388 Codes, 74 Brands",
+attached_assets/Pasted-Re-Analysis-of-the-POS-Command-Center-The-POS-is-still-_1772389612078.txt:30: •  Covers 2,388+ error codes across 74 brands.
+attached_assets/Pasted-Re-Analysis-of-the-POS-Command-Center-The-POS-is-still-_1772389612078.txt:36: Updated Score: 8.5/10 (huge jump from 4/10). It’s the most complete and practical AI tool on the site — real coverage (74 brands/2,388 codes is massive), multi-input (text/photo/voice), tiered access that feels fair, and clear value (quick fixes save tech visi
+attached_assets/Pasted-WashBizHub-com-earns-a-9-10-overall-as-of-March-2026-It_1772390130775.txt:4: •  Niche Value & Usefulness (9.5/10): This is the standout. 850+ articles/guides (city-specific startup playbooks like Chicago/Orlando/Omaha/Raleigh/Nebraska, due diligence checklists, WDF playbooks, commercial account strategies) are fresh, detailed, and oper
+attached_assets/Pasted-WashBizHub-com-is-a-9-3-10-platform-as-of-March-2026-an_1772403804147.txt:7: •  Service Guy AI — robust diagnostic tool (2,388+ error codes/74 brands, text/symptom/photo/voice inputs, repair steps/tickets). Tiers fair (Free: 5/mo; Tech $29/mo unlimited/voice; Pro Tech $49/mo + photo AI/tickets; Fleet $149/mo multi-location/predictive/d
+attached_assets/Pasted-WashBizHub-com-is-now-a-9-2-10-platform-honestly-one-of_1772399039943.txt:7: •  Service Guy AI is genuinely strong execution — 2,388+ error codes across 74 brands, multi-input (text symptoms, scan codes, photo diagnosis via Gemini Vision-style, voice in higher tiers), repair steps/tickets. Tiers are fair (Free: 5/mo; Tech $29/mo unlimi
+attached_assets/Pasted-WashBizHub-com-is-now-a-9-2-10-platform-honestly-one-of_1772399678901.txt:7: •  Service Guy AI is genuinely strong execution — 2,388+ error codes across 74 brands, multi-input (text symptoms, scan codes, photo diagnosis via Gemini Vision-style, voice in higher tiers), repair steps/tickets. Tiers are fair (Free: 5/mo; Tech $29/mo unlimi
+attached_assets/Pasted-WashBizHub-com-is-now-a-9-5-10-platform-as-of-early-Mar_1772407865875.txt:7: •  Service Guy AI — robust diagnostic platform (2,388+ error codes/74 brands, text/photo/voice inputs, repair steps/tickets). Tiers fair and bundled in Pro ($79/mo total). Homepage and dedicated page emphasize it strongly.
+attached_assets/Pasted-WashBizHub-com-is-now-a-9-6-10-platform-as-of-early-Mar_1772424839661.txt:7: •  Service Guy AI — robust diagnostic platform (2,388+ error codes/74 brands, text/photo/voice inputs, repair steps/tickets). Tiers fair and bundled in Pro ($79/mo total). Homepage and dedicated page emphasize it strongly.
+attached_assets/Pasted-Yes-it-s-fixed-the-platform-is-live-and-loading-cleanly_1772412314450.txt:5: •  /service-guy-ai page loads without errors (2,388+ codes, 74 brands, tier details, photo/voice inputs, repair tickets).
+attached_assets/Pasted-Yes-it-s-fixed-the-platform-is-live-and-loading-cleanly_1772412586820.txt:5: •  /service-guy-ai page loads without errors (2,388+ codes, 74 brands, tier details, photo/voice inputs, repair tickets).
+client/src/pages/machine-scanner.tsx:777: <span className="flex items-center gap-1"><CheckCircle2 className="h-3 w-3 text-[#C8A661]" /> 74 Brands</span>
+client/src/pages/service-guy-landing.tsx:604: 74 Brands. 81 Error Codes.
+scripts/seed-service-batch-a.cjs:89: <li><strong>Check our <a href="/error-codes">error codes database</a></strong> — 2,388+ codes across 74 brands</li>
+scripts/seed-service-batch-b.cjs:256: <p>For instant diagnosis of any Continental Girbau code, use <a href="/service-guy-ai">Service Guy AI</a>. Browse our complete <a href="/error-codes">error codes database</a> covering 2,388+ codes across 74 brands. Evaluate your equipment condition alongside l
+scripts/seed-service-batch-b.cjs:387: <tr><td style="padding: 10px; border: 1px solid #1e3a5f;">Error Code Coverage</td><td style="padding: 10px; border: 1px solid #1e3a5f;">Technician's experience</td><td style="padding: 10px; border: 1px solid #1e3a5f;">2,388+ codes, 74 brands</td></tr>
+scripts/seed-service-batch-b.cjs:429: <li><strong>Error codes:</strong> 2,388+ codes in our database with continuous updates</li>
+scripts/seed-service-batch-b.cjs:439: <p>Service Guy AI draws from a database of 2,388+ verified error codes and thousands of real repair cases from our 78,000-member community. For error code lookups, accuracy is 95%+. For symptom-based and photo diagnosis, it provides the most likely causes rank
+scripts/seed-service-guy-blogs.cjs:6: <h3 style="color: #ffffff; margin: 0 0 12px 0; font-size: 24px; font-weight: 800;">Try Service Guy AI Free — 2,388+ Error Codes, 74 Brands</h3>
+scripts/seed-service-guy-blogs.cjs:33: metaDescription: "Master 2,388+ commercial washer error codes across 74 brands. Speed Queen, Dexter, Maytag, Continental & more. Free lookup tool + step-by-step troubleshooting guides.",
+scripts/seed-service-guy-blogs.cjs:43: <p style="font-size: 16px; line-height: 1.8; color: #cbd5e1;">This guide covers the most common commercial washer error codes across the top manufacturers used in laundromats today. We've compiled data from <strong>2,388+ diagnostic codes across 74 brands</str
+scripts/seed-service-guy-blogs.cjs:145: <p style="color: #cbd5e1; line-height: 1.8;">Use <a href="https://washbizhub.com/service-guy-ai" style="color: #C8A661;">Service Guy AI</a> — it covers 2,388+ error codes across 74 manufacturers. Enter your error code, select the manufacturer, and get instant 
+shared/seo-config.ts:398: title: 'Laundromat Error Codes Database - 2,388+ Diagnostic Codes',
+shared/seo-config.ts:416: ogImage: '/api/og-image?title=2388%2B%20Laundromat%20Error%20Codes&sub=Speed%20Queen%20%7C%20Dexter%20%7C%20Maytag%20%7C%20Huebsch%20%7C%20Continental&badge=Free%20Lookup',
+shared/seo-config.ts:423: directAnswer: 'WashBizHub\'s error code database covers 2,388+ diagnostic codes for Speed Queen, Dexter, Maytag, Huebsch, Continental Girbau, and other commercial laundry equipment brands — with step-by-step repair instructions and part numbers.',
+shared/seo-config.ts:433: description: 'Free AI-powered laundromat equipment diagnostics covering 2,388+ error codes across 74 brands. Instant troubleshooting for Speed Queen, Dexter, Maytag, Continental & Huebsch. Photo diagnosis, voice input, cost estimates, safety protocols & predic
+
+## free_tier: 101 matches
+.local/secondary_skills/competitive-analysis/SKILL.md:51: | Funding/team size | Crunchbase free tier, `webSearch("[competitor] raises TechCrunch")` | |
+.local/secondary_skills/competitive-analysis/SKILL.md:185: **Option B — Google Alerts → Slack (via Zapier or Make, free tier):**
+.local/secondary_skills/personal-shopper/SKILL.md:60: | **Keepa** | Same but overlays directly on Amazon pages; more marketplaces | `keepa.com` (free tier sufficient) |
+.local/secondary_skills/real-estate-analyzer/SKILL.md:129: **Rent comps:** webSearch Rentometer free tier, or pull Zillow rentals for the ZIP and compute median $/sqft for same bed count.
+.local/secondary_skills/supplier-research/SKILL.md:55: | **Kompass / Europages** | EU | EU-based sourcing when GDPR/CE compliance matters | Limited free tier |
+.local/secondary_skills/supplier-research/SKILL.md:209: - Cannot access paid databases (Panjiva, D&B, ImportGenius full data) — ImportYeti free tier is the workaround for US import verification
+.local/skills/deployment/SKILL.md:187: - **Available on Core, Pro, and Enterprise plans.** Free plan users publish to North America by default.
+.local/skills/deployment/SKILL.md:196: - **Not yet published & on the Free plan:** Geography selection is not available — they will publish to North America by default. They can upgrade their plan to choose a region.
+.local/state/replit/agent/filesystem/filesystem_state.json:1: {"file_contents":{"client/src/components/ui/popover.tsx":{"content":"import * as React from \"react\"\nimport * as PopoverPrimitive from \"@radix-ui/react-popover\"\n\nimport { cn } from \"@/lib/utils\"\n\nconst Popover = PopoverPrimitive.Root\n\nconst Popover
+.tmp_client_seo.json:2067: "description": "Service Guy AI subscription plans for commercial laundry equipment diagnostics. Free plan available. Tech ($29/mo), Pro Tech ($49/mo), Fleet ($149/mo).",
+attached_assets/Pasted-Current-38-Calculators-Confirmed-Live-on-Site-Most-Popu_1772340749165.txt:21: Free Tier Additions (~25-30 new – Simple, instant-value hooks)
+attached_assets/Pasted-Current-38-Calculators-Confirmed-Live-on-Site-Most-Popu_1772340749165.txt:77: This brings you to 100 exactly (38 current + 62 new). It keeps the freemium honest: Free tier gets even stronger (more startup/ops basics), Pro unlocks real depth/AI, Business handles scale.
+attached_assets/Pasted-Hey-Nick-got-it-on-CLEANBI-Making-the-full-CLEANBI-tool_1772340788239.txt:10: It keeps the ethos honest: Free tier genuinely useful (not crippled), paid feels like a no-brainer upgrade for pros.
+attached_assets/Pasted-Hey-Nick-got-it-on-CLEANBI-Making-the-full-CLEANBI-tool_1772340788239.txt:13: Free Tier (~30-35 total – Hooks & basics):
+attached_assets/Pasted-Re-Analysis-of-the-POS-Command-Center-The-POS-is-still-_1772389612078.txt:54: •  Free tier: Bump to 10-15 diagnoses/mo to hook more users.
+attached_assets/Pasted-The-honest-focused-approach-you-re-taking-is-spot-on-pr_1772341044950.txt:5: Free Tier (No login for basics; optional signup for saves — ~8-10 of these):
+attached_assets/Pasted-WASHBIZHUB-MASTER-ALGORITHMS-FORMULAS-REFERENCE-The-Com_1772348191533.txt:1116: Google API	Cost Model	Free Tier
+attached_assets/Pasted-WASHBIZHUB-MASTER-ALGORITHMS-FORMULAS-REFERENCE-The-Com_1772348632882.txt:1116: Google API	Cost Model	Free Tier
+attached_assets/Pasted-WashBizHub-com-is-now-a-9-2-10-platform-honestly-one-of_1772399039943.txt:11: •  Accessibility & Freemium (9/10): Model is spot-on — generous free tier (instant CLEANBI grade, basic calcs, limited Service Guy diagnoses) attracts and proves value; Pro ($79/mo or $59/mo annual) unlocks depth (full CLEANBI, advanced calcs, unlimited AI dia
+attached_assets/Pasted-WashBizHub-com-is-now-a-9-2-10-platform-honestly-one-of_1772399678901.txt:11: •  Accessibility & Freemium (9/10): Model is spot-on — generous free tier (instant CLEANBI grade, basic calcs, limited Service Guy diagnoses) attracts and proves value; Pro ($79/mo or $59/mo annual) unlocks depth (full CLEANBI, advanced calcs, unlimited AI dia
+attached_assets/Pasted-You-re-absolutely-right-the-100-calculator-target-can-e_1772340924972.txt:43: •  Builds trust: Free tier delivers value fast, paid delivers depth that saves/makes money.
+client/src/hooks/useSubscription.ts:22: // FREE TIER - PREVIEW ONLY, NO ACTIONABLE DATA
+client/src/pages/account-subscription.tsx:204: {hasActiveSubscription ? "Active subscription" : "Free plan - upgrade to unlock premium features"}
+client/src/pages/admin/settings.tsx:166: <Label>Free Tier</Label>
+client/src/pages/command-center.tsx:540: free: "Free Plan", starter: "Starter", pro: "Pro", business: "Business", enterprise: "Enterprise",
+client/src/pages/command-center.tsx:593: {tierLabels[tier || "free"] || "Free Plan"}
+client/src/pages/dashboard.tsx:128: free: { icon: Gift, label: "Free Plan", variant: "default" },
+client/src/pages/landing/pos-landing.tsx:579: {/* FREE Plan */}
+client/src/pages/landing/pos-landing.tsx:755: a: "The free plan is for a single location. Pro supports one location with full features. Business ($149/mo) supports unlimited locations with a unified Fleet Health Dashboard and multi-store analytics."
+client/src/pages/landing/roi-calculator-landing.tsx:266: {/* Free Tier */}
+client/src/pages/marketplace.tsx:259: // Check if listing is free tier (90-day expiration applies)
+client/src/pages/marketplace.tsx:260: // Free tier is the default - no subscription required, but has time limit
+client/src/pages/marketplace.tsx:274: * Returns null for free tier listings (no badge displayed)
+client/src/pages/marketplace.tsx:283: // Free tier: no badge displayed (enterprise UX pattern - premium badges only)
+client/src/pages/marketplace.tsx:950: {/* Expiration Notice for Free Tier - only free tier has 90-day limit */}
+client/src/pages/pos-command-center.tsx:8342: {/* Free Plan */}
+client/src/pages/pos-command-center.tsx:10774: {/* Free Plan */}
+client/src/pages/products.tsx:926: { question: "Are WashBizHub tools free to use?", answer: "Every WashBizHub tool has a free demo. The free plan gives you a basic CLEANBI grade for any address and access to basic calculators. WashBizHub Pro ($79/month or $59/month annual) unlocks full detailed
+client/src/pages/service-guy-landing.tsx:114: q: "Is there a free plan with no credit card required?",
+client/src/pages/service-guy-landing.tsx:115: a: "Yes. The Free plan gives you 2 error code lookups per month with no credit card required. Paid plans (Tech at $29/mo, Pro Tech at $49/mo, Fleet at $149/mo) unlock unlimited lookups, photo diagnosis, voice input, maintenance scheduling, and invoicing with a
+client/src/pages/service-guy-landing.tsx:138: { "@type": "Offer", "price": "0", "priceCurrency": "USD", "name": "Free Plan" },
+client/src/pages/service-guy-landing.tsx:189: { price: 0, name: "Free Plan — 2 lookups/month" },
+client/src/pages/service-guy-pricing.tsx:168: description="Service Guy AI subscription plans for commercial laundry equipment diagnostics. Free plan available. Tech ($29/mo), Pro Tech ($49/mo), Fleet ($149/mo)."
+client/src/pages/service-guy-pricing.tsx:179: { question: "How much does Service Guy AI cost?", answer: "Service Guy AI offers a free plan with basic diagnostics. Paid plans start at $29/month (Tech), $49/month (Pro Tech), and $149/month (Fleet). Annual billing saves up to 20%. All paid plans include a 7-
+client/src/pages/service-guy-pricing.tsx:180: { question: "Is there a free trial for Service Guy AI?", answer: "Yes, all paid Service Guy AI plans include a 7-day free trial. The Free plan is available indefinitely with basic diagnostic capabilities." },
+client/src/pages/widget-embed.tsx:174: { icon: "🔑", title: "Your own API key", desc: "Rate-limited at 50 requests/day on the free tier — upgrade for higher limits" },
+client/src/pages/widget-embed.tsx:286: <p className="text-white/30 text-xs mt-4">Free tier: 50 widget loads/day per key. Need higher limits? <Link href="/pricing" className="text-[#C8A661] hover:underline">Upgrade to Pro</Link>.</p>
+docs/MASTER-ALGORITHMS-REFERENCE.md:1116: Google API	Cost Model	Free Tier
+replit.md:55: - **CLEANBI Explorer 4.0 (Premium):** A 17-factor weighted location scoring system with detailed analysis, revenue projections, demographic breakdowns, competitor insights, and location comparison. Includes Location Intelligence for automatic detection of laun
+replit.md:91: - **No free tier** — one free CLEANBI grade (letter only) per lifetime as teaser, then 7-day free trial (card required) for full access
+scripts/google-index-submit.cjs:14: // Rate limit: Google allows 200 req/day on free tier
+server/ai-blog-suite.ts:196: * Generate with Gemini (FREE tier - 1,500 requests/day)
+server/ai-router.ts:5: * - Free tier availability
+server/ai-router.ts:12: * - Perplexity: Limited free tier
+server/ai-router.ts:81: costPerRequest: 0, // FREE tier: 1,500 requests/day
+server/ai-router.ts:118: * Priority: FREE tier > Cost > Provider strengths
+server/ai-router.ts:183: * Execute Gemini request (FREE tier - 1,500 requests/day)
+server/auth-routes.ts:1215: // Send welcome email for FREE tier users (async, don't block response)
+server/auth-routes.ts:1294: // Send welcome email for FREE tier users (async, don't block response)
+server/blog-factory-api.ts:1058: // Create credits record with free tier
+server/cleanbi-batched-pipeline.ts:15: limit: 40000,      // Google Maps Geocoding API: 40K/month free tier
+server/cleanbi-batched-pipeline.ts:19: limit: 2500,       // Google Places API: ~2.5K/day free tier
+server/cleanbi-engine-wrapper.ts:46: * - Rate limiting (respects free tier quotas)
+server/cleanbi-intelligence-service.ts:91: // Core (FREE tier)
+server/cleanbi-intelligence-service.ts:534: // Always get Walk Score (FREE tier)
+server/cleanbi-rate-limiter.ts:3: // Protects free tier API quotas
+server/cleanbi-rate-limiter.ts:19: // Google Maps APIs (free tier)
+server/cleanbi-rate-limiter.ts:38: // SERP API (free tier)
+server/cleanbi-rate-limiter.ts:40: maxRequests: 100, // Free tier limit
+server/cleanbi-rate-limiter.ts:52: // AI Services (free tier protection)
+server/cleanbi-rate-limiter.ts:54: maxRequests: 1500, // 1500 per month free tier
+server/cleanbi-subscription-manager.ts:180: // FREE TIER: 1 analysis total (lifetime) - show value, then convert
+server/cleanbi-subscription-manager.ts:427: // User just hit the free tier limit - send milestone email
+server/cleanbi-subscription-manager.ts:438: // Only send to FREE tier users (not paid subscribers)
+server/cleanbi-subscription-manager.ts:520: const totalLimit = features.reportsTotal ?? -1; // Lifetime total (FREE tier = 1)
+server/cleanbi-subscription-manager.ts:524: // FREE tier: Check TOTAL LIFETIME limit (1 analysis total)
+server/cleanbi-subscription-manager.ts:633: // Get TOTAL LIFETIME usage for a user (for free tier limit)
+server/index.ts:1205: // Handle subscription deletion/cancellation - Revert to FREE tier + Send Cancellation Email
+server/index.ts:1591: // Downgrade user to free tier
+server/laundromat-crawler.ts:809: console.log("🕷️ [Crawler] Scheduled — 120 calls/day (~$3.84/day, within $200/mo free tier), first run in 30s, then every 24h");
+server/listing-expiration-scheduler.ts:5: * - Free tier: 90 days from creation
+server/listing-expiration-scheduler.ts:222: * Reactivate a listing (reset expiration for free tier, or after payment)
+server/middleware/anti-scraping.ts:111: tierLimit: TIER_LIMITS.free.monthlyLookups, // Default to free tier (2 lookups)
+server/middleware/anti-scraping.ts:387: // FREE TIER - Show just enough to demonstrate value, protect everything else
+server/routes/google-drive.ts:18: // Preview articles (Free tier) - Shows titles and excerpts only
+server/routes.ts:2939: // For FREE tier, strip premium data from response
+server/routes.ts:3894: // HYBRID APPROACH: Free tier = no CC required, Paid tiers = CC required with 7-day trial
+server/services/gemini-content-studio.ts:3: * AI-powered content generation using Google's Gemini API (FREE tier)
+server/ssr-meta.ts:5005: ${STAT_BOX("Free Tier", "Basic calculators, 1 CLEANBI grade")}
+server/stripe-catalog-sync.ts:138: // FREE TIER: "Basic" - 90 days, 5 photos, standard listing (NO Stripe product - handled in DB)
+server/subscription-emails.ts:277: • If payment continues to fail, your account will revert to Free tier
+server/subscription-emails.ts:316: text: `Payment Issue - Action Required\n\nWe tried to process your WashBizHub ${tierDisplay} subscription payment of $${(params.amount / 100).toFixed(2)}, but it didn't go through.\n\nWhat happens next:\n- We'll automatically retry the payment in a few days\n-
+server/subscription-emails.ts:358: Your account has been reverted to the <strong>Free tier</strong>. You still have access to:
+server/subscription-emails.ts:391: text: `Refund Processed\n\nYour refund of $${(params.amount / 100).toFixed(2)} for WashBizHub ${tierDisplay} has been processed. The funds should appear in your account within 5-10 business days.\n\nYour account has been reverted to the Free tier.\n\nWe're sor
+server/subscription-emails.ts:424: After this date, your account will revert to the Free tier with limited features.
+server/subscription-emails.ts:458: text: `Subscription Canceled\n\nYour WashBizHub ${tierDisplay} subscription has been canceled.\n\nYou still have access until ${endDateFormatted}. After this date, your account will revert to the Free tier.\n\nChanged your mind? Resubscribe anytime: https://wa
+server/subscription-emails.ts:463: * Send welcome email for FREE tier signups
+server/subscription-emails.ts:590: <p style="margin: 0 0 10px 0; color: ${BRAND_COLORS.navy}; font-weight: bold;">You've reached your free tier limit</p>
+server/walk-score-service.ts:5: * Free tier: 5,000 calls/day
+shared/schema.ts:14443: // Basic Info (Free tier)
+shared/schema.ts:15174: tierLimit: integer("tier_limit").default(5), // Free tier: 5/month
+
+## new_35779: 163 matches
+attached_assets/Pasted-WashBizHub-Platform-Scorecard-1-On-Page-SEO-92-100-What_1775700758485.txt:77: No Google Business Profile integration for the locator's 80,000+ locations
+attached_assets/Pasted-WashBizHub-Platform-Scorecard-1-On-Page-SEO-92-100-What_1775700758485.txt:106: 80,000+ laundromat locations in database
+client/src/components/AuthModal.tsx:483: <div className="flex items-center gap-1"><Info className="h-3 w-3" /> 80,000+ Community</div>
+client/src/components/BlogToolCTA.tsx:41: { title: "List Your Laundromat Free", description: "No commission, no listing fees. Reach 80,000+ qualified buyers.", href: "/list-your-laundromat", icon: <ShoppingCart className="w-5 h-5" /> },
+client/src/components/CredibilityBar.tsx:8: value: "80,000+",
+client/src/components/EEATComponents.tsx:259: { icon: Users, value: "80,000+", label: "Facebook Community" },
+client/src/components/EEATComponents.tsx:480: { name: "80,000+ Community", abbr: "Trust" }
+client/src/components/ExitIntentModal.tsx:29: { icon: Users, text: "80,000+ Community" },
+client/src/components/ExitIntentModal.tsx:101: description: "Get weekly deal alerts, funding updates, and a free CLEANBI grade for any US address. Join 80,000+ operators.",
+client/src/components/Footer.tsx:303: { stat: "80,000+",  label: "Facebook Community Members",   icon: Facebook },
+client/src/components/Footer.tsx:347: Join 80,000+ Owners, Techs & Pros
+client/src/components/Footer.tsx:517: Serving the nationwide laundromat industry from the heart of the Arkansas River Valley. Home to the 80,000+ member WashBizHub community.
+client/src/components/FundingEEAT.tsx:57: 80,000+ Community
+client/src/components/FundingEEAT.tsx:76: { icon: Users, label: "Community", value: "80,000+" },
+client/src/components/FundingLandingPage.tsx:576: <div className="text-2xl font-bold text-white">80,000+</div>
+client/src/components/Onboarding.tsx:27: description: "The dedicated platform for the laundry industry's 80,000+ member Facebook community. Get professional tools, market intelligence, and expert support.",
+client/src/components/OnboardingFlow.tsx:381: <p className="text-xl font-bold text-[#C8A661]" data-testid="text-stat-professionals">80,000+</p>
+client/src/components/PaywallGate.tsx:30: { icon: Users, text: "80,000+ Community" },
+client/src/components/PremiumExperience.tsx:275: { name: "80,000+ Member Community", washbiz: true, bizbuysell: false, loopnet: false },
+client/src/components/StickyActionBar.tsx:202: Join 80,000+ Community
+client/src/components/Testimonials.tsx:166: { icon: Users, label: "80,000+ Community", description: "Facebook group origin" },
+client/src/components/UpgradePrompt.tsx:384: <p className="text-sm font-medium text-foreground">80,000+</p>
+client/src/components/admin/BlogSEOEditor.tsx:720: const systemPrompt = `You are Nick Kremers, founder of WashBizHub, third-generation laundromat professional, and leader of the industry's largest community (80,000+ members). Your task is to PERFECT this blog post for maximum SEO ranking.
+client/src/components/content/EEATAuthorBlock.tsx:142: 80,000+ community members
+client/src/components/monetization/Paywall.tsx:220: <span className="font-medium text-card-foreground">80,000+</span> professionals trust WashBizHub
+client/src/lib/community-constants.ts:5: memberCount: "80,000+",
+client/src/lib/community-constants.ts:6: memberCountFull: "80,000+",
+client/src/lib/design-system.ts:110: members: '80,000+',
+client/src/lib/seo-config.ts:82: userCount: '80,000+',
+client/src/pages/FacebookGroup.tsx:92: title="WashBizHub — Laundromat Owners, Techs, Investors & Pros | 80,000+ Members"
+client/src/pages/about-us.tsx:43: answer: "Yes, WashBizHub is the dedicated platform for the laundry industry's largest Facebook community (80,000+ members). We provide verified tools, calculators, and resources backed by real industry data. Our CLEANBI scoring system uses Google data for unbia
+client/src/pages/about-us.tsx:78: "description": "The dedicated platform for the laundry industry's largest Facebook community (80,000+ members). Enterprise-grade software, tools, and business intelligence.",
+client/src/pages/about-us.tsx:133: description="Nick Kremers built WashBizHub after surviving a stroke at 36. Third-generation laundromat family. CLEANBI scoring, AI tools, and a 80,000+ member community."
+client/src/pages/about-us.tsx:230: <div className="text-3xl font-bold text-[#C8A661]">80,000+</div>
+client/src/pages/about-us.tsx:404: <div className="text-2xl font-bold text-[#C8A661]">80,000+</div>
+client/src/pages/academy.tsx:236: <span>80,000+ Community</span>
+client/src/pages/academy.tsx:444: Join 80,000+ industry professionals in our community for ongoing support and networking.
+client/src/pages/add-listing.tsx:109: stats: { businesses: "500+", visibility: "80,000+", inquiries: "10K/mo" },
+client/src/pages/add-listing.tsx:116: { icon: Users, label: "80,000+ Monthly Visitors", description: "Largest laundromat industry audience online" },
+client/src/pages/admin/ads.tsx:478: description: 'Featured Post - Facebook Group (80,000+ Members) + Branded Template',
+client/src/pages/admin/ads.tsx:491: description: 'Premium Sponsor - Monthly (80,000+ Members) - Featured placement, Logo on cover, Monthly spotlight, Priority response',
+client/src/pages/advertise.tsx:15: answer: "Advertise effectively through: 1) Industry platforms like WashBizHub reaching 80,000+ professionals, 2) Google Ads targeting local searches, 3) Social media on Facebook/Instagram, 4) Local SEO optimization. WashBizHub offers B2B advertising packages st
+client/src/pages/advertise.tsx:27: answer: "WashBizHub delivers strong ROI with 80,000+ monthly visitors who are laundromat owners, operators, and investors. Average click-through rates of 2.5-7.1% far exceed industry averages. Pro membership is $79/mo."
+client/src/pages/advertise.tsx:99: { value: "80,000+", label: "Monthly Visitors" },
+client/src/pages/advertise.tsx:214: <title>Advertise to Laundromat Owners — 80,000+ Monthly Visitors — WashBizHub</title>
+client/src/pages/advertising.tsx:218: <div className="text-3xl font-bold text-white">80,000+</div>
+client/src/pages/ai-consultation-council.tsx:629: <span className="font-medium">80,000+ Community</span>
+client/src/pages/auth.tsx:159: Trusted by <span className="text-[#C8A661] font-semibold">80,000+</span> laundromat professionals
+client/src/pages/auth.tsx:266: Trusted by <span className="text-[#C8A661] font-semibold">80,000+</span> laundromat professionals
+client/src/pages/author-nick-kremers.tsx:243: <div className="text-3xl font-bold text-[#C8A661] mb-1">80,000+</div>
+client/src/pages/blog.tsx:238: description="Laundromat buying guides, ROI breakdowns, equipment reviews, and operational tips. Written by Nick Kremers for the 80,000+ member WashBizHub community."
+client/src/pages/blog.tsx:804: <p className="text-white/20 text-[10px] text-center">Join 80,000+ laundromat pros. Unsubscribe anytime.</p>
+client/src/pages/blog.tsx:843: <div className="text-white font-bold text-lg">80,000+</div>
+client/src/pages/brokers.tsx:560: <div className="text-3xl font-bold text-[#C8A661]">80,000+</div>
+client/src/pages/calculators.tsx:333: description="Free calculators for laundromat ROI, valuation, loan payments, utility costs, and break-even. No signup required. Used by 80,000+ laundromat professionals."
+client/src/pages/cleanbi-explorer.tsx:1227: <span>Trusted by <span className="text-white font-semibold">80,000+</span> laundromat professionals</span>
+client/src/pages/cleanbi-methodology.tsx:101: { q: "What data sources power CLEANBI scoring?", a: "CLEANBI integrates live data from the Google Maps API (location intelligence, places, walk scores), the US Census Bureau (demographics, income, renter percentages), commercial real estate databases (rent com
+client/src/pages/cleanbi-methodology.tsx:123: { value: "80,000+", label: "Community Insights" }
+client/src/pages/community.tsx:19: desc: "Find techs, attendants, route drivers & managers. Post or browse 80,000+ member opportunities.",
+client/src/pages/community.tsx:28: desc: "Show off your laundromat. Get featured in front of 80,000+ industry pros and potential buyers.",
+client/src/pages/community.tsx:73: { value: "80,000+", label: "Community Members" },
+client/src/pages/community.tsx:86: a: "Click 'Post a Job' on the Jobs Board page and fill out the form with your position details, location, compensation, and contact info. Your listing goes live immediately and is visible to the entire 80,000+ community.",
+client/src/pages/community.tsx:129: "description": "The laundromat industry's community hub. Jobs board, store showcase, equipment exchange, exclusive group deals and vendor directory for 80,000+ owners, operators, and pros.",
+client/src/pages/community.tsx:146: title="WashBizHub Community — 80,000+ Laundromat Professionals"
+client/src/pages/community.tsx:171: 80,000+ Members Strong
+client/src/pages/community.tsx:250: <Users className="w-3 h-3 mr-1" /> 80,000+ Members
+client/src/pages/community.tsx:262: { title: "Q&A From New Buyers", desc: "80,000+ experts answer first-time buyer questions — lease negotiation, equipment specs, utility costs.", tag: "Education" },
+client/src/pages/community.tsx:315: Third-generation laundromat professional · Admin of the 80,000+ Facebook group: WashBizHub — Laundromat Owners, Techs, Investors & Pros · WashBizHub.com
+client/src/pages/demo-showcase.tsx:116: description: "Connect with 80,000+ laundromat owners",
+client/src/pages/demo-showcase.tsx:119: stats: { label: "Members", value: "80,000+" }
+client/src/pages/demo-showcase.tsx:190: { value: "80,000+", label: "Community Members" },
+client/src/pages/equipment-configurator.tsx:1196: <p className="text-sm font-bold text-[#09152B] dark:text-white">80,000+ Community</p>
+client/src/pages/equipment-matcher.tsx:487: <Users className="w-4 h-4" /> 80,000+ Members
+client/src/pages/for-sellers.tsx:20: { question: "Do I need a broker to sell my laundromat?", answer: "No. Many laundromat owners sell FSBO (For Sale By Owner) successfully. WashBizHub provides valuation tools, buyer matching, and listing exposure to 80,000+ professionals — for free. If you want b
+client/src/pages/for-sellers.tsx:59: "List on WashBizHub Marketplace (free, 80,000+ reach)",
+client/src/pages/for-sellers.tsx:106: description="List your laundromat for free on WashBizHub. Free 4-method valuation calculator, exit preparation checklist, and access to 80,000+ qualified buyers. No commission."
+client/src/pages/for-sellers.tsx:163: <div className="text-2xl md:text-3xl font-bold text-[#C8A661]">80,000+</div>
+client/src/pages/for-sellers.tsx:335: <li className="flex items-start gap-2"><CheckCircle className="w-3.5 h-3.5 text-green-500 mt-0.5 shrink-0" /> 80,000+ qualified buyer network</li>
+client/src/pages/for-sellers.tsx:383: { icon: Building, title: "List Your Laundromat", desc: "Free listing on WashBizHub marketplace. 80,000+ buyer reach. CLEANBI grade included. No commission, no fees.", link: "/list-your-laundromat", badge: "Free" },
+client/src/pages/for-sellers.tsx:434: <div className="flex items-center gap-1.5"><Star className="w-4 h-4 text-[#C8A661]" /> 80,000+ buyer network</div>
+client/src/pages/forum.tsx:138: title="Laundromat Owner Forum — 80,000+ Members (Free)"
+client/src/pages/forum.tsx:139: description="Join 80,000+ laundromat owners in the #1 industry forum. Get advice on pricing, operations, equipment, and growth strategies. Free to join."
+client/src/pages/forum.tsx:166: answer: "WashBizHub hosts the largest laundromat owner community with 80,000+ members. Our free forum covers topics like pricing strategies, equipment selection, operations, marketing, and buying/selling laundromats. Join discussions, ask questions, and network
+client/src/pages/forum.tsx:170: answer: "Post your question in the WashBizHub Community Forum. Our active community of 80,000+ laundromat owners and industry professionals responds to most questions within 24 hours. Categories include Operations, Equipment & Maintenance, Buying & Selling, Mar
+client/src/pages/forum.tsx:190: answer: "Very active! With 80,000+ members, new topics and replies are posted daily. Trending topics are displayed on the sidebar, and you can sort by newest or most popular discussions. Most questions receive helpful responses within 24 hours."
+client/src/pages/forum.tsx:236: "description": "The largest online community for laundromat owners with 80,000+ members discussing operations, equipment, pricing, and business strategies.",
+client/src/pages/forum.tsx:279: Connect with 80,000+ laundromat owners
+client/src/pages/forum.tsx:287: label="80,000+ Members"
+client/src/pages/funding-hub.tsx:287: <div className="text-2xl font-bold text-white">80,000+</div>
+client/src/pages/group-deals.tsx:56: desc: "List your laundromat for sale at no cost. WashBizHub Marketplace listings receive SEO-optimized exposure to buyers and the 80,000+ community.",
+client/src/pages/group-deals.tsx:88: description="Exclusive deals for 80,000+ WashBizHub members. Factory-direct Dexter equipment, preferred financing rates, and free tools not available elsewhere."
+client/src/pages/group-deals.tsx:110: 80,000+ Member Exclusive Benefits
+client/src/pages/group-deals.tsx:173: <p className="text-white/40 text-xs mt-2">Third-generation laundromat professional · 80,000+ community founder</p>
+client/src/pages/home.tsx:344: { icon: MapPin, value: "80,000+", label: "Locations Mapped" },
+client/src/pages/investors.tsx:121: { icon: Users, label: "Community Members", value: "80,000+", description: "Active professionals in our network" },
+client/src/pages/investors.tsx:158: "80,000+ member community and industry relationships",
+client/src/pages/investors.tsx:169: content="Invest in WashBizHub - the leading AI-powered SaaS platform serving the $7.1B laundromat industry. 80,000+ community members, proven revenue model, and massive growth potential."
+client/src/pages/investors.tsx:172: <meta property="og:description" content="The #1 laundromat intelligence platform with 80,000+ users and multiple revenue streams." />
+client/src/pages/jobs.tsx:360: description="Find or post laundromat industry jobs. Service technicians, attendants, store managers, WDF route drivers & more. 80,000+ member community. Free to post."
+client/src/pages/jobs.tsx:395: The laundry industry's hiring resource. Find skilled techs, attendants, managers, and route drivers — or post your open position to 80,000+ professionals nationwide.
+client/src/pages/jobs.tsx:579: <p className="text-white/60 mb-6">Try adjusting your filters, or post an open position for the 80,000+ community to see.</p>
+client/src/pages/landing/courses-landing.tsx:133: <p className="text-xl font-bold">80,000+ Community</p>
+client/src/pages/landing/learn.tsx:62: { value: "80,000+", label: "Community Members" },
+client/src/pages/landing/operate.tsx:73: { value: "80,000+", label: "Community Members" }
+client/src/pages/landing/partner.tsx:104: { value: "80,000+", label: "Community Members" },
+client/src/pages/landing/pos-landing.tsx:232: <span>Used by 80,000+ operators</span>
+client/src/pages/landing/pos-landing.tsx:712: { value: "80,000+", label: "Operators in Network" },
+client/src/pages/landing/pos-landing.tsx:780: Professional laundromat management doesn't have to be expensive. Join the 80,000+ operators transforming their business today.
+client/src/pages/landing/sell-laundromat-state.tsx:27: bio: "Nick founded the largest laundromat owner community on Facebook (80,000+ members) and has helped hundreds of owners buy, sell, and optimize their laundromats.",
+client/src/pages/landing/sell.tsx:64: { value: "80,000+", label: "Potential Buyers" },
+client/src/pages/laundromat-acquisition-system.tsx:149: <Star className="w-5 h-5 text-[#C8A661]" /> Used by 80,000+ Professionals
+client/src/pages/laundromat-expert.tsx:344: <div className="text-xl md:text-2xl font-bold text-foreground">80,000+</div>
+client/src/pages/laundromat-industry-statistics.tsx:347: <li className="flex items-start gap-2"><ChevronRight className="w-4 h-4 text-[#C8A661] mt-0.5 shrink-0" /><span>Community survey data from 80,000+ member Facebook group (WashBizHub)</span></li>
+client/src/pages/list-on-washbizhub.tsx:61: stats: { owners: "80,000+", demand: "High" },
+client/src/pages/list-on-washbizhub.tsx:84: title: "80,000+ Industry Professionals",
+client/src/pages/list-on-washbizhub.tsx:109: description="The #1 marketplace for the laundromat industry. Sell your business, equipment, supplies, or offer professional services to 80,000+ industry professionals."
+client/src/pages/list-on-washbizhub.tsx:132: Reach 80,000+ laundromat professionals. Sell your business, equipment, supplies, or offer services.
+client/src/pages/list-services.tsx:241: title="List Your Services — Reach 80,000+ Owners"
+client/src/pages/list-services.tsx:242: description="Offer your professional services to 80,000+ laundromat owners. Repair, maintenance, consulting, marketing, and more. Free to list on WashBizHub."
+client/src/pages/list-services.tsx:259: Connect with 80,000+ laundromat owners looking for professional services
+... 43 more
+
+## new_81_15: 78 matches
+client/src/components/AIChatWidget.tsx:240: features: ["Basic error code lookup", "General troubleshooting tips", "Access to 81 machine models"],
+client/src/components/ContextualUpgradeNudge.tsx:62: "Unlimited error code lookups across 15 brands",
+client/src/components/EcosystemCTA.tsx:76: desc: "Diagnose any machine issue — 45+ guided flows, 81 machine models",
+client/src/components/SmartHelpWidget.tsx:315: { id: "t1", title: "Service Guy AI Diagnostics", desc: "AI troubleshooting — 81 models, 15 brands", href: "/service-guy-ai", icon: Sparkles, free: true },
+client/src/components/SmartUpgradeBar.tsx:53: { headline: "Unlimited error code lookups", sub: "81 models across 15 brands — no monthly limits" },
+client/src/lib/aeo-schemas.ts:675: answer: "You get one free CLEANBI grade (letter only) for any US address — no account needed. After that, start a 7-day free trial of Pro ($79/mo) or Business ($149/mo) to unlock full CLEANBI reports, unlimited Service Guy AI diagnostics (81 models, 15 brands)
+client/src/lib/seo-config.ts:204: title: 'Service Guy AI — #1 Commercial Laundry Equipment Diagnostic Tool | 81 Models, 15 Brands',
+client/src/lib/seo-config.ts:205: description: 'Diagnose commercial laundry equipment issues across 81 verified models from 15 brands. Step-by-step troubleshooting, parts lists, and cost estimates.',
+client/src/lib/seo-config.ts:226: directAnswer: 'Service Guy AI diagnoses commercial washer and dryer issues across 81 verified machine models from 15 brands. Enter your error code, snap a photo, or describe the symptom — get step-by-step repair guides, parts lists with pricing, cost estimates
+client/src/pages/academy.tsx:183: description="Become a certified laundry equipment technician. From attendant essentials (free) to master tech ($799). Learn 81 machine models and earn your credential."
+client/src/pages/academy.tsx:228: <span>81 Machine Models</span>
+client/src/pages/academy.tsx:426: Access our database of 81 machine models covering every major commercial laundry brand.
+client/src/pages/auth.tsx:93: description: "81 verified machine models across 15 brands"
+client/src/pages/command-center.tsx:149: { title: "Service Guy AI", desc: "AI diagnostics with 81 verified machine models across 15 brands", href: "/service-guy-ai", icon: Wrench, badge: "Flagship" },
+client/src/pages/error-code-detail.tsx:411: "description": "AI-powered commercial laundry equipment diagnostic tool with 81 machine models, 45+ troubleshooting flows, and parts ordering for Speed Queen, Dexter, Maytag, and all major brands.",
+client/src/pages/error-codes.tsx:134: text: "Enter your error code in WashBizHub's database of 81 models covering Speed Queen, Dexter, Maytag, Huebsch, and 12 more brands. Filter by manufacturer and machine type (washer/dryer) to find your specific code. Each entry includes the error description, 
+client/src/pages/error-codes.tsx:344: title="Laundry Error Code Lookup — 81 Models Free"
+client/src/pages/error-codes.tsx:385: itemDescription: "Comprehensive database of 81 commercial laundry equipment error codes with troubleshooting guides, repair steps, and parts lookup for Speed Queen, Dexter, Maytag, Huebsch, and 15 brands.",
+client/src/pages/flow-guide.tsx:518: Service Guy AI has {FLOW_TEMPLATES.length} guided troubleshooting flows, 81 verified machine models across 15 brands, AI-powered photo diagnosis, and step-by-step repair guides.
+client/src/pages/for-owners.tsx:247: Service Guy AI covers 81 machine models across 70+ commercial laundry brands. Enter the error code from your machine's display, describe symptoms, or upload a photo — get step-by-step repair instructions, parts lists with part numbers, and a Fix vs. Replace co
+client/src/pages/for-owners.tsx:301: Browse All 81 Machine Models <ArrowRight className="w-3 h-3 ml-2" />
+client/src/pages/for-owners.tsx:365: { icon: Wrench, title: "Service Guy AI", desc: "81 machine models, photo diagnosis, repair guides, parts lists. Free instant diagnostics for 70+ brands.", link: "/service-guy-ai", badge: "Most Used" },
+client/src/pages/for-owners.tsx:418: <div className="flex items-center gap-1.5"><Star className="w-4 h-4 text-[#C8A661]" /> 81 machine models</div>
+client/src/pages/home.tsx:253: { question: "What is Service Guy AI?", answer: "Service Guy AI is a diagnostic tool for commercial laundry equipment. It covers 81 verified machine models across 15 brands including Speed Queen, Dexter, Continental Girbau, and Maytag. Features include photo di
+client/src/pages/home.tsx:401: { icon: Wrench, label: "Diagnose Error Code", desc: "81 models, 15 brands", href: "/service-guy-ai", color: "#2BB5B2" },
+client/src/pages/landing/pos-landing.tsx:511: "81 machine models across 74 commercial brands",
+client/src/pages/laundromat-industry-statistics.tsx:348: <li className="flex items-start gap-2"><ChevronRight className="w-4 h-4 text-[#C8A661] mt-0.5 shrink-0" /><span>Equipment error code database: 81 models from 70+ manufacturers tracked by Service Guy AI</span></li>
+client/src/pages/machine-scanner.tsx:778: <span className="flex items-center gap-1"><CheckCircle2 className="h-3 w-3 text-[#C8A661]" /> 81 Machine Models</span>
+client/src/pages/methodology.tsx:60: { name: "Service Guy AI", href: "/service-guy", desc: "AI-powered equipment diagnostics for 15 brands" },
+client/src/pages/my-laundromat.tsx:2205: <Badge className="no-default-hover-elevate no-default-active-elevate text-[9px] border-0 bg-[#22C55E]/15 text-[#22C55E]">81 Machine Models</Badge>
+client/src/pages/pricing.tsx:126: - Service Guy AI diagnostic platform (81 verified models, 15 brands)
+client/src/pages/pricing.tsx:467: { name: "Service Guy AI — 81 models, 15 brands", free: false, pro: true, business: true, enterprise: true },
+client/src/pages/pricing.tsx:722: { icon: Wrench, text: "Service Guy AI — 81 models, 15 brands" },
+client/src/pages/repair-guide.tsx:25: description: "Service Guy AI: 81 machine models with step-by-step repair instructions for Dexter, Speed Queen & Maytag commercial washers. Safety warnings & parts ordering.",
+client/src/pages/repair-guide.tsx:52: answer: "Service Guy AI provides step-by-step troubleshooting for 81 machine models. Enter your error code (e.g., E01, F12) to get possible causes, detailed repair instructions, required parts, estimated repair time, and skill level needed. Always disconnect p
+client/src/pages/service-guy-ai.tsx:2279: description="Look up any commercial washer or dryer error code. 81 verified models, 15 brands, step-by-step fixes, photo diagnosis, and parts ordering."
+client/src/pages/service-guy-ai.tsx:2397: "Search error codes from 15 brands instantly with 45+ guided repair flows"
+client/src/pages/service-guy-ai.tsx:2402: answer: "Use Service Guy AI to identify washer issues: 1) Select your manufacturer (Speed Queen, Dexter, Maytag, etc.), 2) Enter the error code displayed on your machine, 3) Get detailed troubleshooting steps, required parts with part numbers, and estimated re
+client/src/pages/service-guy-ai.tsx:2414: answer: "Service Guy AI supports 15 commercial laundry brands including Speed Queen, Dexter, Maytag Commercial, LG Commercial, Wascomat, Continental Girbau, Huebsch, IPSO, UniMac, Electrolux Professional, and more. We cover both washers and dryers with 81 veri
+client/src/pages/service-guy-ai.tsx:2498: answer: "Service Guy AI maintains 94% diagnostic accuracy across 81 verified machine models and 15 commercial laundry brands. The system cross-references manufacturer service bulletins, field repair data from working technicians, and OEM technical documentatio
+client/src/pages/service-guy-ai.tsx:2524: text: "Type in the error code displayed on your machine's control panel. Our database covers washers and dryers across 81 verified models from 15 brands."
+client/src/pages/service-guy-ai.tsx:2566: "Search error codes instantly — 81 models, 15 brands",
+client/src/pages/service-guy-landing.tsx:103: a: "Over 81 machine models across 15 brands including Speed Queen, Dexter, Continental Girbau, Maytag, LG, Whirlpool, Electrolux, Samsung, Miele, UniMac, IPSO, Girbau, and dozens more. Coverage is continuously expanded.",
+client/src/pages/service-guy-landing.tsx:136: "description": "AI-powered commercial laundry equipment diagnostic platform with 81 verified machine models across 15 brands, photo diagnosis, preventive maintenance scheduling, repair ticket tracking, and invoicing.",
+client/src/pages/service-guy-landing.tsx:164: title="Fix Your Laundromat Equipment — 81 Machine Models (Free)"
+client/src/pages/service-guy-landing.tsx:165: description="Look up any commercial washer or dryer error code. 81 models across 15 brands with step-by-step fixes. Photo diagnosis and parts links included. Free."
+client/src/pages/service-guy-landing.tsx:187: description: "AI-powered commercial laundry equipment diagnostic platform with 81 verified machine models across 15 brands",
+client/src/pages/service-guy-landing.tsx:196: speakableContent={["Service Guy AI is a free diagnostic tool for commercial laundry equipment. It covers 81 machine models across 15 brands including Speed Queen, Dexter, Continental Girbau, and Maytag. Built by the son of a lifelong service technician at Krem
+client/src/pages/service-guy-landing.tsx:217: 81 machine models. 74 equipment brands. Photo diagnosis, preventive maintenance, and repair tracking — all in one platform.
+client/src/pages/service-guy-landing.tsx:244: description="AI-powered diagnostic platform for commercial laundry equipment with 81 verified machine models across 15 brands."
+client/src/pages/service-guy-pricing.tsx:112: { icon: Zap, text: "81 models. Instant answers." },
+client/src/pages/service-guy-pricing.tsx:152: "description": "AI-powered commercial laundry equipment diagnostic platform with 81 verified machine models across 15 brands.",
+client/src/pages/why-washbizhub.tsx:184: <span>AI diagnostics covering 81 machine models, 15 brands</span>
+replit.md:58: - **Service Guy AI:** A diagnostic platform for laundromat equipment with guided troubleshooting, error code analysis, AI symptom analysis, photo diagnosis, repair ticket tracking, predictive maintenance, and a Fix or Replace Calculator. Features 81 verified m
+server/seed-my-laundromat-blogs.ts:239: <li><strong>Service Guy AI:</strong> Instant equipment diagnostics from 81 verified machine models across 15 brands</li>
+server/seed-tool-blogs.ts:25: { slug: "service-guy-ai-laundromat-repair-guide-2026", title: "Service Guy AI: The Ultimate Laundromat Repair Guide for 2026", excerpt: "How Service Guy AI's 81 verified machine models and instant photo diagnosis are cutting laundromat repair costs by 60% in 2
+server/seed-tool-blogs.ts:26: { slug: "commercial-washer-error-codes-guide-2026", title: "Commercial Washer Error Codes: Complete Diagnosis Guide 2026", excerpt: "A definitive reference for Dexter, Speed Queen, Continental Girbau, and Maytag commercial washer error codes — with AI-powered 
+server/seed-tool-blogs.ts:41: { slug: "washbizhub-pro-plan-features-comparison-2026", title: "WashBizHub Pro vs Business: Which Plan is Right for You in 2026?", excerpt: "A complete comparison of WashBizHub Pro ($79/mo) and Business ($149/mo) — every feature, every tool, and who each tier 
+server/ssr-meta.ts:76: { "@type": "Question", "name": "What is WashBizHub?", "acceptedAnswer": { "@type": "Answer", "text": "WashBizHub is the laundromat industry's intelligence platform providing CLEANBI 17-factor location analysis, commercial equipment sourcing through AAdvantage,
+server/ssr-meta.ts:799: description: "81 verified machine models across 15 brands with step-by-step fixes. Paste a photo for instant diagnosis. Parts lookup and repair cost estimates included. 100% free.",
+server/ssr-meta.ts:820: description: "AI-powered washer and dryer diagnostics. 81 verified machine models, 15 brands, photo diagnosis, guided troubleshooting flows, and parts lookup.",
+server/ssr-meta.ts:1056: description: "Diagnose and fix commercial laundry equipment with AI. 81 verified machine models, 15 brands, photo diagnosis, parts sourcing, and step-by-step repair guides.",
+server/ssr-meta.ts:1069: "description": "AI-powered diagnostics for commercial laundry equipment. 81 verified machine models across 15 brands, photo diagnosis, parts sourcing, and step-by-step repair guides.",
+server/ssr-meta.ts:1336: title: "Laundry Error Code Lookup — 15 Brands, 81 Models",
+server/ssr-meta.ts:1337: description: "Search any commercial washer or dryer error code. Speed Queen, Dexter, Maytag, and 12 more brands (15 total, 81 models). Causes, fixes, and parts.",
+server/ssr-meta.ts:1348: "description": "Complete database of commercial laundry equipment error codes across 15 manufacturers including Speed Queen, Dexter, Continental Girbau, Maytag, and Huebsch — 81 verified machine models.",
+server/ssr-meta.ts:1361: { "@type": "Question", "name": "What manufacturers are covered?", "acceptedAnswer": { "@type": "Answer", "text": "WashBizHub covers 15 commercial laundry equipment brands including Speed Queen, Dexter, Continental Girbau, Maytag, Huebsch, Wascomat, Milnor, Uni
+server/ssr-meta.ts:2431: "description": "Look up any commercial washer or dryer error code instantly. Covers 15 brands and 81 verified models including Speed Queen, Dexter, Continental Girbau, Huebsch, and Maytag.",
+server/ssr-meta.ts:4623: <p style="color:#e2e8f0;line-height:1.7;margin-bottom:16px">Business intelligence extends to your equipment. The Machine Scanner uses photo recognition and serial number matching to identify any commercial washer or dryer and return its full profile: specifica
+server/ssr-meta.ts:4680: <p style="color:#C8A661;font-size:0.9rem;margin-bottom:24px">Speed Queen &bull; Dexter &bull; Continental Girbau &bull; Huebsch &bull; Maytag Commercial &bull; 15 Brands</p>
+server/ssr-meta.ts:4688: <p style="color:#e2e8f0;line-height:1.7;margin-bottom:16px">Compare commercial laundry equipment across 15 brands. Use the Size Wizard to right-size your store, the Retool ROI Calculator to evaluate equipment upgrades, and Service Guy AI to diagnose machine is
+server/ssr-meta.ts:4763: <p style="color:#C8A661;font-size:0.9rem;margin-bottom:24px">81 Machine Models &bull; 15 Brands &bull; Photo Diagnosis &bull; Step-by-Step Repair Guides</p>
+server/ssr-meta.ts:5680: <p style="color:#e2e8f0;line-height:1.7;margin-bottom:16px">Service Guy AI covers 81 verified machine models across 15 brands with step-by-step repair guides, photo diagnosis, parts lookup, and repair ticket tracking. The Machine Scanner identifies any commerc
+server/ssr-meta.ts:5710: <p style="color:#C8A661;font-size:0.9rem;margin-bottom:24px">81 Machine Models &bull; 15 Brands &bull; Photo Diagnosis &bull; Step-by-Step Repair Guides</p>
+server/ssr-meta.ts:6383: <p style="color:#e2e8f0;line-height:1.7;margin-bottom:20px">WashBizHub exists to bring data-driven decision-making to the laundromat industry. We combine census demographics, Google Maps intelligence, real estate data, and AI analytics into tools that help lau
+server/ssr-meta.ts:6388: <li>Service Guy AI diagnostic platform with 81 verified machine models, 15 brands, and step-by-step repair guides</li>
+server/ssr-meta.ts:6435: <p style="color:#C8A661;font-size:0.9rem;margin-bottom:24px">81 models &bull; 15 brands &bull; Step-by-step troubleshooting &amp; repair guides</p>
+server/welcome-drip.ts:135: <li>Service Guy AI — 81 verified machine models, 15 brands</li>
+
+## suspicious_money_35779: 0 matches
+
+## possible_bad_template_number: 0 matches
+

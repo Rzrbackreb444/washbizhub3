@@ -1,0 +1,710 @@
+uploads = []
+
+[[generated]]
+id = "Y7eC6ucYlXrGsS4VAh9_Y"
+uri = "file://attached_assets/generated_images/design-layout-guide-hero.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "FXz9P8qbTtgwsUrZZoWcG"
+uri = "file://attached_assets/generated_images/turnkey-build-guide-hero.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "nrEWY5eelMMLOV-M9-5h9"
+uri = "file://attached_assets/generated_images/retool-guide-hero.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "81utOBIuuFk6S1Gu4hMDb"
+uri = "file://attached_assets/generated_images/retool-roi-calc-hero.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "eaRhhet-0QbvHs0NO4cey"
+uri = "file://attached_assets/generated_images/sba-loans-guide-hero.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "MCI-puObrQ3ELkZn3Bvk1"
+uri = "file://attached_assets/generated_images/is-it-worth-it-hero.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "EgTAAtF6PdMq2MUlGl92U"
+uri = "file://attached_assets/generated_images/no-money-down-hero.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "OFwPbqjWC7iS-q4o3tm77"
+uri = "file://attached_assets/generated_images/due-diligence-listing-hero.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "P42atfv9QUL5ie-Tyn57w"
+uri = "file://attached_assets/generated_images/error-codes-guide-hero.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "UngGNzB-EcCdqJuJfx4NM"
+uri = "file://attached_assets/generated_images/working-capital-guide-hero.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "GSsUzehokj4as44HH-QiF"
+uri = "file://attached_assets/generated_images/washbizhub-command-center-blog-featured.png"
+type = "image"
+title = "laundromat-business-intelligence-dashboard"
+
+[[generated]]
+id = "Dsv5cCSHbIQZHBJO8NFfI"
+uri = "file://attached_assets/generated_images/pillar-lease-negotiation.png"
+type = "image"
+title = "lease negotiation hero"
+
+[[generated]]
+id = "onUlgPect1ffRJEhEdlxl"
+uri = "file://attached_assets/generated_images/pillar-profitable-laundromat.png"
+type = "image"
+title = "profitable laundromat hero"
+
+[[generated]]
+id = "XaBXigfnT6wsY2bBziXpc"
+uri = "file://attached_assets/generated_images/pillar-utility-costs.png"
+type = "image"
+title = "utility costs hero"
+
+[[generated]]
+id = "omhNNZLj8QU8YfGKAkwuH"
+uri = "file://attached_assets/generated_images/pillar-start-laundromat.png"
+type = "image"
+title = "start laundromat business hero"
+
+[[generated]]
+id = "Ba1ns08u1D_q5KFjp8bDE"
+uri = "file://attached_assets/generated_images/pillar-location-analysis.png"
+type = "image"
+title = "location analysis hero"
+
+[[generated]]
+id = "semEjonlKTDFO2YaODIb-"
+uri = "file://attached_assets/generated_images/pillar-passive-income.png"
+type = "image"
+title = "passive income laundromat hero"
+
+[[generated]]
+id = "YH8_Or_msKpHW6jClP8UG"
+uri = "file://attached_assets/generated_images/pillar-marketing.png"
+type = "image"
+title = "laundromat marketing hero"
+
+[[generated]]
+id = "nyNy68kvbFB8zlxEyGfk0"
+uri = "file://attached_assets/generated_images/pillar-for-sale.png"
+type = "image"
+title = "laundromat for sale hero"
+
+[[generated]]
+id = "WDcJrFdGthqVk9AlY7ZZX"
+uri = "file://attached_assets/generated_images/pillar-equipment-buying.png"
+type = "image"
+title = "equipment buying guide hero"
+
+[[generated]]
+id = "XrBzhJkW8GTT8ER630w0G"
+uri = "file://attached_assets/generated_images/pillar-coin-laundry.png"
+type = "image"
+title = "coin laundry business hero"
+
+[[generated]]
+id = "jEtBxUe6DZ84u6QfpE4yu"
+uri = "file://attached_assets/generated_images/pillar-wash-fold.png"
+type = "image"
+title = "wash fold service hero"
+
+[[generated]]
+id = "qXttyo-g336qfLxr-56MU"
+uri = "file://attached_assets/generated_images/pillar-financing.png"
+type = "image"
+title = "laundromat financing hero"
+
+[[generated]]
+id = "xZDsN2-b895jCIal1Ie5I"
+uri = "file://attached_assets/generated_images/pillar-mistakes.png"
+type = "image"
+title = "laundromat mistakes hero"
+
+[[generated]]
+id = "JXiUUkpLKCwPUeKmlYEg1"
+uri = "file://attached_assets/generated_images/pillar-insurance.png"
+type = "image"
+title = "laundromat insurance hero"
+
+[[generated]]
+id = "LlPBu3oW6tfqtw-WGEFBK"
+uri = "file://client/public/blog-images/sell-your-laundromat-guide.png"
+type = "image"
+title = "laundromat selling consultation guide"
+
+[[generated]]
+id = "ahti1DWgx8rIx6ZmrlFbc"
+uri = "file://attached_assets/generated_images/pillar-equipment-vault-appraisal.png"
+type = "image"
+title = "equipment vault blog hero"
+
+[[generated]]
+id = "kB030-8yUjIfr6xKyUE7z"
+uri = "file://attached_assets/video_build/broll/broll_storefront.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "C3LVEXsAzbQ6a_b5jHHeI"
+uri = "file://attached_assets/video_build/broll/broll_quarter.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "i8pi9YLES57bd83hWVFmd"
+uri = "file://attached_assets/video_build/broll/broll_signing.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "F9buDpXtAY1GraToW0kZd"
+uri = "file://attached_assets/blog/pillar-simulator-hero.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "SPssGd12wFYvWoBPgr3Oy"
+uri = "file://attached_assets/blog/pillar-equipment-vault-hero.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "mBDjxN9Kca_s07R9PZlIw"
+uri = "file://attached_assets/blog/pillar-service-guy-hero.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "4UWXcTNO-CfUi0aOXuDsw"
+uri = "file://attached_assets/blog/pillar-cleanbi-hero.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "Ok3Dfi5XJGs4-g61YbXXQ"
+uri = "file://attached_assets/generated_images/bluewhale_hero_row.png"
+type = "image"
+title = "blue whale hero row"
+
+[[generated]]
+id = "-QG0xSj0ZMiVMk8gqrjj-"
+uri = "file://attached_assets/generated_images/bluewhale_washer.png"
+type = "image"
+title = "blue whale washer"
+
+[[generated]]
+id = "Wj1VdQQ78TB-m9CH0ykuu"
+uri = "file://attached_assets/generated_images/bluewhale_stack_dryer.png"
+type = "image"
+title = "blue whale stack dryer"
+
+[[generated]]
+id = "7liVgSJrXg1l_xl_4KRyg"
+uri = "file://attached_assets/generated_images/bluewhale_single_dryer.png"
+type = "image"
+title = "blue whale single dryer"
+
+[[generated]]
+id = "u0mylledwfljESaLg_mtc"
+uri = "file://attached_assets/generated_images/bluewhale_combo.png"
+type = "image"
+title = "blue whale combo"
+
+[[generated]]
+id = "esf7RqlIOKuPP3LNe8277"
+uri = "file://attached_assets/generated_images/blue-whale-og-base.png"
+type = "image"
+title = "blue whale og base"
+
+[[generated]]
+id = "Ll3tHKmuVKgue7uXD3UuT"
+uri = "file://attached_assets/generated_images/working-capital-hero.png"
+type = "image"
+title = "working capital hero"
+
+[[generated]]
+id = "5uPlAcyBr1Ot802PZ9nhn"
+uri = "file://attached_assets/generated_images/financing-approval-hero.png"
+type = "image"
+title = "financing approval hero v2"
+
+[[generated]]
+id = "MWelZTs8Mscddpqk3s28j"
+uri = "file://attached_assets/generated_images/first-time-buyer-hero.png"
+type = "image"
+title = "first time buyer hero v4"
+
+[[generated]]
+id = "SZdbTFDz2gvogHYa8bptE"
+uri = "file://attached_assets/generated_images/equipment-financing-hero.png"
+type = "image"
+title = "equipment financing hero"
+
+[[generated]]
+id = "gpzHeg63y6ohyZqv9tp7Z"
+uri = "file://attached_assets/generated_images/financing-documents-flatlay.png"
+type = "image"
+title = "financing documents flatlay v2"
+
+[[generated]]
+id = "zS7THltj4qK5RjxnfQu7M"
+uri = "file://attached_assets/generated_images/working-capital-cashflow.png"
+type = "image"
+title = "working capital cashflow"
+
+[[generated]]
+id = "ACoByvGKP8472BdAa-p8E"
+uri = "file://attached_assets/generated_images/laundromat-interior-wide.png"
+type = "image"
+title = "laundromat interior wide"
+
+[[generated]]
+id = "NGhahrlI7OWtWfcRgA7j0"
+uri = "file://attached_assets/generated_images/online-loan-application.png"
+type = "image"
+title = "online loan application v2"
+
+[[generated]]
+id = "hNNFnu7K74NwIs_FRLRx3"
+uri = "file://attached_assets/generated_images/business-capital-stack.png"
+type = "image"
+title = "capital stack diagram v2"
+
+[[generated]]
+id = "hnNZdyApTKgyDLPWDonnf"
+uri = "file://attached_assets/generated_images/equipment-delivery-truck.png"
+type = "image"
+title = "equipment delivery truck"
+
+[[generated]]
+id = "8tC3MwUMPaL_liRGZ3ea3"
+uri = "file://attached_assets/generated_images/commercial-real-estate-storefront.png"
+type = "image"
+title = "CRE storefront v2"
+
+[[generated]]
+id = "DhEjDbj6Qb-QXUm3mPVr1"
+uri = "file://attached_assets/generated_images/sba-loan-signing.png"
+type = "image"
+title = "sba loan signing v2"
+
+[[generated]]
+id = "IewE7eO5qdc4aBFBOxPvD"
+uri = "file://attached_assets/generated_images/accounts-receivable-invoices.png"
+type = "image"
+title = "AR invoices v2"
+
+[[generated]]
+id = "oBn1VlQBJCc3scegKXbIe"
+uri = "file://attached_assets/generated_images/bank-building-term-loan.png"
+type = "image"
+title = "bank term loan v2"
+
+[[generated]]
+id = "_-iBUmZHQkvFD1hLqhUvp"
+uri = "file://attached_assets/generated_images/blog-score-17-factors.png"
+type = "image"
+title = "blog 17 factors scoring"
+
+[[generated]]
+id = "3fisz9VhPkQSMEfscHsU1"
+uri = "file://attached_assets/generated_images/blog-break-even-analysis.png"
+type = "image"
+title = "blog break even analysis"
+
+[[generated]]
+id = "HKfL3wmps-78R0-Rjq-7c"
+uri = "file://attached_assets/generated_images/blog-what-if-scenario.png"
+type = "image"
+title = "blog what if scenario"
+
+[[generated]]
+id = "eMmbWigyym8_MXgZ7KX9B"
+uri = "file://attached_assets/generated_images/blog-equipment-retool.png"
+type = "image"
+title = "blog equipment retool"
+
+[[generated]]
+id = "snToRcQ0nkQZ9tU0AaucZ"
+uri = "file://attached_assets/generated_images/blog-roi-analysis.png"
+type = "image"
+title = "blog ROI analysis"
+
+[[generated]]
+id = "ie5HTzcrN5JISVV1REb5G"
+uri = "file://attached_assets/generated_images/blog-cleanbi-explorer.png"
+type = "image"
+title = "blog CLEANBI explorer"
+
+[[generated]]
+id = "4WfFCVdVBYZYe2oGnmysz"
+uri = "file://attached_assets/generated_images/blog-location-checklist.png"
+type = "image"
+title = "blog location checklist"
+
+[[generated]]
+id = "iCApX-tmf3U5z2xuHJIGo"
+uri = "file://attached_assets/generated_images/blog-a-grade-checklist.png"
+type = "image"
+title = "blog A grade checklist"
+
+[[generated]]
+id = "1Nv_Ncrh9rWw5s0Zv-u5z"
+uri = "file://attached_assets/generated_images/blog-austin-tx-analysis.png"
+type = "image"
+title = "blog Austin TX analysis"
+
+[[generated]]
+id = "BMh6ez_sZD0y5HxmfVPqX"
+uri = "file://attached_assets/generated_images/blog-chicago-il-analysis.png"
+type = "image"
+title = "blog Chicago IL analysis"
+
+[[generated]]
+id = "0QTayLcOFxms3AeOwcTir"
+uri = "file://attached_assets/generated_images/blog-los-angeles-analysis.png"
+type = "image"
+title = "blog Los Angeles analysis"
+
+[[generated]]
+id = "ku22wE0QJTOlQ3RbzKnJY"
+uri = "file://attached_assets/generated_images/blog-nashville-tn-analysis.png"
+type = "image"
+title = "blog Nashville TN analysis"
+
+[[generated]]
+id = "3tTKPrtf_YWpPc0z9sVkN"
+uri = "file://attached_assets/generated_images/blog-baltimore-md-analysis.png"
+type = "image"
+title = "blog Baltimore MD analysis"
+
+[[generated]]
+id = "r0n0UBj7p5roLMVjW4jz5"
+uri = "file://attached_assets/generated_images/blog-san-francisco-analysis.png"
+type = "image"
+title = "blog San Francisco analysis"
+
+[[generated]]
+id = "7vUUUMh3XsFQ9V-C2xvUl"
+uri = "file://attached_assets/generated_images/blog-seattle-wa-analysis.png"
+type = "image"
+title = "blog Seattle WA analysis"
+
+[[generated]]
+id = "pyb4rR_lBfbHNFb0863fy"
+uri = "file://attached_assets/generated_images/blog-detroit-mi-analysis.png"
+type = "image"
+title = "blog Detroit MI analysis"
+
+[[generated]]
+id = "XelQtNPL46gGmgAycb4Ok"
+uri = "file://attached_assets/generated_images/blog-minneapolis-mn-analysis.png"
+type = "image"
+title = "blog Minneapolis MN analysis"
+
+[[generated]]
+id = "_drS_49YiR-Fpa-D7PFaT"
+uri = "file://attached_assets/generated_images/blog-columbus-oh-analysis.png"
+type = "image"
+title = "blog Columbus OH analysis"
+
+[[generated]]
+id = "cICtrOp3-MD3JQP2lcmQe"
+uri = "file://attached_assets/generated_images/blog-cleanbi-api.png"
+type = "image"
+title = "blog CLEANBI API"
+
+[[generated]]
+id = "brdnHaTRwenWy87s7P4MJ"
+uri = "file://attached_assets/generated_images/blog-profitability-calculator.png"
+type = "image"
+title = "blog profitability calculator"
+
+[[generated]]
+id = "5a7z0dVeacnPj1LboVpHY"
+uri = "file://attached_assets/generated_images/blog-austin-tx.png"
+type = "image"
+title = "blog Austin TX laundromat"
+
+[[generated]]
+id = "HXX5YJE8resc2jliy11RJ"
+uri = "file://attached_assets/generated_images/blog-chicago-il.png"
+type = "image"
+title = "blog Chicago IL laundromat"
+
+[[generated]]
+id = "752X1q3THyOxsNDDDc89z"
+uri = "file://attached_assets/generated_images/blog-los-angeles-ca.png"
+type = "image"
+title = "blog LA laundromat"
+
+[[generated]]
+id = "Ormtom5brzTM3vb1lHW-p"
+uri = "file://attached_assets/generated_images/blog-nashville-tn.png"
+type = "image"
+title = "blog Nashville TN laundromat"
+
+[[generated]]
+id = "2OjN7rQAt0MH9I1beZqG2"
+uri = "file://attached_assets/generated_images/blog-baltimore-md.png"
+type = "image"
+title = "blog Baltimore MD laundromat"
+
+[[generated]]
+id = "G4Fu-sAPvzdHVP48tu3dC"
+uri = "file://attached_assets/generated_images/blog-seattle-wa.png"
+type = "image"
+title = "blog Seattle WA laundromat"
+
+[[generated]]
+id = "FzCrcHhd1Nefh8tgoERld"
+uri = "file://attached_assets/generated_images/blog-detroit-mi.png"
+type = "image"
+title = "blog Detroit MI laundromat"
+
+[[generated]]
+id = "ZLEJhhNzF6NheZSBpyQZr"
+uri = "file://attached_assets/generated_images/blog-minneapolis-mn.png"
+type = "image"
+title = "blog Minneapolis MN laundromat"
+
+[[generated]]
+id = "SmH_q3_WddzzkI3ild-j1"
+uri = "file://attached_assets/generated_images/blog-columbus-oh.png"
+type = "image"
+title = "blog Columbus OH laundromat"
+
+[[generated]]
+id = "gkEvt_eNcDeFuQ9XOTy_k"
+uri = "file://attached_assets/generated_images/blog-san-francisco-ca.png"
+type = "image"
+title = "blog San Francisco CA laundromat"
+
+[[generated]]
+id = "8gaSOgGgvId_s2sidJVqD"
+uri = "file://attached_assets/generated_images/blog-17-factors.png"
+type = "image"
+title = "blog 17 factors scoring"
+
+[[generated]]
+id = "zL9BaBIarlI5DIwtgmdoK"
+uri = "file://attached_assets/generated_images/blog-break-even.png"
+type = "image"
+title = "blog break even analysis"
+
+[[generated]]
+id = "CcvC518jHUNzl5_umCnz3"
+uri = "file://attached_assets/generated_images/blog-location-analysis.png"
+type = "image"
+title = "blog location analysis"
+
+[[generated]]
+id = "YDZNyAN64KaL3Mk0GlkBd"
+uri = "file://attached_assets/generated_images/blog-what-if.png"
+type = "image"
+title = "blog what if analysis"
+
+[[generated]]
+id = "8BdISvA7i3uzgsk6lNnff"
+uri = "file://attached_assets/generated_images/blog-when-to-retool.png"
+type = "image"
+title = "blog when to retool"
+
+[[generated]]
+id = "MbWHlKL_uJ3LI1lGR1NvJ"
+uri = "file://attached_assets/generated_images/blog-explorer-guide.png"
+type = "image"
+title = "blog explorer guide"
+
+[[generated]]
+id = "_p6eYhdEP1-1tzZjpOHL1"
+uri = "file://attached_assets/generated_images/blog-a-grade-location.png"
+type = "image"
+title = "blog A grade location"
+
+[[generated]]
+id = "PrDkL7ITnvKAchLmw2Ptb"
+uri = "file://attached_assets/generated_images/blog-pro-features.png"
+type = "image"
+title = "blog pro features"
+
+[[generated]]
+id = "xG6IJwb2-dwhaUIKWgBQ5"
+uri = "file://attached_assets/generated_images/blog-public-api.png"
+type = "image"
+title = "blog public API"
+
+[[generated]]
+id = "fbsimV26EzzhGyuNARlNp"
+uri = "file://attached_assets/generated_images/deal-simulator-hero.png"
+type = "image"
+title = "deal-simulator-hero"
+
+[[generated]]
+id = "RQAxgV9Plsk9ai1BkGjz1"
+uri = "file://attached_assets/generated_images/acquisition-memo-hero.png"
+type = "image"
+title = "acquisition-memo-hero"
+
+[[generated]]
+id = "Hn506Cf8Cjg3ZX069spDW"
+uri = "file://attached_assets/generated_images/sba-lender-pack-hero.png"
+type = "image"
+title = "sba-lender-pack-hero"
+
+[[generated]]
+id = "MO-lDzCasL_AMFx1kSUmS"
+uri = "file://attached_assets/generated_images/buyer-bundle-hero.png"
+type = "image"
+title = "buyer-bundle-hero"
+
+[[generated]]
+id = "T-NcfaX-qh65AdjxvLvvD"
+uri = "file://attached_assets/generated_images/landlord-prospectus-hero.png"
+type = "image"
+title = "landlord-prospectus-hero"
+
+[[generated]]
+id = "bqAE9I4ZWWzYSB-U93vG3"
+uri = "file://attached_assets/generated_images/doctrine-academy-hero.png"
+type = "image"
+title = "doctrine-academy-hero"
+
+[[generated]]
+id = "XbCo9rx0BUtL-sKu8BNOj"
+uri = "file://client/public/blog-images/cat-sba-funding.png"
+type = "image"
+title = "sba funding"
+
+[[generated]]
+id = "Gj0BlBfO7oKdLvupLEiYX"
+uri = "file://client/public/blog-images/cat-location-intelligence.png"
+type = "image"
+title = "location intelligence"
+
+[[generated]]
+id = "3wpXSJ0Xn3E2T5j8VJlik"
+uri = "file://client/public/blog-images/cat-laundromat-generic.png"
+type = "image"
+title = "modern laundromat interior"
+
+[[generated]]
+id = "g0yXQRP3Aa0CvO9-Vwwyt"
+uri = "file://client/public/blog-images/cat-selling.png"
+type = "image"
+title = "selling a business"
+
+[[generated]]
+id = "s3uGAHjOtS2nMuxSajurk"
+uri = "file://client/public/blog-images/cat-marketing.png"
+type = "image"
+title = "local marketing reviews"
+
+[[generated]]
+id = "jQ3UObrFlG5RRH8czBND4"
+uri = "file://client/public/blog-images/cat-guides.png"
+type = "image"
+title = "business guide desk"
+
+[[generated]]
+id = "JW3iNiDJ2x_QIAXeJnW8k"
+uri = "file://client/public/blog-images/cat-operations.png"
+type = "image"
+title = "laundromat operations"
+
+[[outputs]]
+id = "bYuQ_y6ZOMJafz-jba4Ez"
+uri = "file://attached_assets/simulator-demo-60s.mp4"
+type = "video"
+title = "WashBizHub Simulator — 60-second video (Clean B.I. pronunciation fixed)"
+
+[[outputs]]
+id = "ygZ_hfh98uYLyAZOzO9KD"
+uri = "file://attached_assets/simulator-video-script.md"
+type = "text"
+title = "Screen-recording storyboard (script + 30s & 15s cuts + launch post copy)"
+
+[[outputs]]
+id = "_4cDZfFG_5WmdB4EzWdjZ"
+uri = "file://out/cleanbi-fb.mp4"
+type = "video"
+title = "CLEANBI Facebook video — real logo this time"
+
+[[outputs]]
+id = "Hv3bfw4fKTavXBAL7q34M"
+uri = "file://video-project/FB_POST.md"
+type = "text"
+title = "Facebook group post copy"
+
+[[outputs]]
+id = "4qben53q9IEZzAHyfnVNI"
+uri = "file://docs/strategic/execution-roadmap.md"
+type = "text"
+title = "Tiered Execution Roadmap (Tier 0–5)"
+
+[[outputs]]
+id = "JrnsArSUmNBMvab8ZfLV6"
+uri = "file://docs/strategic/conversion-audit-checklist.md"
+type = "text"
+title = "2-Hour Conversion Audit Checklist"
+
+[[outputs]]
+id = "qi4x2JJ98bKQrqW3OmGFt"
+uri = "file://docs/strategic/cash-forecast-template.csv"
+type = "table"
+title = "13-Week Rolling Cash Forecast"
+
+[[outputs]]
+id = "fRytnRnaEKZfUxX7zVvgr"
+uri = "file://docs/strategic/disclosure-framework.md"
+type = "text"
+title = "Disclosure & Brand-Separation Framework"
+
+[[outputs]]
+id = "swNGP8KLP4FXoX-471Vr-"
+uri = "file://attached_assets/stock_images/commercial_stack_dryers.jpg"
+type = "image"
+title = "commercial laundromat tall stack dryers stainless steel side by side professional photo"
+
+[[outputs]]
+id = "aEPYSSzbGEplsV8MZ4tIE"
+uri = "file://attached_assets/stock_images/commercial_single_dryer.jpg"
+type = "image"
+title = "single commercial laundromat front load dryer stainless steel professional product shot"
+
+[[outputs]]
+id = "Qn-cJg5x-QkId_guWyEUg"
+uri = "file://client/public/og-image.png"
+type = "image"
+title = "New WashBizHub social share card"
+
+[[outputs]]
+id = "SGWWoE2BwEFVI3imEfmtz"
+uri = "file://docs/cleanbi-journey-audit.md"
+type = "text"
+title = "CLEANBI Journey Audit — Sign-in to Analysis"
+description = "Stage-by-stage audit of the signed-out → scored-address journey. Three S1 defects found and fixed (closed funnel, address lost at sign-in, dropped return destination), plus open items needing a product decision."

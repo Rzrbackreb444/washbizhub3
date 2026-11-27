@@ -1,0 +1,322 @@
+modules = ["nodejs-20", "web", "python-base-3.13", "postgresql-16"]
+run = "npm run dev"
+hidden = [".config", ".git", "generated-icon.png", "node_modules", "dist"]
+
+[nix]
+channel = "stable-24_05"
+# The production server uses Node libraries for PDF/image work. Keep local
+# media/CLI tooling out of the deployment image so it stays below Replit's
+# 8 GiB image limit.
+packages = []
+
+[deployment]
+deploymentTarget = "autoscale"
+build = ["npm", "run", "build"]
+run = ["node", "dist/launcher.js"]
+publicDir = "dist/public"
+
+[[ports]]
+localPort = 5000
+externalPort = 80
+
+[[ports]]
+localPort = 23636
+externalPort = 3002
+
+[[ports]]
+localPort = 23637
+externalPort = 3001
+
+[[ports]]
+localPort = 24678
+externalPort = 3000
+
+
+[env]
+PORT = "5000"
+
+[workflows]
+runButton = "Project"
+
+[[workflows.workflow]]
+name = "Project"
+mode = "parallel"
+author = "agent"
+
+[[workflows.workflow.tasks]]
+task = "workflow.run"
+args = "Start application"
+
+[[workflows.workflow.tasks]]
+task = "workflow.run"
+args = "quick-look-leak"
+
+[[workflows.workflow.tasks]]
+task = "workflow.run"
+args = "ssr-body-smoke"
+
+[[workflows.workflow.tasks]]
+task = "workflow.run"
+args = "email-copy-guard"
+
+
+
+[[workflows.workflow]]
+name = "Start application"
+author = "agent"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "npm run dev"
+waitForPort = 5000
+
+[workflows.workflow.metadata]
+outputType = "webview"
+
+[[workflows.workflow]]
+name = "quick-look-fulfillment"
+author = "agent"
+
+[workflows.workflow.metadata]
+isValidation = true
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "bash scripts/ci-quick-look-fulfillment.sh"
+
+[[workflows.workflow]]
+name = "quick-look-leak"
+author = "agent"
+
+[workflows.workflow.metadata]
+isValidation = true
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "npx tsx --test server/__tests__/*.test.ts"
+
+[[workflows.workflow]]
+name = "schema-jsonld"
+author = "agent"
+
+[workflows.workflow.metadata]
+isValidation = true
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "bash scripts/ci-with-server.sh node scripts/validate-schema.mjs"
+
+[[workflows.workflow]]
+name = "image-hygiene"
+author = "agent"
+
+[workflows.workflow.metadata]
+isValidation = true
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "bash scripts/ci-with-server.sh node scripts/audit-image-hygiene.mjs --strict"
+
+[[workflows.workflow]]
+name = "ssr-body-smoke"
+author = "agent"
+
+[workflows.workflow.metadata]
+isValidation = true
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "bash scripts/ci-ssr-smoke.sh"
+
+[[workflows.workflow]]
+name = "email-copy-guard"
+author = "agent"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "bash scripts/ci-email-copy-guard.sh"
+
+[workflows.workflow.metadata]
+isValidation = true
+
+
+[agent]
+integrations = ["javascript_stripe:1.0.0", "javascript_gemini:1.0.0", "javascript_log_in_with_replit:1.0.0", "resend:1.0.0", "javascript_openai_ai_integrations:1.0.0", "javascript_object_storage:1.0.0", "javascript_google_analytics:1.0.0", "google-sheet:1.0.0", "javascript_replit_auth:2.0.0", "google-drive:1.0.0", "google-calendar:1.0.0", "google-docs:1.0.0"]
+
+[userenv]
+
+[userenv.shared]
+TESTING_VITE_STRIPE_PUBLIC_KEY = "pk_test_51RePwpPETBTctvAnB8dn3a8DVSA2Ss4NE3qN5OILOemp0R0imBs1WZXox8strWVkK5QBJou5EXOXU2vn3x42h1vG00Xbdmbg87"
+CONTACT_PHONE = "1-479-883-4314"
+CONTACT_WHATSAPP = "14798834314"
+SEO_SUITE_PROMO_CODE = "nickisthecoolest"
+SEO_SUITE_PROMO_DISCOUNT = "0.40"
+VITE_CONTACT_PHONE = "1-479-883-4314"
+VITE_CONTACT_PHONE_DIGITS = "14798834314"
+VITE_CONTACT_EMAIL = "consult@washbizhub.com"
+VITE_STRIPE_PRICE_SEO_PRO = "price_seo_pro_monthly"
+VITE_STRIPE_PRICE_SEO_ENTERPRISE = "price_seo_enterprise_monthly"
+STRIPE_PRICE_STARTER_MONTHLY = "price_1SkmHEGL1nWJiIGokxWTpbBU"
+STRIPE_PRICE_STARTER_ANNUAL = "price_1SkmHEGL1nWJiIGoJLZH8YvB"
+STRIPE_PRICE_PRO_MONTHLY = "price_1SmIDjGL1nWJiIGoFn9MVnVl"
+STRIPE_PRICE_PRO_ANNUAL = "price_1SmIDjGL1nWJiIGosQjhRN6k"
+STRIPE_PRICE_ENTERPRISE_MONTHLY = "price_1SmIDjGL1nWJiIGoYYTq8drV"
+STRIPE_PRICE_ENTERPRISE_ANNUAL = "price_1SmIDkGL1nWJiIGo6u66J94H"
+STRIPE_PRODUCT_STARTER = "prod_TXnQIsXiW73yj9"
+STRIPE_PRODUCT_PRO = "prod_TXnQopjthmSSKe"
+STRIPE_PRODUCT_ENTERPRISE = "prod_TXnQhtL18rtqS4"
+STRIPE_STARTER_PRICE_ID = "price_1SaiLO51DeNrqHX5FZJ4CzNb"
+STRIPE_PRO_PRICE_ID = "price_1SaiOp51DeNrqHX5MhRMIu5g"
+STRIPE_ENTERPRISE_PRICE_ID = "price_1SaiRJ51DeNrqHX5XvWDrAhn"
+TESTING_STRIPE_PRICE_STARTER_MONTHLY = "price_1Sahy9PETBTctvAnzNo1ot0E"
+TESTING_STRIPE_PRICE_PRO_MONTHLY = "price_1SahyAPETBTctvAnGmvfHOPG"
+TESTING_STRIPE_PRICE_ENTERPRISE_MONTHLY = "price_1SahyBPETBTctvAnTj4blSUq"
+TESTING_STRIPE_PRICE_STARTER_ANNUAL = "price_1SahyAPETBTctvAnyYWGb508"
+TESTING_STRIPE_PRICE_PRO_ANNUAL = "price_1SahyBPETBTctvAnfbqSegcm"
+TESTING_STRIPE_PRICE_ENTERPRISE_ANNUAL = "price_1SahyBPETBTctvAnTmKLHkvJ"
+CLEANBI_STARTER = "prod_TXnxJQzEDgyiz3"
+CLEANBI_PRO = "prod_TXo0CMdNH5sSPk"
+CLEANBI_ENTERPRISE = "prod_TXo3tig35gDCsl"
+CLEANBI_STARTER_MONTHLY_PRICE_ID = "price_1SaiLO51DeNrqHX5FZJ4CzNb"
+CLEANBI_STARTER_ANNUAL_PRICE_ID = "price_1SaiNg51DeNrqHX5Tfe3qDb6"
+CLEANBI_PRO_MONTHLY_ID = "price_1SaiOp51DeNrqHX5MhRMIu5g"
+CLEANBI_PRO_ANNUAL_PRICE_ID = "price_1SaiQF51DeNrqHX5MvgXV3Wc"
+CLEANBI_ENTERPRISE_MONTHLY_PRICE_ID = "price_1SaiRJ51DeNrqHX5XvWDrAhn"
+CLEANBI_ENTERPRISE_ANNUAL_PRICE_ID = "price_1SaiRk51DeNrqHX5Lyab51fH"
+STRIPE_PRICE_ACADEMY_BUNDLE = "price_1SkmHIGL1nWJiIGoHorMSaJM"
+STRIPE_PRICE_VAULT_BUNDLE = "price_1SkmHIGL1nWJiIGoP4RUlAaB"
+STRIPE_PRICE_CLEANBI_QUICK = "price_1SmIDpGL1nWJiIGoEYofp01p"
+STRIPE_PRICE_CLEANBI_STANDARD = "price_1SmIDqGL1nWJiIGoiSwpHDgd"
+STRIPE_PRICE_CLEANBI_PRO = "price_1SmIDqGL1nWJiIGojVysos3B"
+STRIPE_PRICE_CLEANBI_ENTERPRISE = "price_1SmIDrGL1nWJiIGoiUPanLEE"
+STRIPE_PRICE_TEMPLATE_DUE_DILIGENCE = "price_1SkmHMGL1nWJiIGoofI9JObG"
+STRIPE_PRICE_TEMPLATE_GRAND_OPENING = "price_1SkmHNGL1nWJiIGo7BVlTHo2"
+STRIPE_PRICE_TEMPLATE_EMPLOYEE_HANDBOOK = "price_1SkmHNGL1nWJiIGoJkD4Kowd"
+STRIPE_PRICE_TEMPLATE_WDF_MANUAL = "price_1SkmHOGL1nWJiIGoCE0SSvp1"
+CLOUDFLARE_ACCESS_TEAM_DOMAIN = "washbizhub.cloudflareaccess.com"
+CLOUDFLARE_EMAIL = "thelaundromatfb@gmail.com"
+CLOUDFLARE_ACCESS_AUDIENCE = "c13f547be4b815b3790a3b7157aa4883673f9c7e85f18ba1beac6c422eda1eb0"
+CLOUDFLARE_ACCOUNT_ID = "c0f755a936fb4e3ca2c39f88f2dbade9"
+ADMIN_EMAILS = "nick@washbizhub.com,larry@washbizhub.com"
+STRIPE_ALL_ACCESS_MONTHLY_PRICE_ID = "price_1Sg9Bi51DeNrqHX57MGAoF0p"
+STRIPE_ALL_ACCESS_ANNUAL_PRICE_ID = "price_1Sg9Bj51DeNrqHX5QRX14KUn"
+STRIPE_SERVICE_GUY_AI_PRO_MONTHLY_PRICE_ID = "price_1SkmHJGL1nWJiIGoYEVgNf0B"
+STRIPE_SERVICE_GUY_AI_PRO_ANNUAL_PRICE_ID = "price_1SkmHJGL1nWJiIGodVThEsHO"
+STRIPE_CLEANBI_PRO_MONTHLY_PRICE_ID = "price_1Sg9Bj51DeNrqHX51PI2B1nP"
+STRIPE_CLEANBI_PRO_ANNUAL_PRICE_ID = "price_1Sg9Bk51DeNrqHX5KwgSNaJH"
+STRIPE_POS_PRO_MONTHLY_PRICE_ID = "price_1SkmHJGL1nWJiIGozvGNXTja"
+STRIPE_POS_PRO_ANNUAL_PRICE_ID = "price_1SkmHKGL1nWJiIGouCKmNm7l"
+STRIPE_LISTING_BASIC_PRICE_ID = "price_1SkmHKGL1nWJiIGoPf2w8xvr"
+STRIPE_LISTING_SHOWCASE_PRICE_ID = "price_1SmIDnGL1nWJiIGo53W7EsRG"
+STRIPE_LISTING_DIAMOND_PRICE_ID = "price_1SkmHLGL1nWJiIGoHVffoTeA"
+STRIPE_DISTRIBUTOR_MONTHLY_PRICE_ID = "price_1SkmHMGL1nWJiIGo0sgYQ9PP"
+STRIPE_DISTRIBUTOR_ANNUAL_PRICE_ID = "price_1SkmHMGL1nWJiIGocKYuzHk3"
+STRIPE_BUSINESS_MONTHLY_PRICE_ID = "price_1SkmHGGL1nWJiIGohCyYcUS6"
+STRIPE_BUSINESS_ANNUAL_PRICE_ID = "price_1SkmHHGL1nWJiIGop9tjzybo"
+STRIPE_DIRECTORY_BOOST_PRICE_ID = "price_1SkmHQGL1nWJiIGoeXCYYpZp"
+STRIPE_DIRECTORY_SPOTLIGHT_PRICE_ID = "price_1SkmHRGL1nWJiIGoMdvhLfrr"
+STRIPE_DIRECTORY_PRO_PRICE_ID = "price_1SkmHRGL1nWJiIGoZn4E1ZrL"
+STRIPE_POS_FLAT_PRICE_ID = "price_1Sg9Bk51DeNrqHX5dAM5u6Lr"
+STRIPE_POS_TRANSACTION_PRICE_ID = "price_1Sg9Bk51DeNrqHX5D0H5J69y"
+STRIPE_PRODUCT_CLEANBI_STARTER = "prod_TiCgkdzh9GBAi2"
+STRIPE_PRODUCT_CLEANBI_PRO = "prod_TiCgtB1zmuPUQJ"
+STRIPE_PRODUCT_CLEANBI_ENTERPRISE = "prod_TiCgHSAuhCNaPb"
+STRIPE_PRODUCT_BUNDLES_BUSINESS = "prod_TiCg8ExV4Ahfip"
+STRIPE_PRODUCT_BUNDLES_ENTERPRISE = "prod_TiCgmYuPRw7RHY"
+STRIPE_ENTERPRISE_MONTHLY_PRICE_ID = "price_1SkmHHGL1nWJiIGoObkDL4sE"
+STRIPE_ENTERPRISE_ANNUAL_PRICE_ID = "price_1SkmHHGL1nWJiIGoaiL8pGGx"
+STRIPE_PRODUCT_BUNDLES_ACADEMYBUNDLE = "prod_TiCg5UGyjR30Cu"
+STRIPE_PRODUCT_BUNDLES_VAULTBUNDLE = "prod_TiCg93Pk0Ye985"
+STRIPE_PRODUCT_SERVICEGUYAI_PRO = "prod_TiCg4SNz0zxpmO"
+STRIPE_PRODUCT_POS_PRO = "prod_TiCgvsKGcVUuoj"
+STRIPE_PRODUCT_LISTINGS_BASIC = "prod_TiCg8WgOwspP0X"
+STRIPE_PRODUCT_LISTINGS_SHOWCASE = "prod_TiCgbXktaIfFZT"
+STRIPE_PRODUCT_LISTINGS_DIAMOND = "prod_TiCg0NoVOOazSK"
+STRIPE_PRODUCT_DISTRIBUTOR_ENTERPRISE = "prod_TiCgyvyee1mQWW"
+STRIPE_PRODUCT_TEMPLATES_DUEDILIGENCE = "prod_TiCgJa4BRhftiL"
+STRIPE_PRODUCT_TEMPLATES_GRANDOPENING = "prod_TiCgbLJETS5LEd"
+STRIPE_PRODUCT_TEMPLATES_EMPLOYEEHANDBOOK = "prod_TiCgP08i3fj5ej"
+STRIPE_PRODUCT_TEMPLATES_WDFMANUAL = "prod_TiCgfzLL7fg3Mq"
+STRIPE_PRODUCT_CLEANBIREPORTS_QUICK = "prod_TiCg2bxp5qmCi2"
+STRIPE_PRODUCT_CLEANBIREPORTS_STANDARD = "prod_TiCgl39t2fVaL5"
+STRIPE_PRODUCT_CLEANBIREPORTS_PRO = "prod_TiCglidB2t4miY"
+STRIPE_PRODUCT_CLEANBIREPORTS_ENTERPRISE = "prod_TiCgPHB4cprwMs"
+STRIPE_PRODUCT_DIRECTORY_BOOST = "prod_TiCgql6GtoexY3"
+STRIPE_PRODUCT_DIRECTORY_SPOTLIGHT = "prod_TiCgwiCZ67ClNV"
+STRIPE_PRODUCT_DIRECTORY_PRO = "prod_TiCg8xPE9G21qp"
+NODE_OPTIONS = "--max-old-space-size=8192"
+VITE_BUILD_SOURCEMAP = "false"
+GENERATE_SOURCEMAP = "false"
+VITE_CJS_IGNORE_WARNING = "true"
+STRIPE_MEMBERSHIP_PRO_MONTHLY_PRICE_ID = "price_1T61LMGL1nWJiIGo0sSh0jzl"
+STRIPE_MEMBERSHIP_PRO_ANNUAL_PRICE_ID = "price_1T61LMGL1nWJiIGosvvxl3x3"
+STRIPE_CONSULTING_LARRY_SESSION_PRICE_ID = "price_1So2XEGL1nWJiIGo9NOwoByb"
+STRIPE_CONSULTING_LARRY_RETAINER_PRICE_ID = "price_1So2XFGL1nWJiIGoMwe8iL8Z"
+STRIPE_STORAGE_5GB_MONTHLY_PRICE_ID = "price_1So2XFGL1nWJiIGoczav9QJJ"
+STRIPE_SHOWROOM_EQUIPMENT_BASIC_PRICE_ID = "price_1SnQevGL1nWJiIGoyOWkoACk"
+STRIPE_SHOWROOM_EQUIPMENT_FEATURED_PRICE_ID = "price_1SnQevGL1nWJiIGojqAnqsRV"
+STRIPE_SHOWROOM_EQUIPMENT_PREMIUM_PRICE_ID = "price_1SnQewGL1nWJiIGoxsASAAjT"
+STRIPE_SHOWROOM_VENDOR_MONTHLY_PRICE_ID = "price_1SnQewGL1nWJiIGoUGb7Zdbh"
+STRIPE_SHOWROOM_VENDOR_ANNUAL_PRICE_ID = "price_1SnQexGL1nWJiIGoXXsYLt77"
+STRIPE_SHOWROOM_BOOST_PRICE_ID = "price_1SnQexGL1nWJiIGoyjmEKvFg"
+STRIPE_PRODIR_BASIC_MONTHLY_PRICE_ID = "price_1SnQf1GL1nWJiIGoCtBIzhC8"
+STRIPE_PRODIR_BASIC_ANNUAL_PRICE_ID = "price_1SnQf2GL1nWJiIGokfLkkMCG"
+STRIPE_PRODIR_FEATURED_MONTHLY_PRICE_ID = "price_1SnQf2GL1nWJiIGoIoU5smJ8"
+STRIPE_PRODIR_FEATURED_ANNUAL_PRICE_ID = "price_1SnQf2GL1nWJiIGoa3byjOpa"
+STRIPE_PRODIR_PREMIUM_MONTHLY_PRICE_ID = "price_1SnQf3GL1nWJiIGoCv9hz8oR"
+STRIPE_PRODIR_PREMIUM_ANNUAL_PRICE_ID = "price_1SnQf3GL1nWJiIGolPgD1Aa6"
+STRIPE_PARTS_BASIC_PRICE_ID = "price_1SnQf0GL1nWJiIGo8aXQapaY"
+STRIPE_PARTS_FEATURED_PRICE_ID = "price_1SnQf0GL1nWJiIGoUtaMjPt8"
+STRIPE_PARTS_VENDOR_MONTHLY_PRICE_ID = "price_1SnQf1GL1nWJiIGoduPbl5Jp"
+STRIPE_PARTS_VENDOR_ANNUAL_PRICE_ID = "price_1SnQf1GL1nWJiIGoHtqB141f"
+STRIPE_SERVICE_BASIC_MONTHLY_PRICE_ID = "price_1SnQf1GL1nWJiIGoCtBIzhC8"
+STRIPE_SERVICE_BASIC_ANNUAL_PRICE_ID = "price_1SnQf2GL1nWJiIGokfLkkMCG"
+STRIPE_SERVICE_FEATURED_MONTHLY_PRICE_ID = "price_1SnQf2GL1nWJiIGoIoU5smJ8"
+STRIPE_SERVICE_FEATURED_ANNUAL_PRICE_ID = "price_1SnQf2GL1nWJiIGoa3byjOpa"
+STRIPE_SERVICE_PREMIUM_MONTHLY_PRICE_ID = "price_1SnQf3GL1nWJiIGoCv9hz8oR"
+STRIPE_SERVICE_PREMIUM_ANNUAL_PRICE_ID = "price_1SnQf3GL1nWJiIGolPgD1Aa6"
+STRIPE_BUSINESS_BASIC_PRICE_ID = "price_1SnQf4GL1nWJiIGo1AvDYlEw"
+STRIPE_BUSINESS_FEATURED_PRICE_ID = "price_1SnQf4GL1nWJiIGoFsXK2DLy"
+STRIPE_BUSINESS_PREMIUM_PRICE_ID = "price_1SnQf5GL1nWJiIGonYVnf2IQ"
+STRIPE_BUSINESS_BROKER_MONTHLY_PRICE_ID = "price_1SnQf5GL1nWJiIGodYPIbFN6"
+STRIPE_BUSINESS_BROKER_ANNUAL_PRICE_ID = "price_1SnQf5GL1nWJiIGoHqA5O6Tp"
+STRIPE_AD_HOMEPAGE_MONTHLY_PRICE_ID = "price_1SnQf6GL1nWJiIGook3JtMv2"
+STRIPE_AD_CATEGORY_MONTHLY_PRICE_ID = "price_1SnQf6GL1nWJiIGoDBPQqTVB"
+STRIPE_AD_SPOTLIGHT_WEEKLY_PRICE_ID = "price_1SnQf7GL1nWJiIGoVFXqAs4N"
+STRIPE_AD_SPOTLIGHT_MONTHLY_PRICE_ID = "price_1SnQf7GL1nWJiIGo27xV7IX8"
+STRIPE_AD_NEWSLETTER_PRICE_ID = "price_1SnQf8GL1nWJiIGo6Dinav0h"
+STRIPE_LEADS_PACK10_PRICE_ID = "price_1SnQf9GL1nWJiIGoDVJWR34o"
+STRIPE_LEADS_UNLIMITED_MONTHLY_PRICE_ID = "price_1SnQf9GL1nWJiIGogyFJ1vlb"
+STRIPE_LEADS_SELLER5_PRICE_ID = "price_1SnQfAGL1nWJiIGocScLxwze"
+STRIPE_LEADS_SERVICE20_PRICE_ID = "price_1SnQfAGL1nWJiIGofLVE03xy"
+STRIPE_EVENT_WEBINAR_PRICE_ID = "price_1SnQfAGL1nWJiIGofLVE03xy"
+STRIPE_EVENT_WORKSHOP_HALF_PRICE_ID = "price_1SnQfBGL1nWJiIGofjtOrkOk"
+STRIPE_EVENT_WORKSHOP_FULL_PRICE_ID = "price_1SnQfBGL1nWJiIGoYI3rZHMY"
+STRIPE_EVENT_BOOTCAMP_PRICE_ID = "price_1SnQfCGL1nWJiIGozGl5noJJ"
+STRIPE_EVENT_VIP_PRICE_ID = "price_1SnQfCGL1nWJiIGoEGQVcnEA"
+STRIPE_PRODUCT_SOAP_CASE_PRICE_ID = "price_1SnQfDGL1nWJiIGoLWGnn445"
+STRIPE_PRODUCT_SOFTENER_CASE_PRICE_ID = "price_1SnQfDGL1nWJiIGouXLyWycY"
+STRIPE_PRODUCT_BLEACH_CASE_PRICE_ID = "price_1SnQfEGL1nWJiIGo8q6rLqPU"
+STRIPE_PRODUCT_STARTER_KIT_PRICE_ID = "price_1SnQfEGL1nWJiIGoS3uqXNdY"
+STRIPE_PRODUCT_MONTHLY_BOX_PRICE_ID = "price_1SnQfFGL1nWJiIGopQdnneDh"
+STRIPE_PRODUCT_TSHIRT_PRICE_ID = "price_1SnQfFGL1nWJiIGopeEuWriq"
+STRIPE_PRODUCT_HAT_PRICE_ID = "price_1SnQfGGL1nWJiIGouBqHTNFV"
+STRIPE_PRODUCT_CLEANING_KIT_PRICE_ID = "price_1SnQfGGL1nWJiIGoDC5wzeg3"
+STRIPE_BOOKING_CREDITS_10_PRICE_ID = "price_1T61LMGL1nWJiIGo04dMauap"
+STRIPE_BOOKING_CREDITS_50_PRICE_ID = "price_1T61LNGL1nWJiIGonYePZem9"
+STRIPE_BLOG_API_STARTER_PRICE_ID = "price_1T61LNGL1nWJiIGoFCsiJsYI"
+STRIPE_BLOG_API_PRO_PRICE_ID = "price_1T61LOGL1nWJiIGoNqLZ1U1w"
+STRIPE_AI_CONSULTATION_DEAL_PRICE_ID = "price_1T61LOGL1nWJiIGop31A7ITp"
+STRIPE_AI_CONSULTATION_MONTHLY_PRICE_ID = "price_1T61LOGL1nWJiIGo2Ir2btzw"
+STRIPE_MEMBERSHIP_BUSINESS_MONTHLY_PRICE_ID = "price_1T62H5GL1nWJiIGooWop031r"
+STRIPE_MEMBERSHIP_BUSINESS_ANNUAL_PRICE_ID = "price_1T62H5GL1nWJiIGoGgdVskpD"
+STRIPE_MEMBERSHIP_BUSINESS_PRODUCT_ID = "prod_U4AcmLPOyPOw06"
+
+[userenv.production]
+APP_URL = "https://washbizhub.com"
+CLEANBI_PAID_GATE_MODE = "on"
+ADMIN_ALERT_EMAIL = "nick@washbizhub.com"
+
+[postMerge]
+path = "scripts/post-merge.sh"
+timeoutMs = 240000

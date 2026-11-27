@@ -1,0 +1,992 @@
+[
+  {
+    "path": "/",
+    "title": "WashBizHub — Laundromat Tools Trusted by 78K+ Pros",
+    "description": "Free CLEANBI location scoring, 50+ financial calculators, AI equipment diagnostics, and the #1 laundromat marketplace. Built by a 3rd-gen owner.",
+    "canonical": "${BASE_URL}/"
+  },
+  {
+    "path": "/pricing",
+    "title": "Pricing — Free, Pro $79/mo, Business & Enterprise",
+    "description": "Free CLEANBI grades. Pro at $79/mo unlocks full reports, AI diagnostics, and owner dashboard. Business $149/mo for portfolios. 7-day free trial.",
+    "canonical": "${BASE_URL}/pricing"
+  },
+  {
+    "path": "/cleanbi-map",
+    "title": "Laundromat Locator & Market Map — 35,000+ Locations",
+    "description": "Find laundromats near you on our interactive map. Analyze market gaps, spot underserved areas, and uncover investment opportunities across the US.",
+    "canonical": "${BASE_URL}/cleanbi-map"
+  },
+  {
+    "path": "/cleanbi-explorer",
+    "title": "CLEANBI Score: Grade Any U.S. Address for a Laundromat",
+    "description": "Enter any address and see if it's a good laundromat location. 17-factor scoring: demographics, competition, traffic, and revenue potential. Free instant grade.",
+    "canonical": "${BASE_URL}/cleanbi-explorer"
+  },
+  {
+    "path": "/my-laundromat",
+    "title": "My Laundromat — Owner Dashboard with Live Valuation",
+    "description": "Track your laundromat's value in real time. 4-method valuation, financial trends, equipment tracking, competition radar, and What-If scenarios.",
+    "canonical": "${BASE_URL}/my-laundromat"
+  },
+  {
+    "path": "/funding-wizard",
+    "title": "Laundromat Funding Wizard — Match with a Lender in 60s",
+    "description": "Answer 5 questions, get matched with pre-vetted laundromat lenders. SBA loans, equipment financing, startup capital, and more. Free, no obligation.",
+    "canonical": "${BASE_URL}/funding-wizard"
+  },
+  {
+    "path": "/equipment",
+    "title": "Commercial Laundry Equipment — Factory-Direct Prices 2026",
+    "description": "Shop Dexter and Continental Girbau washers and dryers factory-direct. Free floor plans, financing options, and delivery across all 50 states.",
+    "canonical": "${BASE_URL}/equipment"
+  },
+  {
+    "path": "/aadvantage-equipment",
+    "title": "AAdvantage Laundry Systems — Dexter Equipment",
+    "description": "Factory-direct Dexter commercial laundry equipment from AAdvantage Laundry Systems. Free equipment quotes, store layout design, installation & 24/7 service.",
+    "canonical": "${BASE_URL}/aadvantage-equipment"
+  },
+  {
+    "path": "/blog",
+    "title": "Laundromat Blog — Expert Guides from a 3rd-Gen Pro",
+    "description": "Buying guides, ROI breakdowns, equipment reviews, and operations tips written by a 3rd-generation laundromat pro. 800+ articles, all free.",
+    "canonical": "${BASE_URL}/blog"
+  },
+  {
+    "path": "/marketplace",
+    "title": "Laundromats for Sale — Browse CLEANBI-Scored Listings",
+    "description": "Browse laundromats for sale near you. Every listing includes a CLEANBI location score, verified financials, and broker contact. Filter by state and price.",
+    "canonical": "${BASE_URL}/marketplace"
+  },
+  {
+    "path": "/superstore",
+    "title": "Laundromat Supply Store — 200+ Vetted Products",
+    "description": "Curated supplies for laundromat owners. Tide vend packs, Speed Queen parts, carts, LED signage, and more. Shop direct on Amazon with Prime.",
+    "canonical": "${BASE_URL}/superstore"
+  },
+  {
+    "path": "/about-us",
+    "title": "About WashBizHub — 3rd-Generation Laundromat Pro",
+    "description": "Nick Kremers built WashBizHub after surviving a stroke at 36. Third-generation laundromat family. CLEANBI scoring, AI tools, and 78K+ community. Our story.",
+    "canonical": "${BASE_URL}/about-us"
+  },
+  {
+    "path": "/author/nick-kremers",
+    "title": "Nick Kremers — WashBizHub Founder & Stroke Survivor",
+    "description": "Third-generation laundromat pro who survived a stroke at 36. Built WashBizHub for the 78K-member community. Author of The Laundromat Doctrine.",
+    "canonical": "${BASE_URL}/author/nick-kremers"
+  },
+  {
+    "path": "/forum",
+    "title": "Laundromat Forum — 78K+ Owners Sharing Real Advice",
+    "description": "Join 78,000+ laundromat owners and operators. Ask questions, get honest answers, and discuss industry trends with people who run laundromats daily.",
+    "canonical": "${BASE_URL}/forum"
+  },
+  {
+    "path": "/group-deals",
+    "title": "Laundromat Group Deals — Exclusive Equipment Pricing",
+    "description": "Exclusive deals for WashBizHub's 78K+ member community. Factory-direct Dexter equipment via AAdvantage, preferred financing, free tools and more.",
+    "canonical": "${BASE_URL}/group-deals"
+  },
+  {
+    "path": "/kremers-laundry-equipment",
+    "title": "Kremers Laundry Equipment — Lavaca, AR | Sales & Service",
+    "description": "Multi-generation commercial laundry dealer in Lavaca, AR. Dexter & Continental Girbau sales, installation, and service across AR, OK, MO, TN, MS, and LA.",
+    "canonical": "${BASE_URL}/kremers-laundry-equipment"
+  },
+  {
+    "path": "/laundromat-startup-guides",
+    "title": "Laundromat Startup Guides by Store Size (2026)",
+    "description": "Step-by-step startup guides for every store size: 1,500 to 15,000+ sq ft. Equipment packages, build-out costs, layouts, and ROI projections.",
+    "canonical": "${BASE_URL}/laundromat-startup-guides"
+  },
+  {
+    "path": "/calculators",
+    "title": "50+ Free Laundromat Calculators — ROI, Valuation & More",
+    "description": "Free calculators for laundromat ROI, valuation, loan payments, utility costs, and break-even. No signup required. Used by 78K+ laundromat professionals.",
+    "canonical": "${BASE_URL}/calculators"
+  },
+  {
+    "path": "/valuation-calculator",
+    "title": "How Much Is My Laundromat Worth? Free Valuation Calculator",
+    "description": "Get your laundromat's estimated value in 60 seconds. Uses SDE multiples, cap rates, and asset-based methods. Free — no account needed.",
+    "canonical": "${BASE_URL}/valuation-calculator"
+  },
+  {
+    "path": "/roi-calculator",
+    "title": "Laundromat ROI Calculator — See Your Returns (Free)",
+    "description": "Will this laundromat make money? Enter your numbers and see projected ROI, cash-on-cash return, and payback period. Free — no signup required.",
+    "canonical": "${BASE_URL}/roi-calculator"
+  },
+  {
+    "path": "/laundromat-listings",
+    "title": "Laundromats for Sale Near You — Updated Daily (2026)",
+    "description": "Browse laundromats and coin laundry for sale across the US. CLEANBI location scores, verified financials, and direct broker contact. New listings daily.",
+    "canonical": "${BASE_URL}/laundromat-listings"
+  },
+  {
+    "path": "/equipment-marketplace",
+    "title": "Used Commercial Laundry Equipment for Sale — Buy & Sell",
+    "description": "Buy and sell used commercial washers and dryers. Speed Queen, Dexter, Maytag, and more from verified sellers. Free to list, free to browse.",
+    "canonical": "${BASE_URL}/equipment-marketplace"
+  },
+  {
+    "path": "/funding",
+    "title": "Laundromat Funding — SBA Loans & Equipment Financing",
+    "description": "SBA loans, equipment financing, and startup capital for laundromats. Answer 5 questions to match with pre-vetted lenders. Free, no obligation.",
+    "canonical": "${BASE_URL}/funding"
+  },
+  {
+    "path": "/acquisitions-funding",
+    "title": "Laundromat Acquisition Funding Guide",
+    "description": "Get funded to buy a laundromat. SBA 7(a) up to $5M, equipment financing, portfolio loans, and seller financing. Step-by-step funding guide.",
+    "canonical": "${BASE_URL}/acquisitions-funding"
+  },
+  {
+    "path": "/funding-matcher",
+    "title": "Laundromat Funding Matcher — Pre-Approval",
+    "description": "Match with pre-vetted laundromat lenders in 60 seconds. SBA 7(a), equipment financing, startup capital, and working capital options.",
+    "canonical": "${BASE_URL}/funding-matcher"
+  },
+  {
+    "path": "/directory",
+    "title": "Laundromat Service Provider Directory",
+    "description": "Find verified laundromat service providers: equipment distributors, repair technicians, accountants, attorneys, and more. Rated by the community.",
+    "canonical": "${BASE_URL}/directory"
+  },
+  {
+    "path": "/developers",
+    "title": "CLEANBI API — Location Intelligence for Developers",
+    "description": "Integrate CLEANBI location intelligence via REST API. Score addresses, analyze competitors, and get revenue projections. Plans from $99/mo.",
+    "canonical": "${BASE_URL}/developers"
+  },
+  {
+    "path": "/api-docs",
+    "title": "CLEANBI API Documentation — Developer Portal",
+    "description": "CLEANBI REST API docs: score addresses, analyze competitors, access demographics, and get laundromat revenue projections programmatically.",
+    "canonical": "${BASE_URL}/developers"
+  },
+  {
+    "path": "/service-guy-ai",
+    "title": "Service Guy AI — Fix Any Washer or Dryer Error Code",
+    "description": "Look up any error code across 74 brands (2,388+ codes). Step-by-step fixes, photo diagnosis, parts lookup, and AI troubleshooting. 100% free.",
+    "canonical": "${BASE_URL}/service-guy-ai"
+  },
+  {
+    "path": "/service-guy",
+    "title": "Service Guy AI — Laundromat Equipment Diagnostics (Free)",
+    "description": "AI-powered washer and dryer diagnostics. 2,388+ error codes, 74 brands, photo diagnosis, guided troubleshooting flows, and parts lookup. Free to use.",
+    "canonical": "${BASE_URL}/service-guy-ai"
+  },
+  {
+    "path": "/machine-scanner",
+    "title": "Machine Scanner — Identify Any Commercial Washer or Dryer",
+    "description": "Snap a photo or enter a serial number. Get full specs, age, market value, common issues, and compatible parts across 71 models and 14 brands.",
+    "canonical": "${BASE_URL}/machine-scanner"
+  },
+  {
+    "path": "/analyze-listing",
+    "title": "Analyze Any Listing — AI Deal Analyzer for Laundromats",
+    "description": "Paste a listing URL or upload a broker flyer. Get instant CLEANBI scoring, cap rate, ROI, and cash-on-cash analysis in seconds. Free to start.",
+    "canonical": "${BASE_URL}/analyze-listing"
+  },
+  {
+    "path": "/doctrine",
+    "title": "The Laundromat Doctrine — 20 Chapters, Zero Fluff",
+    "description": "A three-generation laundromat playbook by Nick Kremers. 20 chapters with quizzes, templates, and certification. Master the business, not just theory.",
+    "canonical": "${BASE_URL}/doctrine"
+  },
+  {
+    "path": "/pos-command-center",
+    "title": "POS Command Center — Laundromat Dashboard",
+    "description": "Manage laundromat operations from one dashboard. Machine fleet monitoring, AI repair diagnostics, payments, route optimization, and 80+ calculators.",
+    "canonical": "${BASE_URL}/pos-command-center"
+  },
+  {
+    "path": "/partner",
+    "title": "Partner with WashBizHub — Industry Vendors",
+    "description": "Partner with the #1 laundromat industry platform. Reach 78,000+ professionals. Advertising, referral programs, and directory listing options.",
+    "canonical": "${BASE_URL}/partner"
+  },
+  {
+    "path": "/learn",
+    "title": "Learn the Laundromat Business — Free Courses & Guides",
+    "description": "Free courses, startup guides, industry benchmarks, and expert articles. Everything you need to learn the laundromat business, from first-timers to pros.",
+    "canonical": "${BASE_URL}/learn"
+  },
+  {
+    "path": "/distributors",
+    "title": "Commercial Laundry Equipment Distributors — All 50 States",
+    "description": "Find authorized Dexter, Continental Girbau, and Speed Queen distributors near you. Factory-direct dealers across all 50 states with installation.",
+    "canonical": "${BASE_URL}/distributors"
+  },
+  {
+    "path": "/sba-readiness",
+    "title": "SBA Loan Readiness Checker — Are You Qualified?",
+    "description": "Check your SBA loan eligibility for a laundromat acquisition in minutes. Credit score, down payment, business experience, and collateral assessment. Free tool.",
+    "canonical": "${BASE_URL}/sba-readiness"
+  },
+  {
+    "path": "/business-plan-generator",
+    "title": "AI Laundromat Business Plan Generator",
+    "description": "Generate a laundromat business plan with AI. Executive summary, market analysis, financial projections, and SBA-ready formatting. Free.",
+    "canonical": "${BASE_URL}/business-plan-generator"
+  },
+  {
+    "path": "/courses",
+    "title": "Laundromat Business Courses — Free Training",
+    "description": "Free laundromat business courses: startup, operations, equipment maintenance, financial management, and scaling. Self-paced industry training.",
+    "canonical": "${BASE_URL}/courses"
+  },
+  {
+    "path": "/design-studio",
+    "title": "Laundromat Floor Plan Designer — Layout Tool",
+    "description": "Design your laundromat floor plan with drag-and-drop. Place Dexter and Continental Girbau equipment, optimize traffic flow, and export layouts.",
+    "canonical": "${BASE_URL}/design-studio"
+  },
+  {
+    "path": "/my-dashboard",
+    "title": "My Dashboard — WashBizHub",
+    "description": "Your personal WashBizHub command center.",
+    "canonical": "${BASE_URL}/my-dashboard"
+  },
+  {
+    "path": "/admin-login",
+    "title": "Admin Login — WashBizHub",
+    "description": "WashBizHub admin login.",
+    "canonical": "${BASE_URL}/admin-login"
+  },
+  {
+    "path": "/laundromat-valuation",
+    "title": "Laundromat Valuation Multiples 2025–2026 (Free Guide)",
+    "description": "Current multiples: 2.5-4x SDE, 8-12% cap rate. Free calculator with real 2025-2026 industry data. Find out what your laundromat is actually worth.",
+    "canonical": "${BASE_URL}/laundromat-valuation"
+  },
+  {
+    "path": "/laundromat-for-sale",
+    "title": "Coin Laundry & Laundromats for Sale Near You (2026)",
+    "description": "Find coin laundry and laundromats for sale in your area. CLEANBI location scores, verified revenue, equipment lists, and broker contact. Free to browse.",
+    "canonical": "${BASE_URL}/laundromat-listings"
+  },
+  {
+    "path": "/laundromat-due-diligence",
+    "title": "Laundromat Due Diligence: 47-Point Checklist (Free)",
+    "description": "Don't buy a laundromat without this. 47-point checklist covers financials, equipment, lease, and location. Catch deal-killers before you sign. Free download.",
+    "canonical": "${BASE_URL}/laundromat-due-diligence"
+  },
+  {
+    "path": "/laundromat-location-analysis",
+    "title": "Laundromat Location Analysis — Is This Address Good?",
+    "description": "Enter any U.S. address and get a CLEANBI location grade. 17-factor scoring: demographics, competition, traffic, visibility, and revenue projection. Free.",
+    "canonical": "${BASE_URL}/laundromat-location-analysis"
+  },
+  {
+    "path": "/laundromat-equipment-repair",
+    "title": "Laundromat Equipment Repair — AI Diagnostics & Guides",
+    "description": "Diagnose and fix commercial laundry equipment with AI. 2,388+ error codes, 74 brands, photo diagnosis, parts sourcing, and step-by-step repair guides.",
+    "canonical": "${BASE_URL}/laundromat-equipment-repair"
+  },
+  {
+    "path": "/how-to-start-laundromat",
+    "title": "How to Start a Laundromat in 2026 — Complete Guide",
+    "description": "From concept to cash flow: site selection, equipment, financing, and grand opening. Written by a 3rd-generation laundromat pro. Free step-by-step guide.",
+    "canonical": "${BASE_URL}/how-to-start-laundromat"
+  },
+  {
+    "path": "/laundromat-financing",
+    "title": "Laundromat Financing Options (2026 Guide)",
+    "description": "Compare laundromat financing: SBA 7(a) loans, equipment financing, commercial real estate loans, and working capital. Pre-vetted lenders, free match.",
+    "canonical": "${BASE_URL}/laundromat-financing"
+  },
+  {
+    "path": "/laundromat-business-plan",
+    "title": "Laundromat Business Plan Template (2026)",
+    "description": "Generate a laundromat business plan in minutes with AI. SBA-ready formatting, financial projections, market analysis, and competitive positioning.",
+    "canonical": "${BASE_URL}/laundromat-business-plan"
+  },
+  {
+    "path": "/buy-coin-laundry",
+    "title": "Buy a Coin Laundry — Investment Guide (2026)",
+    "description": "Complete guide to buying a coin laundry business. Valuation methods, due diligence, financing options, and CLEANBI-scored listings across the US.",
+    "canonical": "${BASE_URL}/buy-coin-laundry"
+  },
+  {
+    "path": "/laundromat-startup-cost-calculator",
+    "title": "Laundromat Startup Costs: $200K–$1M+ (2026 Data)",
+    "description": "Free calculator: estimate equipment, build-out, permits, and working capital for any store size. Real 2025-2026 pricing data from active projects.",
+    "canonical": "${BASE_URL}/laundromat-startup-cost-calculator"
+  },
+  {
+    "path": "/laundromat-equipment-comparison",
+    "title": "Dexter vs Speed Queen vs Continental Girbau — 2026 Comparison",
+    "description": "Side-by-side specs: G-force, capacity, pricing, warranty, and owner reviews for 9 commercial laundry brands. See which machine wins for your laundromat.",
+    "canonical": "${BASE_URL}/laundromat-equipment-comparison"
+  },
+  {
+    "path": "/ai-consultation-council",
+    "title": "AI Consultation Council — Laundromat Advisors",
+    "description": "Get laundromat business advice from AI specialists. Strategy, operations, finance, and equipment experts analyze your situation. From $49/session.",
+    "canonical": "${BASE_URL}/ai-consultation-council"
+  },
+  {
+    "path": "/template-vault",
+    "title": "Laundromat Business Templates & Due Diligence Tools",
+    "description": "Professional templates: AI business plan ($99), lease red flag checklist ($49), 5-year pro forma ($79), utility tracker, and LOI generator.",
+    "canonical": "${BASE_URL}/template-vault"
+  },
+  {
+    "path": "/loan-calculator",
+    "title": "Laundromat Loan Calculator — Monthly Payments (Free)",
+    "description": "Calculate monthly loan payments for a laundromat purchase. Compare SBA 7(a), equipment financing, and conventional loan terms side by side.",
+    "canonical": "${BASE_URL}/loan-calculator"
+  },
+  {
+    "path": "/potential-value-calculator",
+    "title": "Potential vs Actual Value — Laundromat Calculator",
+    "description": "Calculate how much of a laundromat asking price is actual revenue vs unrealized potential (WDF, PUD, vending). Free buyer protection tool.",
+    "canonical": "${BASE_URL}/potential-value-calculator"
+  },
+  {
+    "path": "/retool-calculator",
+    "title": "Retool ROI Calculator — Laundromat Equipment Upgrade (Free)",
+    "description": "Calculate your payback period for new laundromat equipment. See utility savings, revenue lift, and 5-year ROI for Dexter & Continental Girbau upgrades.",
+    "canonical": "${BASE_URL}/retool-calculator"
+  },
+  {
+    "path": "/industry-benchmarks",
+    "title": "Laundromat Industry Benchmarks (2026 Data)",
+    "description": "Laundromat industry benchmarks: revenue per sq ft, turns per day, utility cost ratios, and labor percentages. 2026 data from 78K+ professionals.",
+    "canonical": "${BASE_URL}/industry-benchmarks"
+  },
+  {
+    "path": "/buy",
+    "title": "Buy a Laundromat — Buyer's Guide & Tools",
+    "description": "Buy a laundromat: marketplace listings, CLEANBI analysis, valuation calculators, due diligence checklists, and SBA loan guidance. Free tools.",
+    "canonical": "${BASE_URL}/buy"
+  },
+  {
+    "path": "/sell",
+    "title": "Sell Your Laundromat Free — List to 78K+ Buyers | WashBizHub",
+    "description": "Sell your laundromat free. No commission, no listing fees. Free valuation tools, CLEANBI reports, and 78,000+ qualified buyers. List in 5 minutes.",
+    "canonical": "${BASE_URL}/sell"
+  },
+  {
+    "path": "/operate",
+    "title": "Operate Your Laundromat — Management Tools",
+    "description": "Laundromat operator tools: POS Command Center, Service Guy AI diagnostics, utility calculators, staffing tools, and maintenance scheduling.",
+    "canonical": "${BASE_URL}/operate"
+  },
+  {
+    "path": "/fund",
+    "title": "Fund Your Laundromat — SBA & Equipment Loans",
+    "description": "Find laundromat funding: SBA 7(a) loans, equipment financing, startup capital, and working capital. Match with pre-vetted lenders in 60 seconds.",
+    "canonical": "${BASE_URL}/fund"
+  },
+  {
+    "path": "/start",
+    "title": "Start a Laundromat — Guides, Costs & Equipment",
+    "description": "Start a laundromat from scratch. Startup guides by store size, Dexter and Continental Girbau equipment packages, cost estimates, and funding options.",
+    "canonical": "${BASE_URL}/start"
+  },
+  {
+    "path": "/service",
+    "title": "Laundromat Service & Repair — AI Diagnostics",
+    "description": "Commercial laundry service and repair tools. Service Guy AI diagnostics, error code database, repair tracking, parts sourcing, and maintenance.",
+    "canonical": "${BASE_URL}/service"
+  },
+  {
+    "path": "/equipment-hub",
+    "title": "Laundromat Equipment Hub — Compare Brands, Specs & Pricing",
+    "description": "Compare Dexter, Continental Girbau, and Speed Queen side by side. Specs, G-force, capacity, pricing, and free factory-direct quotes from AAdvantage.",
+    "canonical": "${BASE_URL}/equipment"
+  },
+  {
+    "path": "/equipment-builder",
+    "title": "Build Your Laundromat Equipment Package — Free Quote Tool",
+    "description": "Configure your ideal washer and dryer mix by brand and capacity. Get an instant equipment package estimate with factory-direct pricing from AAdvantage.",
+    "canonical": "${BASE_URL}/equipment-builder"
+  },
+  {
+    "path": "/consultation",
+    "title": "AI Consultation Council — Laundromat Experts",
+    "description": "Personalized laundromat business advice from AI experts. Strategy, operations, finance, and equipment analysis. Sessions from $49 or with Pro.",
+    "canonical": "${BASE_URL}/consultation"
+  },
+  {
+    "path": "/sell-your-laundromat",
+    "title": "Sell Your Laundromat — Free Listing, No Commission | WashBizHub",
+    "description": "Sell your laundromat free. No commission, no fees. Free valuation, CLEANBI grade, and exposure to 78,000+ buyers, investors, and brokers.",
+    "canonical": "${BASE_URL}/sell-your-laundromat"
+  },
+  {
+    "path": "/list-your-laundromat",
+    "title": "List Your Laundromat for Sale Free, No Commission | WashBizHub",
+    "description": "List your laundromat for sale in under 5 minutes. Free, no commission, no fees. Reach 78,000+ buyers with CLEANBI grade and financial summary.",
+    "canonical": "${BASE_URL}/list-your-laundromat"
+  },
+  {
+    "path": "/error-codes",
+    "title": "Laundry Error Code Database — 2,388 Codes, 74 Brands",
+    "description": "Search any washer or dryer error code instantly. Speed Queen, Dexter, Maytag, Huebsch, and 70+ more. Causes, step-by-step fixes, and parts. 100% free.",
+    "canonical": "${BASE_URL}/error-codes"
+  },
+  {
+    "path": "/help-center",
+    "title": "Help Center — WashBizHub Support & FAQs",
+    "description": "Get help with WashBizHub tools, subscription, and features. FAQs, tutorials, and support for CLEANBI, Service Guy AI, POS Command Center, and more.",
+    "canonical": "${BASE_URL}/help-center"
+  },
+  {
+    "path": "/cleanbi-market-report",
+    "title": "CLEANBI Market Report — Industry Data & Trends",
+    "description": "Real-time laundromat market data and trends. Regional analysis, demographic insights, competition mapping, and investment scoring by CLEANBI.",
+    "canonical": "${BASE_URL}/cleanbi-market-report"
+  },
+  {
+    "path": "/methodology",
+    "title": "The Kremers Doctrine — 5 Laundromat Methodology Frameworks",
+    "description": "C.L.E.A.N., W.A.S.H., L.A.U.N.D.R.Y., S.O.A.P., D.R.Y. — the complete methodology for evaluating, acquiring, and operating laundromats.",
+    "canonical": "${BASE_URL}/methodology"
+  },
+  {
+    "path": "/cleanbi-methodology",
+    "title": "CLEANBI Scoring Methodology — 17 Factors Explained",
+    "description": "How CLEANBI grades laundromat locations. 17 weighted factors across demographics, competition, traffic, accessibility, economics, and quality.",
+    "canonical": "${BASE_URL}/cleanbi-methodology"
+  },
+  {
+    "path": "/brokers",
+    "title": "Laundromat Brokers — Verified Directory",
+    "description": "Find verified laundromat business brokers near you. Experienced brokers specializing in laundromat acquisitions, sales, and valuations. Free directory.",
+    "canonical": "${BASE_URL}/brokers"
+  },
+  {
+    "path": "/what-if-analysis",
+    "title": "What-If Analysis — Laundromat Scenario Modeling",
+    "description": "Model laundromat financial scenarios with What-If Analysis. Adjust revenue, expenses, and pricing to see projected ROI and cash flow changes instantly.",
+    "canonical": "${BASE_URL}/what-if-analysis"
+  },
+  {
+    "path": "/for-buyers",
+    "title": "Buy a Laundromat — Buyer's Guide, Tools & Listings",
+    "description": "Everything to buy a laundromat with confidence. CLEANBI analysis, valuation calculators, due diligence checklists, SBA guides, and verified listings.",
+    "canonical": "${BASE_URL}/for-buyers"
+  },
+  {
+    "path": "/for-owners",
+    "title": "Laundromat Owner Tools — Run Smarter, Earn More",
+    "description": "Manage and grow your laundromat with live valuation, financial tracking, equipment management, AI diagnostics, and competitive analysis. All in one place.",
+    "canonical": "${BASE_URL}/for-owners"
+  },
+  {
+    "path": "/for-sellers",
+    "title": "Sell Your Laundromat for Maximum Value — Free Tools",
+    "description": "Sell your laundromat for top dollar. Free 4-method valuation, professional listing creation, broker matching, and access to 78K+ qualified buyers.",
+    "canonical": "${BASE_URL}/for-sellers"
+  },
+  {
+    "path": "/why-washbizhub",
+    "title": "Why 78K+ Laundromat Pros Choose WashBizHub",
+    "description": "Why 78,000+ laundromat professionals choose WashBizHub. CLEANBI intelligence, 50+ free tools, AI diagnostics, and the largest laundromat community.",
+    "canonical": "${BASE_URL}/why-washbizhub"
+  },
+  {
+    "path": "/privacy-policy",
+    "title": "Privacy Policy — WashBizHub",
+    "description": "WashBizHub privacy policy. Learn how we collect, use, and protect your personal information when you use our laundromat industry platform and tools.",
+    "canonical": "${BASE_URL}/privacy-policy"
+  },
+  {
+    "path": "/terms-of-service",
+    "title": "Terms of Service — WashBizHub",
+    "description": "WashBizHub terms of service. Read our terms and conditions for using the laundromat industry platform, tools, and community features.",
+    "canonical": "${BASE_URL}/terms-of-service"
+  },
+  {
+    "path": "/contact",
+    "title": "Contact WashBizHub — Laundromat Industry Support",
+    "description": "Contact WashBizHub for support with CLEANBI analysis, Pro subscriptions, laundromat consulting, and equipment sourcing. We respond within 24 hours.",
+    "canonical": "${BASE_URL}/contact"
+  },
+  {
+    "path": "/laundromat-industry-statistics",
+    "title": "US Laundromat Industry Statistics 2026 — Market Data",
+    "description": "2026 laundromat industry data: market size, revenue per store, occupancy rates, equipment costs, valuation benchmarks, and growth trends.",
+    "canonical": "${BASE_URL}/laundromat-industry-statistics"
+  },
+  {
+    "path": "/transparency",
+    "title": "How WashBizHub Makes Money — Full Transparency",
+    "description": "Exactly how WashBizHub earns revenue, who our partners are, and why the platform always puts your success first. No hidden agendas.",
+    "canonical": "${BASE_URL}/transparency"
+  },
+  {
+    "path": "/laundromat-acquisition-system",
+    "title": "Laundromat Acquisition System — Everything for $297",
+    "description": "CLEANBI report, 47-point due diligence checklist, AI business plan, and SBA loan package — everything a buyer needs in one bundle. One-time $297.",
+    "canonical": "${BASE_URL}/laundromat-acquisition-system"
+  },
+  {
+    "path": "/labor-calculator",
+    "title": "Laundromat Labor Cost Calculator — Free Tool",
+    "description": "Calculate laundromat labor costs and optimize staff scheduling. Model attendant hours, wages, WDF labor, and overtime to find your ideal staffing plan.",
+    "canonical": "${BASE_URL}/labor-calculator"
+  },
+  {
+    "path": "/utility-calculator",
+    "title": "Laundromat Utility Cost Calculator — Free Tool",
+    "description": "Estimate laundromat utility costs for water, gas, and electricity. Model costs by machine type, turns per day, and local rates. Free calculator.",
+    "canonical": "${BASE_URL}/utility-calculator"
+  },
+  {
+    "path": "/break-even-calculator",
+    "title": "Laundromat Break-Even Calculator (Free)",
+    "description": "Calculate how many loads you need to cover fixed costs. See contribution margins, break-even point, and margin of safety for your laundromat.",
+    "canonical": "${BASE_URL}/break-even-calculator"
+  },
+  {
+    "path": "/startup-cost-estimator",
+    "title": "How Much Does It Cost to Open a Laundromat? (Free Estimator)",
+    "description": "Estimate total laundromat startup costs: equipment, buildout, permits, deposits, and working capital. Free — get a realistic 2025-2026 budget in 60 seconds.",
+    "canonical": "${BASE_URL}/startup-cost-estimator"
+  },
+  {
+    "path": "/ltv-calculator",
+    "title": "Customer Lifetime Value Calculator — Laundromat",
+    "description": "Calculate customer lifetime value for your laundromat. Model visit frequency, average spend, and retention to understand the true value of each customer.",
+    "canonical": "${BASE_URL}/ltv-calculator"
+  },
+  {
+    "path": "/tpd-calculator",
+    "title": "Laundromat TPD Calculator with Monte Carlo Simulation",
+    "description": "Free Turns Per Day calculator. Industry benchmark: 3-5 TPD average, 6+ high-performing. Monte Carlo simulation for revenue projections.",
+    "canonical": "${BASE_URL}/tpd-calculator"
+  },
+  {
+    "path": "/events",
+    "title": "Laundromat Industry Events & Trade Shows (2026)",
+    "description": "Find laundromat industry events, trade shows, and conferences. Clean Show, CLA conferences, regional meetups, and WashBizHub community events across the US.",
+    "canonical": "${BASE_URL}/events"
+  },
+  {
+    "path": "/community",
+    "title": "Laundromat Community — 78K+ Owners, Techs & Investors",
+    "description": "The largest laundromat community online. 78,000+ owners, technicians, and investors sharing knowledge, deals, and real-world support. Join free.",
+    "canonical": "${BASE_URL}/community"
+  },
+  {
+    "path": "/jobs",
+    "title": "Laundromat Jobs — Technicians & Managers Hiring Now",
+    "description": "Find laundromat jobs: service technicians ($22-$42/hr), attendants, and managers. Post free listings to reach 78K+ qualified industry professionals.",
+    "canonical": "${BASE_URL}/jobs"
+  },
+  {
+    "path": "/showcase",
+    "title": "Laundromat Store Showcase — Featured Businesses",
+    "description": "Browse featured laundromats from the WashBizHub community. See store designs, equipment setups, and success stories from owners across the US.",
+    "canonical": "${BASE_URL}/showcase"
+  },
+  {
+    "path": "/location-reports",
+    "title": "CLEANBI Location Reports — Laundromat Analysis",
+    "description": "Detailed CLEANBI location reports for any laundromat site. 17-factor scoring, demographics, competition mapping, and revenue projections.",
+    "canonical": "${BASE_URL}/location-reports"
+  },
+  {
+    "path": "/analysis-hub",
+    "title": "Laundromat Business Intelligence Platform",
+    "description": "Laundromat business intelligence: CLEANBI scoring, demographics, competition mapping, valuation & ROI tools. For owners, buyers & investors.",
+    "canonical": "${BASE_URL}/analysis-hub"
+  },
+  {
+    "path": "/academy",
+    "title": "Laundromat Doctrine Academy — 20-Chapter Interactive Course",
+    "description": "Master the laundromat business with our 20-chapter interactive academy. Quizzes, progress tracking, and frameworks from a 3rd-generation expert.",
+    "canonical": "${BASE_URL}/academy"
+  },
+  {
+    "path": "/wdf-pricing",
+    "title": "WDF Pricing Optimizer — Maximize Wash-Dry-Fold Revenue",
+    "description": "Optimize your wash-dry-fold pricing with data-driven recommendations. Analyze competitor rates, calculate margins, and maximize per-pound revenue.",
+    "canonical": "${BASE_URL}/wdf-pricing"
+  },
+  {
+    "path": "/wdf-pricing-optimizer",
+    "title": "WDF Pricing Optimizer — Data-Driven Wash-Dry-Fold Pricing",
+    "description": "Set the right wash-dry-fold price per pound. Compare competitor rates, calculate margins, and find your profit-maximizing sweet spot.",
+    "canonical": "${BASE_URL}/wdf-pricing-optimizer"
+  },
+  {
+    "path": "/size-wizard",
+    "title": "Equipment Size Wizard — Right-Size Your Laundromat (Free)",
+    "description": "Calculate the optimal washer and dryer mix for your store. Enter square footage, traffic patterns, and demographics to get equipment recommendations.",
+    "canonical": "${BASE_URL}/size-wizard"
+  },
+  {
+    "path": "/compare-listings",
+    "title": "Compare Laundromat Listings Side-by-Side — CLEANBI Scores",
+    "description": "Compare 2-3 laundromat listings side-by-side with CLEANBI scores, financial metrics, and auto-generated pros/cons to find your best deal.",
+    "canonical": "${BASE_URL}/compare-listings"
+  },
+  {
+    "path": "/community/jobs",
+    "title": "Laundromat Industry Jobs — Post & Browse Free",
+    "description": "Equipment sales, service technicians, management, and driver positions across commercial laundry. Post free, browse free. Updated by 78K+ industry pros.",
+    "canonical": "${BASE_URL}/community/jobs"
+  },
+  {
+    "path": "/classifieds",
+    "title": "Laundromat Classifieds — Equipment, Supplies & Services",
+    "description": "Post and browse classified ads for used commercial laundry equipment, supplies, parts, and services. Free for the 78K+ member laundromat community.",
+    "canonical": "${BASE_URL}/classifieds"
+  },
+  {
+    "path": "/ask-larry",
+    "title": "Ask Larry — AI Laundromat Business Advisor",
+    "description": "Get instant answers to your laundromat business questions from Larry, our AI advisor trained on decades of industry knowledge. Free, unlimited consultations.",
+    "canonical": "${BASE_URL}/ask-larry"
+  },
+  {
+    "path": "/cleanbi-reports",
+    "title": "CLEANBI Location Reports — 17-Factor Analysis",
+    "description": "Get detailed CLEANBI reports with demographics, competition density, traffic patterns, and revenue projections for any US laundromat location.",
+    "canonical": "${BASE_URL}/cleanbi-reports"
+  },
+  {
+    "path": "/ai-book-suite",
+    "title": "AI Book Suite — Laundromat Business Plan Generator | WashBizHub",
+    "description": "Generate professional laundromat business plans, SBA loan packages, and investor decks with AI. Tailored to your specific market and financials.",
+    "canonical": "${BASE_URL}/ai-book-suite"
+  },
+  {
+    "path": "/calculators-suite",
+    "title": "Laundromat Calculators — ROI, Valuation & Cost Tools | WashBizHub",
+    "description": "50+ free laundromat calculators: ROI, valuation, startup costs, utility bills, labor costs, break-even, and more. Make data-driven decisions.",
+    "canonical": "${BASE_URL}/calculators-suite"
+  },
+  {
+    "path": "/calculator-marketplace",
+    "title": "50+ Free Laundromat Calculators — ROI, Revenue & More",
+    "description": "Browse and use 50+ specialized laundromat business calculators for ROI analysis, equipment costs, staffing, utilities, and revenue projections.",
+    "canonical": "${BASE_URL}/calculator-marketplace"
+  },
+  {
+    "path": "/calculator-builder",
+    "title": "Custom Calculator Builder — Create Laundromat Calculators",
+    "description": "Build custom laundromat calculators for your specific business needs. Embed on your website or share with partners.",
+    "canonical": "${BASE_URL}/calculator-builder"
+  },
+  {
+    "path": "/roi-calculator-advanced",
+    "title": "Advanced Laundromat ROI Calculator — Investment Analysis",
+    "description": "Advanced ROI calculator with Monte Carlo simulation, sensitivity analysis, and multi-year projections for laundromat investments.",
+    "canonical": "${BASE_URL}/roi-calculator-advanced"
+  },
+  {
+    "path": "/roi-calculator-enhanced",
+    "title": "Laundromat ROI Calculator — What-If Scenario Modeling",
+    "description": "Enhanced ROI calculator with what-if scenario modeling, equipment upgrade analysis, and financing comparison for laundromat owners.",
+    "canonical": "${BASE_URL}/roi-calculator-enhanced"
+  },
+  {
+    "path": "/equipment-funding",
+    "title": "Laundromat Equipment Funding — Financing Options (2026)",
+    "description": "Finance commercial washers and dryers for your laundromat. Compare lease vs. buy, explore SBA loans, and get pre-qualified through AAdvantage.",
+    "canonical": "${BASE_URL}/equipment-funding"
+  },
+  {
+    "path": "/get-started",
+    "title": "Get Started with WashBizHub — Free Laundromat Tools",
+    "description": "Start using WashBizHub's free laundromat tools: CLEANBI location scoring, ROI calculator, equipment marketplace, and AI diagnostics.",
+    "canonical": "${BASE_URL}/get-started"
+  },
+  {
+    "path": "/new-to-laundromats",
+    "title": "New to Laundromats? Start Here — Beginner's Guide | WashBizHub",
+    "description": "Everything you need to know about starting, buying, or investing in a laundromat business. Free tools, guides, and expert community support.",
+    "canonical": "${BASE_URL}/new-to-laundromats"
+  },
+  {
+    "path": "/dexter-equipment",
+    "title": "Dexter Laundry Equipment — Models, Pricing & Specs (2026)",
+    "description": "Complete Dexter commercial laundry guide. T-Series washers, dryers, pricing, dealer info, and how to buy factory-direct for your laundromat.",
+    "canonical": "${BASE_URL}/dexter-equipment"
+  },
+  {
+    "path": "/sba-loans",
+    "title": "SBA Loans for Laundromats — Complete Guide 2026 | WashBizHub",
+    "description": "SBA 7(a) and 504 loans for laundromat purchases and startups. Eligibility, rates, terms, and how to apply. Get pre-qualified through AAdvantage.",
+    "canonical": "${BASE_URL}/sba-loans"
+  },
+  {
+    "path": "/equipment-financing",
+    "title": "Equipment Financing for Laundromats — Rates & Terms (2026)",
+    "description": "Compare equipment financing for commercial washers and dryers. Lease vs. buy analysis, rates from 5.9%, and instant pre-qualification available.",
+    "canonical": "${BASE_URL}/equipment-financing"
+  },
+  {
+    "path": "/real-estate-financing",
+    "title": "Commercial Real Estate Financing for Laundromats | WashBizHub",
+    "description": "Finance your laundromat property purchase. SBA 504 loans, commercial mortgages, and bridge financing options for laundromat real estate.",
+    "canonical": "${BASE_URL}/real-estate-financing"
+  },
+  {
+    "path": "/working-capital-financing",
+    "title": "Working Capital for Laundromats — Quick Funding Options",
+    "description": "Working capital loans and lines of credit for laundromat owners. Fund renovations, marketing, or bridge cash flow gaps. Same-day approval available.",
+    "canonical": "${BASE_URL}/working-capital-financing"
+  },
+  {
+    "path": "/startup-funding",
+    "title": "Startup Funding for New Laundromats — Financing Options",
+    "description": "Startup financing for new laundromat businesses. SBA loans, equipment leasing, investor funding, and alternative financing for first-time owners.",
+    "canonical": "${BASE_URL}/startup-funding"
+  },
+  {
+    "path": "/gokapital",
+    "title": "GoKapital Laundromat Financing — Fast Business Loans",
+    "description": "GoKapital financing for laundromat purchases and equipment. Fast approval, competitive rates, and flexible terms for laundromat owners.",
+    "canonical": "${BASE_URL}/gokapital"
+  },
+  {
+    "path": "/insurance-partners",
+    "title": "Laundromat Insurance — Coverage & Providers Guide | WashBizHub",
+    "description": "Laundromat insurance coverage guide: general liability, property, business interruption, and workers' comp. Compare providers and get quotes.",
+    "canonical": "${BASE_URL}/insurance-partners"
+  },
+  {
+    "path": "/business-builder",
+    "title": "Laundromat Business Builder — Step-by-Step Launch Plan",
+    "description": "Build your laundromat business from scratch with our guided builder. Location selection, equipment sizing, financial projections, and funding all in one place.",
+    "canonical": "${BASE_URL}/business-builder"
+  },
+  {
+    "path": "/pos-landing",
+    "title": "Laundromat POS System — Point of Sale for Coin Laundry",
+    "description": "Modern POS system designed for laundromats. Card payments, loyalty programs, remote monitoring, and revenue reporting. Free demo available.",
+    "canonical": "${BASE_URL}/pos-landing"
+  },
+  {
+    "path": "/consultant-inquiry",
+    "title": "Laundromat Consulting — Talk to an Industry Expert | WashBizHub",
+    "description": "Schedule a consultation with experienced laundromat industry experts. Get personalized advice on acquisitions, operations, retooling, and growth.",
+    "canonical": "${BASE_URL}/consultant-inquiry"
+  },
+  {
+    "path": "/resources",
+    "title": "Laundromat Resources — Guides, Templates & Tools | WashBizHub",
+    "description": "Free laundromat business resources: due diligence checklists, LOI templates, operations guides, financial templates, and industry data.",
+    "canonical": "${BASE_URL}/resources"
+  },
+  {
+    "path": "/templates",
+    "title": "Laundromat Business Templates — Download Free PDFs | WashBizHub",
+    "description": "Free downloadable laundromat templates: business plans, due diligence checklists, LOI templates, financial projections, and operations manuals.",
+    "canonical": "${BASE_URL}/templates"
+  },
+  {
+    "path": "/learning",
+    "title": "Laundromat Learning Center — Courses & Education | WashBizHub",
+    "description": "Learn the laundromat business from industry experts. Free and premium courses covering operations, acquisitions, equipment, marketing, and growth.",
+    "canonical": "${BASE_URL}/learning"
+  },
+  {
+    "path": "/vendors",
+    "title": "Laundromat Vendors & Suppliers Directory | WashBizHub",
+    "description": "Find verified laundromat vendors and suppliers: equipment dealers, chemical suppliers, parts distributors, and service providers.",
+    "canonical": "${BASE_URL}/vendors"
+  },
+  {
+    "path": "/vendor-spotlight",
+    "title": "Vendor Spotlight — Featured Laundromat Suppliers | WashBizHub",
+    "description": "Featured laundromat vendors and suppliers. Discover trusted companies serving the commercial laundry industry with equipment, parts, and services.",
+    "canonical": "${BASE_URL}/vendor-spotlight"
+  },
+  {
+    "path": "/equipment-matcher",
+    "title": "Equipment Matcher — Find the Right Washers for Your Store",
+    "description": "Answer 5 questions about your laundromat's size, traffic, and budget. Get personalized washer and dryer recommendations with pricing estimates.",
+    "canonical": "${BASE_URL}/equipment-matcher"
+  },
+  {
+    "path": "/equipment-diagnostics",
+    "title": "Equipment Diagnostics — AI Laundry Machine Repair (Free)",
+    "description": "Diagnose commercial washer and dryer issues with AI. Error codes, symptoms, photo diagnosis, and repair guides for all major laundromat equipment brands.",
+    "canonical": "${BASE_URL}/equipment-diagnostics"
+  },
+  {
+    "path": "/featured-listings",
+    "title": "Featured Laundromats for Sale — Premium Listings | WashBizHub",
+    "description": "Browse featured laundromats for sale with verified financials, CLEANBI scores, and detailed photos. Premium listings from trusted brokers.",
+    "canonical": "${BASE_URL}/featured-listings"
+  },
+  {
+    "path": "/design-studio-pro",
+    "title": "Design Studio Pro — Custom Laundromat Branding | WashBizHub",
+    "description": "Professional branding tools for laundromat businesses. Create logos, signage, marketing materials, and social media content with AI-powered design.",
+    "canonical": "${BASE_URL}/design-studio-pro"
+  },
+  {
+    "path": "/website-builder",
+    "title": "Laundromat Website Builder — Professional Sites in Minutes",
+    "description": "Build a professional laundromat website in minutes. Mobile-optimized templates, online booking, Google Maps integration, and SEO built in.",
+    "canonical": "${BASE_URL}/website-builder"
+  },
+  {
+    "path": "/website-templates",
+    "title": "Laundromat Website Templates — Ready-to-Launch Designs",
+    "description": "Professional laundromat website templates. Mobile-responsive, SEO-optimized designs with booking, pricing tables, and Google Maps.",
+    "canonical": "${BASE_URL}/website-templates"
+  },
+  {
+    "path": "/ad-builder",
+    "title": "Laundromat Ad Builder — Create Marketing Ads | WashBizHub",
+    "description": "Create professional laundromat ads for Facebook, Google, and local print. AI-powered ad copy and design templates optimized for coin laundry businesses.",
+    "canonical": "${BASE_URL}/ad-builder"
+  },
+  {
+    "path": "/advertise",
+    "title": "Advertise on WashBizHub — Reach 78K+ Laundromat Owners",
+    "description": "Advertise your products and services to 78,000+ laundromat owners and investors on WashBizHub. Sponsored listings, banner ads, and newsletter placements.",
+    "canonical": "${BASE_URL}/advertise"
+  },
+  {
+    "path": "/ai-consultation",
+    "title": "AI Consultation — Instant Laundromat Business Advice | WashBizHub",
+    "description": "Get instant AI-powered laundromat business advice. Ask questions about acquisitions, operations, equipment, financing, and growth strategies.",
+    "canonical": "${BASE_URL}/ai-consultation"
+  },
+  {
+    "path": "/ai-blogging",
+    "title": "AI Blogging — Laundromat Content Generator | WashBizHub",
+    "description": "Generate SEO-optimized blog content for your laundromat business. AI-powered articles, social posts, and marketing copy tailored to the laundry industry.",
+    "canonical": "${BASE_URL}/ai-blogging"
+  },
+  {
+    "path": "/ai-content-studio",
+    "title": "AI Content Studio — Laundromat Marketing Content | WashBizHub",
+    "description": "Create professional marketing content for your laundromat. Blog posts, social media, email campaigns, and flyers powered by AI.",
+    "canonical": "${BASE_URL}/ai-content-studio"
+  },
+  {
+    "path": "/seo-optimizer",
+    "title": "Laundromat SEO Optimizer — Rank Higher on Google",
+    "description": "Optimize your laundromat's online presence. Local SEO tools, Google Business Profile optimization, citation building, and search ranking tracking.",
+    "canonical": "${BASE_URL}/seo-optimizer"
+  },
+  {
+    "path": "/parts",
+    "title": "Laundromat Parts — Commercial Washer & Dryer Parts | WashBizHub",
+    "description": "Find commercial laundry parts for all major brands. Bearings, belts, valves, control boards, and more. Search by machine model or part number.",
+    "canonical": "${BASE_URL}/parts"
+  },
+  {
+    "path": "/repair-guide",
+    "title": "Laundromat Repair Guide — DIY & Professional Fixes | WashBizHub",
+    "description": "Step-by-step repair guides for commercial washers and dryers. Error codes, diagnostic procedures, and parts guides for all major equipment brands.",
+    "canonical": "${BASE_URL}/repair-guide"
+  },
+  {
+    "path": "/buyers-guides",
+    "title": "Laundromat Buyer's Guides — Equipment & Business Reviews",
+    "description": "In-depth buyer's guides for laundromat equipment, technology, and business services. Expert reviews, comparisons, and recommendations.",
+    "canonical": "${BASE_URL}/buyers-guides"
+  },
+  {
+    "path": "/laundromat-locator",
+    "title": "Laundromat Locator — Find Laundromats Near You | WashBizHub",
+    "description": "Find laundromats near any US location. Search by city, zip code, or address. View hours, ratings, services, and CLEANBI location scores.",
+    "canonical": "${BASE_URL}/laundromat-locator"
+  },
+  {
+    "path": "/distributor-locator",
+    "title": "Equipment Distributor Locator — Find Local Dealers | WashBizHub",
+    "description": "Find authorized commercial laundry equipment distributors near you. Speed Queen, Dexter, Continental, and more. Get quotes and schedule demos.",
+    "canonical": "${BASE_URL}/distributor-locator"
+  },
+  {
+    "path": "/plan",
+    "title": "Plan Your Laundromat — Business Planning Tools | WashBizHub",
+    "description": "Plan your laundromat business with AI-powered tools. Financial projections, equipment sizing, location analysis, and funding options all in one place.",
+    "canonical": "${BASE_URL}/plan"
+  },
+  {
+    "path": "/evaluate",
+    "title": "Evaluate a Laundromat — Due Diligence Tools | WashBizHub",
+    "description": "Evaluate any laundromat for purchase with CLEANBI scores, financial analysis, equipment assessment, and due diligence checklists.",
+    "canonical": "${BASE_URL}/evaluate"
+  },
+  {
+    "path": "/subscribe",
+    "title": "Subscribe to WashBizHub Pro — 7-Day Free Trial",
+    "description": "Start your 7-day free trial of WashBizHub Pro. Unlock CLEANBI reports, Service Guy AI, owner dashboard, and 50+ premium tools. Cancel anytime.",
+    "canonical": "${BASE_URL}/subscribe"
+  },
+  {
+    "path": "/facebook-group",
+    "title": "WashBizHub Facebook Group — 78K+ Laundromat Owners",
+    "description": "Join the WashBizHub Facebook group with 78,000+ laundromat owners, buyers, and investors. Free advice, deal analysis, and industry networking.",
+    "canonical": "${BASE_URL}/facebook-group"
+  },
+  {
+    "path": "/atm-services",
+    "title": "ATM for Laundromat — Free Placement, $200-$800/mo Revenue",
+    "description": "Free ATM placement for laundromats. Zero upfront cost, $200-$800/mo surcharge revenue. Compare providers, placement tips, and ROI for your location.",
+    "canonical": "${BASE_URL}/atm-services"
+  },
+  {
+    "path": "/laundromat-lease-checklist",
+    "title": "Laundromat Lease Checklist — 47 Key Terms to Negotiate",
+    "description": "Free 47-point laundromat lease negotiation checklist. Key terms, red flags, and negotiation strategies for commercial laundromat leases.",
+    "canonical": "${BASE_URL}/laundromat-lease-checklist"
+  },
+  {
+    "path": "/laundromat-operations-checklist",
+    "title": "Laundromat Operations Checklist — Daily/Weekly/Monthly Tasks",
+    "description": "Complete laundromat operations checklist: daily cleaning, weekly maintenance, monthly inspections, and quarterly reviews. Download free PDF.",
+    "canonical": "${BASE_URL}/laundromat-operations-checklist"
+  },
+  {
+    "path": "/laundromat-loi-template",
+    "title": "Laundromat LOI Template — Letter of Intent to Purchase",
+    "description": "Free laundromat Letter of Intent (LOI) template. Professional, attorney-reviewed format for making offers on laundromat businesses. Download PDF.",
+    "canonical": "${BASE_URL}/laundromat-loi-template"
+  },
+  {
+    "path": "/equipment-guides",
+    "title": "Commercial Laundry Equipment Guides — Expert Reviews 2026",
+    "description": "In-depth buying guides for commercial washers and dryers. Compare Speed Queen, Dexter, Continental Girbau, and Huebsch models, specs, and pricing.",
+    "canonical": "${BASE_URL}/equipment-guides"
+  },
+  {
+    "path": "/error-scanner",
+    "title": "Error Code Scanner — Diagnose Any Laundry Machine (Free)",
+    "description": "Look up any commercial washer or dryer error code instantly. Covers Speed Queen, Dexter, Continental Girbau, Huebsch, Maytag, and 69 more brands.",
+    "canonical": "${BASE_URL}/error-scanner"
+  },
+  {
+    "path": "/superstore/compare",
+    "title": "Compare Commercial Washers & Dryers — Side-by-Side Tool",
+    "description": "Compare any two commercial washers or dryers side by side. Specs, pricing, capacity, warranty, and ROI for every major laundromat equipment brand.",
+    "canonical": "${BASE_URL}/superstore/compare"
+  },
+  {
+    "path": "/landing/roi-calculator",
+    "title": "Free Laundromat ROI Calculator — Instant Investment Analysis",
+    "description": "Calculate your laundromat return on investment instantly. Enter purchase price, revenue, and expenses to see ROI, cash-on-cash return, and payback period.",
+    "canonical": "${BASE_URL}/landing/roi-calculator"
+  },
+  {
+    "path": "/landing/valuation-calculator",
+    "title": "Free Laundromat Valuation Calculator — What's Your Business Worth?",
+    "description": "Value your laundromat instantly using industry-standard methods: income approach, asset-based, and comparable sales. Free and accurate.",
+    "canonical": "${BASE_URL}/landing/valuation-calculator"
+  },
+  {
+    "path": "/landing/utility-bill",
+    "title": "Laundromat Utility Bill Analyzer — Cut Energy Costs",
+    "description": "Upload your laundromat utility bills and get AI-powered analysis with savings recommendations. Reduce water, gas, and electric costs by 15-30%.",
+    "canonical": "${BASE_URL}/landing/utility-bill"
+  }
+]

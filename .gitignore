@@ -1,0 +1,10 @@
+node_modules
+dist
+.DS_Store
+server/public
+vite.config.ts.*
+*.tar.gz
+attached_assets/
+# Sentry release identifier — written by scripts/write-release-sha.mjs at build time
+.release-sha
+dist/.release-sha

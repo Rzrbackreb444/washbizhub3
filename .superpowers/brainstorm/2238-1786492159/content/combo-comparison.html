@@ -1,0 +1,113 @@
+<style>
+  .comparison {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  .choice {
+    cursor: pointer;
+    border: 1px solid rgba(148, 163, 184, .35);
+    border-radius: 18px;
+    overflow: hidden;
+    background: #fff;
+    box-shadow: 0 12px 35px rgba(15, 23, 42, .1);
+  }
+  .choice:hover {
+    border-color: #c8a661;
+    transform: translateY(-2px);
+    transition: transform .2s ease, border-color .2s ease;
+  }
+  .choice h3 { margin: 0; color: #042a71; }
+  .choice p { margin: 7px 0 0; color: #64748b; font-size: 14px; line-height: 1.45; }
+  .preview {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(180deg, #fff 0%, #f7fafc 55%, #eaf2fc 100%);
+    padding: 18px;
+  }
+  .card {
+    width: 270px;
+    border-radius: 15px;
+    overflow: hidden;
+    border: 1px solid #dbe3ee;
+    background: white;
+    box-shadow: 0 14px 30px rgba(4, 42, 113, .13);
+  }
+  .machine {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    background: linear-gradient(180deg, #fff, #f6f9fc);
+  }
+  .machine img {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    object-fit: contain;
+  }
+  .compact .machine { height: 320px; }
+  .compact .machine img { max-height: 288px; }
+  .dedicated .machine { height: 420px; }
+  .dedicated .machine img { max-height: 388px; }
+  .label {
+    text-align: center;
+    padding: 13px 14px 16px;
+    border-top: 1px solid #edf1f5;
+  }
+  .eyebrow { color: #042a71; font-size: 10px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; }
+  .title { color: #042a71; font-weight: 900; font-size: 20px; line-height: 1; margin-top: 5px; }
+  .tag { display: inline-block; margin-top: 8px; color: #042a71; background: #eef3fa; border-radius: 999px; padding: 4px 9px; font-size: 10px; font-weight: 700; }
+  .price { color: #0f172a; font-weight: 900; margin-top: 9px; }
+  @media (max-width: 720px) {
+    .comparison { grid-template-columns: 1fr; }
+  }
+</style>
+
+<h2>Which combo treatment should ship?</h2>
+<p class="subtitle">Both previews use the original full BST cutout. The left keeps the existing compact card height; the right gives this exceptionally tall machine the room it needs.</p>
+
+<div class="comparison">
+  <div class="choice compact" data-choice="compact" onclick="toggleSelect(this)">
+    <div class="preview">
+      <div class="card">
+        <div class="machine">
+          <img src="combo-bst-cut.png" alt="Full Blue Whale BST stack combo">
+        </div>
+        <div class="label">
+          <div class="eyebrow">BST Series</div>
+          <div class="title">Stack Combo</div>
+          <span class="tag">Washer + Dryer in One Bay</span>
+          <div class="price">from $5,430</div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>A · Compact scale-to-fit</h3>
+      <p>Preserves the same card height as the other carousel slides, but the combo appears smaller.</p>
+    </div>
+  </div>
+
+  <div class="choice dedicated" data-choice="dedicated" onclick="toggleSelect(this)">
+    <div class="preview">
+      <div class="card">
+        <div class="machine">
+          <img src="combo-bst-cut.png" alt="Full Blue Whale BST stack combo">
+        </div>
+        <div class="label">
+          <div class="eyebrow">BST Series</div>
+          <div class="title">Stack Combo</div>
+          <span class="tag">Washer + Dryer in One Bay</span>
+          <div class="price">from $5,430</div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>B · Dedicated tall frame <span style="color:#c8a661;font-size:12px">RECOMMENDED</span></h3>
+      <p>Uses the original proportions at a useful size, with guaranteed clearance above and below the machine.</p>
+    </div>
+  </div>
+</div>
